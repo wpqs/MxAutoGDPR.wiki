@@ -52,8 +52,8 @@ public ActionResult RevokeConsentCookie()
 }
 ```		
 ### Build and Test
-* Check the Cookie message appears when you first land on the index page, but disappears when you 'Allow', 'Decline' or move to another page (implicit consent). The Cookie messsage should not then appear either when you move to another page or land on the index page again, say the following day.
+* Check the Cookie message appears when you first land on the index page, but disappears when you 'Allow', 'Decline' or move to another page (implicit consent). The Cookie messsage should not then appear either when you move to a further page or land on the index page again, say the following day.
 
 * Revoke the ConsentCookie by going to the Cookies page and pressing Revoke. You will then be returned to the Index page, but moving to another page (or landing on the index page in the future) will result in the Cookie message appearing.
 
-* Revoke the ConsentCookie and then check that the Cookie message appears when you attempt to land on the Test page using the url https://localhost:44303/Home/Test?id=5. Clicking 'Allow' (or Decline) should result in the Test page being redisplayed without the Cookie message. 
+* Revoke the ConsentCookie and then check that the Cookie message appears when you attempt to land on the Test page using the url https://localhost:44303/Home/Test?id=5. Clicking 'Allow' (or Decline) should result in the Test page being redisplayed without the Cookie message, as you would expect
