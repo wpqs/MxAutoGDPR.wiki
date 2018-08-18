@@ -10,8 +10,10 @@ There are three main elements to this solution:
 
 ### Integration with ASP.NET MVC website:
 * To ensure the ActionFilterAttribute is invoked add before definition of each Controller class
+
 ```[CookieConsent]```
 * To ensure the Consent UI appears on every page add to _Layout.cshtml below menu and before @RenderBody
+
 ```@if (CookieConsent.AskCookieConsent(ViewContext))
 {
     @Html.Partial("_CookieConsentMessage")
