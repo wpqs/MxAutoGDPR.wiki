@@ -1,3 +1,5 @@
+### Acknowledgement
+* [Derived from work of Maarten Sikkema, Macaw Nederland BV](https://www.macaw.nl/inspiratie/blogs/implementing-european-cookie-law-compliance-in-asp-net-mvc)
 ### Source Code:
 * [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20)
 
