@@ -9,12 +9,11 @@ There are three main elements to this solution:
 * **Consent UI** - a partial view with two buttons, a message with link to cookie page. Each button is in its own <Form> to ensure it will always work even with javascript disabled
 
 ### Integration with ASP.NET MVC website:
-To ensure the ActionFilterAttribute is invoked add before definition of each Controller class
-* `[CookieConsent]`
-Where CookieConsent is the class name of the ActionFilterAttribute without the 'Attribute' 
-To ensure the Consent UI appears on every page add to _Layout.cshtml below menu and before @RenderBody
-* `@if (CookieConsent.AskCookieConsent(ViewContext))
-* {
-*    @Html.Partial("_CookieConsentMessage")
-* }`
+* To ensure the ActionFilterAttribute is invoked add before definition of each Controller class
+```[CookieConsent]```
+* To ensure the Consent UI appears on every page add to _Layout.cshtml below menu and before @RenderBody
+```@if (CookieConsent.AskCookieConsent(ViewContext))
+{
+    @Html.Partial("_CookieConsentMessage")
+}```
 		
