@@ -19,14 +19,14 @@ Unless otherwise stated the content of this project does not constitute any form
 - Roles and Responsibilities of a Data Controller
 - Roles and Responsibilities of a Data Processor
 
-## GDPR Requirements
+## Key GDPR Requirements
 - Complying with the responsibilities of a Data Controller as required by [GDPR Article 24](https://gdpr-info.eu/art-24-gdpr/)
 
 
 ## Functional Specifications with links to reference implementations
 - Documentation useful to demonstrate compliance with the responsibilities of a Data Controller
-  - Design Documentation to be created when developing a website
-  - Processing Documentation to be created when operating a website
+  - Design Documentation 
+  - Operating Documentation 
 
 ## Source of information 
 
