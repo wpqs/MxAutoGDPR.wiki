@@ -11,12 +11,12 @@ The content of this project does not constitute any form of professional advice.
 
 ## Supported Stacks
 
-- [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/wiki/Windows,-IIS,-SQL-Server,-ASP.NET-Core-2.0-MVC---How-to-integrate-in-your-own-project)
+- [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20)
 
 ## Background information about GDPR
 - [Scope of GDPR](https://github.com/wpqs/GDPR-Samples/wiki/Backgroud:-Scope-of-GDPR)
-- [What is personal data](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-is-personal-data%3F) 
-- What are the rights of Data Subjects?
+- [What is personal data?](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-is-personal-data%3F) 
+- [What are the rights of Data Subjects?](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-are-Rights-of-Data-Subjects%3F) 
 - Lawful processing of personal data 
 - Roles and Responsibilities
   - Data Controller
