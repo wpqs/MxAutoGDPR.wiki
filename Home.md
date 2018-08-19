@@ -95,7 +95,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - Proposed change in purposes for which the personal data was collected or way it is processed
        - Notification of a Data Breach
 
-## Source of information 
+## Sources of information 
 
 ### About GDPR
 
