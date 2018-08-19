@@ -11,7 +11,7 @@ There are three main elements to this solution:
 * **Consent UI** - a partial view with two buttons, a message with link to cookie page. Each button is in its own <Form> to ensure it will always work even with javascript disabled
 
 ### Integration with ASP.NET MVC website:
-1. Copy the following files from the sample into the same folders in your project
+1. Copy the following files from the [sample WebApp](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp) into the same folders in your project
 * Filters\CookieConsentAttribute.cs
 * Services\CookieConsent.cs
 * Controllers\SiteController.cs
