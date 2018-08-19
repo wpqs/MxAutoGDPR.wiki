@@ -6,7 +6,7 @@
 
 ### Overview
 There are three main elements to this solution:
-* **ActionFilterAttribute** - middleware that handles all calls to the website, checks/sets the consent cookie and sets the viewBag values to control the display of the consent UI
+* **ActionFilterAttribute** - middleware that processes calls to the website, checks/sets the consent cookie and sets the viewBag values to control the display of the consent UI
 * **SiteController** - a controller that handles the form actions from the Consent UI - sets the cookie and redirects to the page needed to handle the given url and query.
 * **Consent UI** - a partial view with two buttons, a message with link to cookie page. Each button is in its own <Form> to ensure it will always work even with javascript disabled
 
