@@ -15,8 +15,8 @@ The content of this project does not constitute any form of professional advice.
 
 ## Background information about GDPR
 - [Scope of GDPR](https://github.com/wpqs/GDPR-Samples/wiki/Backgroud:-Scope-of-GDPR)
-- What is personal data and what are the rights of Data Subjects?
-- Special types of personal data
+- [What is personal data](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-is-personal-data%3F) 
+- What are the rights of Data Subjects?
 - Lawful processing of personal data 
 - Roles and Responsibilities
   - Data Controller
