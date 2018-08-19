@@ -29,9 +29,10 @@ Unless otherwise stated the content of this project does not constitute any form
 
 ### Regulations related to GDPR
 #### Cookies
-- [EU Directive on privaty and electronic communications (Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+- [EU Directive on privaty and electronic communications (EU Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 - [EU Internet Handbook - Cookies](http://ec.europa.eu/ipg/basics/legal/cookies/index_en.htm) information about Cookies and advice about implementation including sample Javascript to display an appropriate banner.
 - [UK The Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) implementation of EU Directive on privaty and electronic communications into English law. 
+- [Optanon Cookie Website](https://www.cookielaw.org/the-cookie-law/) provides a commercial service for the implementation of the EU Cookie Law on websites, but also gives much helpful information 
 
 
 
