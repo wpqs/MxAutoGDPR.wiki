@@ -14,7 +14,7 @@ The content of this project does not constitute any form of professional advice.
 - [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/wiki/Windows,-IIS,-SQL-Server,-ASP.NET-Core-2.0-MVC---How-to-integrate-in-your-own-project)
 
 ## Background information about GDPR
-- Scope of GDPR
+- [Scope of GDPR](https://github.com/wpqs/GDPR-Samples/wiki/Backgroud:-Scope-of-GDPR)
 - What is personal data and what are the rights of Data Subjects?
 - Special types of personal data
 - Lawful processing of personal data 
@@ -29,8 +29,8 @@ These requirements assume you are determining the purposes and means of processi
 - Automated individual decision-making, including profiling - [GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/) 
 - Provision of Security for personal data - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
 - Obtaining consent from a Data Subject [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [8](https://gdpr-info.eu/art-8-gdpr/)
-  - Website terms must be presented in way that makes them easily accessible and use clear and plain language  
   - It should be as easy to revoke consent as give it
+  - Website terms must be presented in way that makes them easily accessible and use clear and plain language  
   - Consent must freely given and informed. Any decision to deny consent for the storage and processing of personal data should not prevent access to services that do not require such data. 
 - Rights of Data Subjects
   - Access to their personal data (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
