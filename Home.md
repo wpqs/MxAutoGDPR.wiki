@@ -28,14 +28,18 @@ These requirements assume you are determining the purposes and means of processi
 - Lawful processing of personal data - [GDPR Article 5](https://gdpr-info.eu/art-5-gdpr/)
 - Automated individual decision-making, including profiling - [GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/) 
 - Provision of Security for personal data - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
-- Obtaining freely given and informed consent from a Data Subject - [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [8](https://gdpr-info.eu/art-8-gdpr/)
-- Clarity of terms
+- Obtaining consent from a Data Subject [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [8](https://gdpr-info.eu/art-8-gdpr/)
+  - Website terms must use clear and plain language and also be presented in way that makes them easily accessible 
+  - Consent must freely given and informed
+  - It should be as easy to revoke consent as give it
+  - Provision of services should only depend upon consent for the storage and processing of personal data only when such data is entirely necessary for the provision of the service  
 - Providing copies of personal data (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
-- Right to rectification of personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
-- Right to erasure of personal data - [GDPR Article 17](https://gdpr-info.eu/art-17-gdpr/)
-- Right to restrict the processing of personal data - [GDPR Article 18](https://gdpr-info.eu/art-18-gdpr/)
-- Right to restrict communications from the website - 
-- Right to portability of personal data - [GDPR Article 20](https://gdpr-info.eu/art-20-gdpr/)
+- Rights of Data Subjects
+  - Rectification of incorrect personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
+  - Erasure of personal data (Right to be Forgotten) - [GDPR Article 17](https://gdpr-info.eu/art-17-gdpr/)
+  - Restrict the processing of personal data - [GDPR Article 18](https://gdpr-info.eu/art-18-gdpr/)
+  - Restrict communications from the website - 
+  - Portability of personal data - [GDPR Article 20](https://gdpr-info.eu/art-20-gdpr/)
 - Responsibilities of a Data Controller - [GDPR Article 24](https://gdpr-info.eu/art-24-gdpr/)
   - Need to keep records of processing activities [GDPR Article 30](https://gdpr-info.eu/art-30-gdpr/)
   - Data Protection Impact Assessments - [GDPR Article 35](https://gdpr-info.eu/art-35-gdpr/)
