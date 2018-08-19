@@ -33,7 +33,7 @@ These requirements assume you are determining the purposes and means of processi
   - It should be as easy to revoke consent as give it
   - Consent must freely given and informed. Any decision to deny consent for the storage and processing of personal data should not prevent access to services that do not require such data. 
 - Rights of Data Subjects
-  - Given access to personal data held by the website (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
+  - Access to their personal data (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
   - Rectification of incorrect personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
   - Erasure of personal data (Right to be Forgotten) - [GDPR Article 17](https://gdpr-info.eu/art-17-gdpr/)
   - Restrict the processing of personal data - [GDPR Article 18](https://gdpr-info.eu/art-18-gdpr/)
