@@ -44,11 +44,11 @@ These requirements assume you are determining the purposes and means of processi
  
 ## Functional Specifications with links to reference implementations
 
-### Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
+Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
   - Design Documentation 
   - Operating Documentation
   
-### Website features that help demonstrate compliance with GDPR and other regulations
+Website features that help demonstrate compliance with GDPR and other regulations
    - Cookie Consent
    - Login
      - Asking users to check and update their personal data when its use period has expired
