@@ -45,7 +45,7 @@ These requirements assume you are determining the purposes and means of processi
 ## Functional Specifications with links to reference implementations
 
 Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
-  - Design Documentation 
+  - [Design Documentation](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Design-aspects-of-GDPR)
   - Operating Documentation
   
 Website features that help demonstrate compliance with GDPR and other regulations
