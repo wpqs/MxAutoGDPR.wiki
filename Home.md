@@ -19,13 +19,21 @@ Unless otherwise stated the content of this project does not constitute any form
 ## Functional Specifications with links to reference implementations
 
 
-## Source of information about GDPR
+## Source of information 
+
+### About GDPR
 
 - [GDPR website](https://gdpr-info.eu) presenting the official Regulation (EU) 2016/679 (General Data Protection Regulation) in the current version of the OJ L 119, 04.05.2016; cor. OJ L 127, 23.5.2018. 
 - [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf) providing the implementation of GDPR in English law.
-- [Information Commissioner's Office(ICO) guide to GDPR](https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/). The ICO is the UK Supervisory Authority - i.e. independent public authority established by a Member State pursuant to [Article 51](https://gdpr-info.eu/art-51-gdpr/)
+- [Information Commissioner's Office(ICO) guide to GDPR](https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/). The ICO is the UK Supervisory Authority; the independent public authority established by a Member State pursuant to [GDPR Article 51](https://gdpr-info.eu/art-51-gdpr/)
 
-## Regulations related to GDPR
+### Regulations related to GDPR
+#### Cookies
+- [EU Directive on privaty and electronic communications (Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+- [EU Internet Handbook - Cookies](http://ec.europa.eu/ipg/basics/legal/cookies/index_en.htm) information about Cookies and advice about implementation including sample Javascript to display an appropriate banner.
+- [UK The Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) implementation of EU Directive on privaty and electronic communications into English law. 
+
+
 
 
 
