@@ -14,13 +14,15 @@ Unless otherwise stated the content of this project does not constitute any form
 - [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/wiki/Windows,-IIS,-SQL-Server,-ASP.NET-Core-2.0-MVC---How-to-integrate-in-your-own-project)
 
 ## Background information about GDPR
-- What is personal data and the rights of Data Subjects
+- What is personal data and what are the rights of Data Subjects?
 - Special types of personal data 
 - Roles and Responsibilities of a Data Controller
 - Roles and Responsibilities of a Data Processor
 
 ## Key GDPR Requirements
-- Complying with the responsibilities of a Data Controller as required by [GDPR Article 24](https://gdpr-info.eu/art-24-gdpr/)
+- Responsibilities of a Data Controller [GDPR Article 24](https://gdpr-info.eu/art-24-gdpr/)
+  - Need to keep records of processing activities [GDPR Article 30](https://gdpr-info.eu/art-30-gdpr/)
+- Provision of Security for personal data
 
 
 ## Functional Specifications with links to reference implementations
