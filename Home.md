@@ -47,8 +47,9 @@ These requirements assume you are determining the purposes and means of processi
 Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
   - [Design Documentation](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Design-aspects-of-GDPR)
   - [Operating Documentation](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Operational-aspects-of-GDPR)  
+
 Website features that help demonstrate compliance with GDPR and other regulations
-   - Cookie Consent
+   - [Cookie Consent](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Cookie-Consent)
    - Login
      - Asking users to check and update their personal data when its use period has expired
    - Terms & Conditions page - provide specific section for GDPR
