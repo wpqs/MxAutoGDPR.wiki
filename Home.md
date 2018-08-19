@@ -29,10 +29,9 @@ These requirements assume you are determining the purposes and means of processi
 - Automated individual decision-making, including profiling - [GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/) 
 - Provision of Security for personal data - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
 - Obtaining consent from a Data Subject [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [8](https://gdpr-info.eu/art-8-gdpr/)
-  - Website terms must use clear and plain language and also be presented in way that makes them easily accessible 
-  - Consent must freely given and informed
+  - Website terms must be presented in way that makes them easily accessible and use clear and plain language  
   - It should be as easy to revoke consent as give it
-  - Provision of services should only depend upon consent for the storage and processing of personal data only when such data is entirely necessary for the provision of the service  
+  - Consent must freely given and informed. Any decision to deny consent for the storage and processing of personal data should not prevent access to services that do not require such data. 
 - Providing copies of personal data (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
 - Rights of Data Subjects
   - Rectification of incorrect personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
