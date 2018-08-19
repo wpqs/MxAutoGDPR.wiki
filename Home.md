@@ -25,42 +25,59 @@ Unless otherwise stated the content of this project does not constitute any form
 ## Key GDPR Requirements
 These requirements assume you are determining the purposes and means of processing and there is no written contract defining your role as a Data Processor. Therefore you are acting as a Data Controller.
   
-- Lawful processing of personal data - [GDPR Article 5](https://gdpr-info.eu/art-5-gdpr/) 
+- Lawful processing of personal data - [GDPR Article 5](https://gdpr-info.eu/art-5-gdpr/)
 - Automated individual decision-making, including profiling - [GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/) 
 - Provision of Security for personal data - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
-- Obtaining free consent from a Data Subject - [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [GDPR Article 8](https://gdpr-info.eu/art-8-gdpr/)
+- Obtaining free informed consent from a Data Subject - [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [GDPR Article 8](https://gdpr-info.eu/art-8-gdpr/)
+- Clarity of terms
 - Providing copies of personal data to the data subject (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [GDPR Article 13](https://gdpr-info.eu/art-13-gdpr/), GDPR Article 15](https://gdpr-info.eu/art-15-gdpr/) 
 - Right to rectification of personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
 - Right to erasure of personal data - [GDPR Article 17](https://gdpr-info.eu/art-17-gdpr/)
 - Right to restrict the processing of personal data - [GDPR Article 18](https://gdpr-info.eu/art-18-gdpr/)
+- Right to restrict communications from the website - 
 - Right to portability of personal data - [GDPR Article 20](https://gdpr-info.eu/art-20-gdpr/)
-
 - Responsibilities of a Data Controller - [GDPR Article 24](https://gdpr-info.eu/art-24-gdpr/)
   - Need to keep records of processing activities [GDPR Article 30](https://gdpr-info.eu/art-30-gdpr/)
   - Data Protection Impact Assessments - [GDPR Article 35](https://gdpr-info.eu/art-35-gdpr/)
-  - Implementation of management processes
-    - Notification of Data Subjects about data breaches - [GDPR Article 34](https://gdpr-info.eu/art-34-gdpr/) 
-
+  - Notification of Data Subjects about data breaches - [GDPR Article 34](https://gdpr-info.eu/art-34-gdpr/)
+  - Ensure regular testing, assessing, evaluating and improving the effectiveness of technical and organisational measure to ensure the security of processing - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
+ 
 ## Functional Specifications with links to reference implementations
+
 ### Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
   - Design Documentation 
   - Operating Documentation
+  
 ### Website features that help demonstrate compliance with GDPR and other regulations
    - Cookie Consent
    - Login
      - Asking users to check and update their personal data when its use period has expired
-   - Terms & Conditions page
+   - Terms & Conditions page - provide specific section for GDPR
      - Rights of the Data Subject and how they are upheld by the website
-     - How make a complaint
-     - How to obtain, change or delete personal data
+     - How make a complaint to Data Controller or Supervisory Authority
+     - List categories of personal data together with description
+     - How to 
+       - obtain, change or delete personal data
+       - change inaccurate personal data or delete it
+       - change who has access to your personal data
+       - generate a data subject request 
+       - request a review of automated decision  
+       - request stop of communications
+       - request restriction of processing
+       - revoke consent  
+       - delete your account - what is not deleted
      - General details about the security for personal data
        - categories of personal data that are encrypted, pseudonymised, minimised, etc
        - mechanisms implemented to ensure personal data kept confidential
        - mechanisms to ensure the availability of the website, restore data, etc 
      - Contact details for the Data Controller
+     - Where processing is done
    - Account Settings
+     - Confirmation that user is an adult (16 years or older)
      - Adding, deleting or changing personal data
      - Restricting the processing of personal data
+     - Restricting communications from the website
+     - Revoking consents
      - Settings to control visibility of personal data to others (default private) 
      - Importing and exporting your personal data
      - Sending requests to the Data Controller
@@ -68,12 +85,15 @@ These requirements assume you are determining the purposes and means of processi
      - Report Generation
        - Data Subject Report
        - Automated Decision Making Report
+     - Account deletion
+     - Reporting defects
     - Admin page (only accessible to the Data Controller)
      - Shutting down the website or restricting services
      - Sending email notifications to Data Subjects (individual, categories or all)
        - Change in Terms & Conditions
+       - Change in details about their personal data (time before expiry, transfers, etc)
+       - Proposed change in purposes for which the personal data was collected or way it is processed
        - Notification of a Data Breach
-   
 
 ## Source of information 
 
