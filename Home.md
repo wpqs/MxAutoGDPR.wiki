@@ -30,7 +30,7 @@ These requirements assume you are determining the purposes and means of processi
 - Provision of Security for personal data - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
 - Obtaining free informed consent from a Data Subject - [GDPR Article 7](https://gdpr-info.eu/art-7-gdpr/) and [GDPR Article 8](https://gdpr-info.eu/art-8-gdpr/)
 - Clarity of terms
-- Providing copies of personal data to the data subject (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [GDPR Article 13](https://gdpr-info.eu/art-13-gdpr/), [GDPR Article 15](https://gdpr-info.eu/art-15-gdpr/) 
+- Providing copies of personal data to the data subject (Data Subject Report) - [GDPR Article 12](https://gdpr-info.eu/art-12-gdpr/), [13](https://gdpr-info.eu/art-13-gdpr/), [15](https://gdpr-info.eu/art-15-gdpr/) 
 - Right to rectification of personal data - [GDPR Article 16](https://gdpr-info.eu/art-16-gdpr/)
 - Right to erasure of personal data - [GDPR Article 17](https://gdpr-info.eu/art-17-gdpr/)
 - Right to restrict the processing of personal data - [GDPR Article 18](https://gdpr-info.eu/art-18-gdpr/)
