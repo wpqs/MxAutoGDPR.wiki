@@ -17,10 +17,10 @@ The content of this project does not constitute any form of professional advice.
 - [Scope of GDPR](https://github.com/wpqs/GDPR-Samples/wiki/Backgroud:-Scope-of-GDPR)
 - [What is personal data?](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-is-personal-data%3F) 
 - [What are the rights of Data Subjects?](https://github.com/wpqs/GDPR-Samples/wiki/Background:-What-are-Rights-of-Data-Subjects%3F) 
-- Lawful processing of personal data 
+- [Lawful processing of personal data](https://github.com/wpqs/GDPR-Samples/wiki/Background:-Lawful-Processing-of-Personal-Data) 
 - Roles and Responsibilities
-  - Data Controller
-  - Data Processor
+  - [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Background:-Roles-and-Responsibilities-of-Controllers) 
+  - [Data Processor](https://github.com/wpqs/GDPR-Samples/wiki/Background:-Roles-and-Responsibilities-of-Processors)
 
 ## Key GDPR Requirements
 These requirements assume you are determining the purposes and means of processing and there is no written contract defining your role as a Data Processor. Therefore you are acting as a Data Controller.
