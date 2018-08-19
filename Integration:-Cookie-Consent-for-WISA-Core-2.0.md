@@ -23,8 +23,8 @@ There are three main elements to this solution:
 ```
 [CookieConsent]
 ```
-3. Edit Views\Shared\_Layout.cshtml to ensure the Consent UI appears on every page and add the following below menu and before @RenderBody
-
+3. Edit Views\Shared\_Layout.cshtml and add the following below the menu items and before `@RenderBody` to ensure the Consent UI appears when AskCookieConsent is set
+ 
 ```
 @if (CookieConsent.AskCookieConsent(ViewContext))
 {
