@@ -42,12 +42,11 @@ These requirements assume you are determining the purposes and means of processi
   - Notification of Data Subjects about data breaches - [GDPR Article 34](https://gdpr-info.eu/art-34-gdpr/)
   - Ensure regular testing, assessing, evaluating and improving the effectiveness of technical and organisational measure to ensure the security of processing - [GDPR Article 32](https://gdpr-info.eu/art-32-gdpr/)
  
-## Functional Specifications with links to reference implementations
+## Implementation of GDPR Requirements
 
 Documentation useful to help demonstrate compliance with the responsibilities of a Data Controller
   - [Design Documentation](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Design-aspects-of-GDPR)
-  - Operating Documentation
-  
+  - [Operating Documentation](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Operational-aspects-of-GDPR)  
 Website features that help demonstrate compliance with GDPR and other regulations
    - Cookie Consent
    - Login
