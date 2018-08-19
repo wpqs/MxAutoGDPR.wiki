@@ -7,7 +7,7 @@ This project aims to help micro and small development shops building websites co
 
 ### Disclaimer
 
-Unless otherwise stated the content of this project does not constitute any form of professional advice. It is intended only to raise awareness of some of the issues (but not all of them) which you need to discuss with appropriate professionals and then implement in your software. The information is provided as a public benefit without charge and seeks to stimulate debate.
+The content of this project does not constitute any form of professional advice. It is intended only to raise awareness of some, but not all, of the issues you need to discuss with appropriate professionals before implementing your software. The information is provided as a public benefit without charge and seeks to stimulate debate.
 
 ## Supported Stacks
 
