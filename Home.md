@@ -9,7 +9,7 @@ This project aims to help micro and small development shops building websites co
 
 The content of this project does not constitute any form of professional advice. It is intended only to raise awareness of some, but not all, of the issues you need to discuss with appropriate professionals before implementing your software. The information is provided as a public benefit without charge and seeks to stimulate debate.
 
-## Supported Stacks
+## Supported Technology Stacks
 
 - [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20)
 
