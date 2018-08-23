@@ -3,7 +3,7 @@
 The European Union (EU) [General Data Protection Regulations](https://gdpr-info.eu) (GDPR) apply to almost everyone developing or operating a website used by people in the EU. If you are selling good or services from such a website then these regulations apply even if you're not located in the EU. The fines for flouting the regulations can be 
 substantial; 10 Million EUR, or 2% of total worldwide turnover.
 
-This project aims to help micro and small development shops building websites comply with GDPR and similar regulations with the minimum amount of effort. It might also prove a useful resource for larger organisations by helping to define the requirements for GDPR, providing reference implementations on a variety of technology stacks, and providing a forum for discussion. 
+This project aims to help micro and small development shops building websites comply with GDPR and similar regulations by providing information and reference implementations on a variety of technology stacks. It might also prove a useful resource for larger organisations by helping to define the requirements for GDPR, providing reference implementations on a variety of technology stacks, and providing a forum for discussion. 
 
 ### Disclaimer
 
