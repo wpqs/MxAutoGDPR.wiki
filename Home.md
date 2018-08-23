@@ -3,11 +3,17 @@
 The European Union (EU) [General Data Protection Regulations](https://gdpr-info.eu) (GDPR) apply to almost everyone developing or operating a website used by people in the EU. If you are selling good or services from such a website then these regulations apply even if you're not located in the EU. The fines for flouting the regulations can be 
 substantial; 10 Million EUR, or 2% of total worldwide turnover.
 
-This project aims to help micro and small development shops building websites comply with GDPR and similar regulations by providing information and reference implementations on a variety of technology stacks. It might also prove a useful resource for larger organisations by helping to define the requirements for GDPR, providing reference implementations on a variety of technology stacks, and providing a forum for discussion. 
+This project aims to help micro and small development shops building websites comply with GDPR and similar regulations by providing information and reference implementations on a variety of technology stacks. It might also prove a useful resource for larger organisations by by helping to clarify the essential requirements for GDPR and providing a forum for discussion. 
 
 ### Disclaimer
 
 The content of this project does not constitute any form of professional advice. It is intended only to raise awareness of some, but not all, of the issues you need to discuss with appropriate professionals before implementing your software. The information is provided as a public benefit without charge and seeks to stimulate debate.
+
+## Discussions and information about GDPR
+
+- [Latest News](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Latest-News)
+- [Current and historial Legal Cases](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Legal-Cases)
+- [Forums and Issues](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Forums)
 
 ## Supported Technology Stacks
 
