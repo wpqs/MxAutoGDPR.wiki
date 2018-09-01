@@ -4,7 +4,7 @@
 
 ## Done
 
-*  [v.1.0.0.0](https://github.com/wpqs/GDPR-Samples/releases) Cookie message and delete consen
+*  [v.1.0.0.0](https://github.com/wpqs/GDPR-Samples/releases) Cookie message and delete consent
 
 ## Todo List
 
