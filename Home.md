@@ -17,7 +17,7 @@ The content of this project does not constitute any form of professional advice.
 
 ## Supported Technology Stacks
 
-- [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20)
+- [Windows, IIS, SQL Server, ASP.NET Core 2.0 MVC](https://github.com/wpqs/GDPR-Samples/wiki/Stacks:-WISA)
 
 ## Background information about GDPR
 - [Scope of GDPR](https://github.com/wpqs/GDPR-Samples/wiki/Backgroud:-Scope-of-GDPR)
