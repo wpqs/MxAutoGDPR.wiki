@@ -2,6 +2,9 @@
 
 * [Source Code](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20)
 
+## Done
+
+* v1.0.0.0 Cookie message and delete consent
 
 ## Todo List
 
