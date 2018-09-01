@@ -1,0 +1,2 @@
+
+* May 2018: Austrian data privacy activist Max Schrems has filed EUR 7 billion claims against Facebook and Google under GDPR. [Silicon Republic](https://www.siliconrepublic.com/enterprise/max-schrems-gdpr)
