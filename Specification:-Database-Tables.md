@@ -1,4 +1,7 @@
-# Description
+# What is required
+
+
+# How the requirements can be met
 
 GDPR Compliance is facilitated by designing the database with the following tables:
 
