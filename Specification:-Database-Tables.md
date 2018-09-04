@@ -1,11 +1,24 @@
 GDPR Compliance is facilitated by designing the database with the following tables:
 
-### Personal Data Registry (PDR) Table
+### Personal Data Schema (PDS) Table
 
-This table records use of tables and
+The PDS table records the fields in the database schema which contain personal data. It contains:
+  * Field Name: name of the field in the schema (string)
+  * Table Name: name of the table containing the schema field (string)
+  * Display Name: name of the schema field as described to the user (string)
+  * Data type: data type of the schema field; integer, string, date, etc (int)
+  * Data type: type of personal data; basic, confidential, special, etc (int)
+  * Sources: possible sources of the data (string, semi-colon delimited)
+  * Consent Storage: 0= consent is optional, 1= consent is needed to store this data (int)
+  * Consent Public: 0= consent is optional, 1= consent is needed to publicly display this data (int
+  * Consent Refusal: Implications of refusing to give consent (long string)
+
+  
+ 
+  
 
 ### Registration Personal Data (RPD) Table 
-This table contains the record created when a user registers with the website.
+The RPD table contains the record created when a user registers with the website.
   * Email address
   * Name (First, Last)
   * User name
@@ -17,21 +30,21 @@ This table contains the record created when a user registers with the website.
   * AccountDeleted: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
   * Standard GDPR fields - see below
 
-### Basic Personal Data (BPD) Table
-This table contains records of personal data for a given user that do not need any special measures
+### Basic Personal Data (BPD) Tables
+BDP tables contain records of personal data for a given user that do not need any special measures
   * Foreign key to Standard Personal Information Table
   * Standard GDPR fields - see below
   * Other fields containing personal data - not special or secure
 
-### Secure Personal Information (SPD) Table
-This table contains records of personal data for a given user that need to be encrypted, etc
+### Secure Personal Information (SPD) Tables
+SPD tables contain records of personal data for a given user that are confidential so need be encrypted, etc
   * Foreign key to Standard Personal Information Table
   * Standard GDPR fields - see below
   * Other fields containing sensitive personal data like credit card details
 
 # Standard GDPR fields 
 
-The following fields need to be included in any table holding personal data
+The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
 
 * ConsentType: int
   * 0=not given
@@ -44,6 +57,8 @@ The following fields need to be included in any table holding personal data
 * Created: date the record was created
 * LastUpdate: date the user last updated or reviewed the record 
 * NextUpdate: date the user is due to update or review the record
+* Source: where the data came from, if not the user (string)
+
 
 
 
