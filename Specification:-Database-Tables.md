@@ -4,7 +4,7 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 
 The PDS table records the fields in the database schema which contain personal data. It contains:
   * **Created**: date record was created (records cannot be edited or deleted)
-  * **CreatorID:** Foreign key to RPD record of person who created the record 
+  * **CreatorID:** Foreign key to RPD record of person who created the record (Data Controller) 
   * **Field Name**: name of the field in the schema (string)
   * **Table Name**: name of the table containing the schema field (string)
   * **Display Name**: name of the schema field as described to the user (string)
