@@ -1,3 +1,8 @@
+# What is required
+
+
+# How the requirements can be met
+
 * Confirmation that user is an adult (16 years or older)
 * Adding, deleting or changing personal data
 * Restricting the processing of personal data
@@ -12,3 +17,8 @@
 * Automated Decision Making Report
 * Account deletion
 * Reporting defects
+
+# Reference Implementations
+
+* [WISA Core 2.0 MVC - Integration of Cookie-Consent](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Cookie-Consent-for-WISA-Core-2.0)
+
