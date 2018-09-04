@@ -1,6 +1,6 @@
 Links to news about GDPR
 
-- [Germany - first member state to implement GDPR](https://www.twobirds.com/en/news/articles/2017/germany/germany-is-the-first-eu-member-state-to-enact-new-data-protection-act-to-align-with-the-gdpr)
+- [Bird & Bird](https://www.twobirds.com/en/news/articles/2017/germany/germany-is-the-first-eu-member-state-to-enact-new-data-protection-act-to-align-with-the-gdpr) - Germany becomes first member state to implement GDPR
 
 - [GDPR News Digest](https://www.dataiq.co.uk/gdpr-news) - UK based website containing news, views and progress
 
