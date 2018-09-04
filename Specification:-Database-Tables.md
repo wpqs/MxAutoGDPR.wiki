@@ -4,11 +4,19 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 
 ### Personal Data Registry (PDR) Table
 
+This table records use of tables and
+
 ### Registration Personal Data (RPD) Table 
 This table contains the record created when a user registers with the website.
   * Email address
   * Name (First, Last)
   * User name
+  * ChildFlag: 1=user < 16 years old, else 0
+  * StopComms: 1=stop sending all communications to user
+  * RestrictProc: 1=restricting processing for this user
+  * LastLogin: date of the user's last login
+  * LoginCount: number of logins since last update - see Standard GDPR fields
+  * AccountDeleted: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
   * Standard GDPR fields - see below
 
 ### Basic Personal Data (BPD) Table
