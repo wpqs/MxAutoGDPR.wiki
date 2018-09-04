@@ -57,10 +57,10 @@ SPD tables contain records of personal data for a given user that are confidenti
 
 ### Website Terms Table - website terms and conditions
 
-  * **Id **(GUID)
+  * **Id** (GUID)
   * **Created** (Date)
   * **Published** (Date) - date T&C published
-  * **Link **  link to HTML containing the terms and conditions
+  * **Link** link to HTML containing the terms and conditions
   * **Hash** hash value of HTML
 
 ### User Terms Table - User acceptance of Terms and Conditions 
