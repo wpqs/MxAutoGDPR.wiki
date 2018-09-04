@@ -22,9 +22,15 @@ GDPR Compliance is facilitated by adding the following database tables
 
 
 
-Standard GDPR fields - fields to be included in any table holding personal data
+### Standard GDPR fields - fields to be included in any table holding personal data
 
-* ConsentType: int 0=not given, 1=explicit, 2=ImpliedByUse, 3=impliedByContract, 4=impliedByStatute, 5=impliedByObligation) 
+* ConsentType: int
+  * 0=not given
+  * 1=explicit
+  * 2=ImpliedByUse
+  * 3=impliedByContract
+  * 4=impliedByStatute
+  * 5=impliedByObligation 
 * PublicFields: semicolon delimited string with names of fields for which the user has granted public access)
 * CreateDate: date the record was created
 * LastUpdate: date the user last updated or reviewed the record 
