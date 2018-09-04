@@ -12,7 +12,10 @@ The PDS table records the fields in the database schema which contain personal d
   * Consent Storage: 0= consent is optional, 1= consent is needed to store this data (int)
   * Consent Public: 0= consent is optional, 1= consent is needed to publicly display this data (int
   * Consent Refusal: Implications of refusing to give consent (long string)
-
+  * Processing Basis: Legal basis of processing this information (long string)
+  * Processing Purpose: What is the field used for, why does the website need it, how will it be processed, etc (long string)
+  * Processing Flags: 0000=none, 0001=user may restrict processing
+  * Processing Automated: Foreign Key to AutoDecisionProc table - see below
   
  
   
@@ -42,7 +45,10 @@ SPD tables contain records of personal data for a given user that are confidenti
   * Standard GDPR fields - see below
   * Other fields containing sensitive personal data like credit card details
 
-# Standard GDPR fields 
+# Supporting Information
+### AutoDecisionProc Table
+
+### Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
 
