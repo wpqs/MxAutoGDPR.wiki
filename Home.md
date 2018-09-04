@@ -84,7 +84,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - mechanisms to ensure the availability of the website, restore data, etc 
      - Contact details for the Data Controller
      - Where processing is done
-   - Account Settings
+   - [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
      - Confirmation that user is an adult (16 years or older)
      - Adding, deleting or changing personal data
      - Restricting the processing of personal data
@@ -99,7 +99,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - Automated Decision Making Report
      - Account deletion
      - Reporting defects
-    - Admin page (only accessible to the Data Controller)
+    - [Data Controller page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Page)
      - Shutting down the website or restricting services
      - Sending email notifications to Data Subjects (individual, categories or all)
        - Change in Terms & Conditions
