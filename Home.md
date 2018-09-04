@@ -59,7 +59,7 @@ Documentation useful to help demonstrate compliance with the responsibilities of
   - [Code of Conduct](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Code-of-Conduct)  
 
 Website features that help demonstrate compliance with GDPR and other regulations
-   - [Database Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+   - [Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
    - [Cookie Consent](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Cookie-Consent)
    - Login
      - Asking users to check and update their personal data when its use period has expired
