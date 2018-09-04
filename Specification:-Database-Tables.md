@@ -73,6 +73,8 @@ SPD tables contain records of personal data for a given user that are confidenti
 ### AutoDecisionProc Table
   * [not yet defined]
 
+(needs to be a table as same PDS fields can be used by multiple processes and one process can use multiple PDS fields)
+
 ### Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
