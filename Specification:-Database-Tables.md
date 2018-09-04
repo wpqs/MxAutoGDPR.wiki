@@ -3,92 +3,92 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 ### Personal Data Schema (PDS) Table
 
 The PDS table records the fields in the database schema which contain personal data. It contains:
-  * Created: date record was created (records cannot be edited or deleted)
-  * CreatorID: Foreign key to RPD record of person who created the record 
-  * Field Name: name of the field in the schema (string)
-  * Table Name: name of the table containing the schema field (string)
-  * Display Name: name of the schema field as described to the user (string)
-  * Data type: data type of the schema field; integer, string, date, etc (int)
-  * Data type: type of personal data; basic, confidential, special, etc (int)
-  * Sources: possible sources of the data (string, semi-colon delimited)
-  * Consent Storage: 0= consent is optional, 1= consent is needed to store this data (int)
-  * Consent Public: 0= consent is optional, 1= consent is needed to publicly display this data (int
-  * Consent Refusal: Implications of refusing to give consent (long string)
-  * Processing Basis: Legal basis of processing this information (long string)
-  * Processing Purpose: What is the field used for, why does the website need it, how will it be processed, etc (long string)
-  * Processing Flags: 0000=none, 0001=user may restrict processing (int)
-  * Processing Automated: Foreign Key to AutoDecisionProc table - see below
-  * Storage Protection: link to HTML with details about encryption, pseudonymisation, security, backups, restore, etc
-  * Storage Duration: how long the information will be stored, frequency of Update/Delete in months (int)
-  * Storage Justification: justification for Storage Duration (string)
-  * Storage Archiving: link to HTML with details about archiving of the data
-  * Access Roles: details of the system roles and the type of access they have to the information (long string)
-  * Access Setting: default type of access (private, public) and how the user can change access to the data
-  * Access External: 0=no external access permitted, 1=access permitted to external systems
-  * Transfer Recipients: array of information about people or organisations that might receive the data (json)
+  * **Created**: date record was created (records cannot be edited or deleted)
+  * **CreatorID:** Foreign key to RPD record of person who created the record 
+  * **Field Name**: name of the field in the schema (string)
+  * **Table Name**: name of the table containing the schema field (string)
+  * **Display Name**: name of the schema field as described to the user (string)
+  * **Data type**: data type of the schema field; integer, string, date, etc (int)
+  * **Data type**: type of personal data; basic, confidential, special, etc (int)
+  * **Sources**: possible sources of the data (string, semi-colon delimited)
+  * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int)
+  * **Consent Public**: 0= consent is optional, 1= consent is needed to publicly display this data (int
+  * **Consent Refusal**: Implications of refusing to give consent (long string)
+  * **Processing Basis**: Legal basis of processing this information (long string)
+  * **Processing Purpose**: What is the field used for, why does the website need it, how will it be processed, etc (long string)
+  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int)
+  * **Processing Automated**: Foreign Key to AutoDecisionProc table - see below
+  * **Storage Protection**: link to HTML with details about encryption, pseudonymisation, security, backups, restore, etc
+  * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
+  * **Storage Justification**: justification for Storage Duration (string)
+  * **Storage Archiving**: link to HTML with details about archiving of the data
+  * **Access Roles**: details of the system roles and the type of access they have to the information (long string)
+  * **Access Setting**: default type of access (private, public) and how the user can change access to the data
+  * **Access External**: 0=no external access permitted, 1=access permitted to external systems
+  * **Transfer Recipients**: array of information about people or organisations that might receive the data (json)
     * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record created when a user registers with the website.
-  * Email address
-  * Name (First, Last)
-  * User name
-  * ChildFlag: 1=user < 16 years old, else 0
-  * StopComms: 1=stop sending all communications to user
-  * RestrictProc: 1=restricting processing for this user
-  * LastLogin: date of the user's last login
-  * LoginCount: number of logins since last update - see Standard GDPR fields
-  * AccountDeleted: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
-  * Standard GDPR fields - see below
+  * **Email address**
+  * **Name** (First, Last)
+  * **User name**
+  * **ChildFlag**: 1=user < 16 years old, else 0
+  * **StopComms**: 1=stop sending all communications to user
+  * **RestrictProc**: 1=restricting processing for this user
+  * **LastLogin**: date of the user's last login
+  * **LoginCount**: number of logins since last update - see Standard GDPR fields
+  * **AccountDeleted**: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
+  * **Standard GDPR fields** - see below
 
 ### Basic Personal Data (BPD) Tables
 BDP tables contain records of personal data for a given user that do not need any special measures
-  * RpdID: Foreign key to RPD record
-  * Standard GDPR fields - see below
+  * **RpdID**: Foreign key to RPD record
+  * **Standard GDPR fields** - see below
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
 SPD tables contain records of personal data for a given user that are confidential so need be encrypted, etc
-  * RpdID: Foreign key to RPD record
-  * Standard GDPR fields - see below
+  * **RpdID**: Foreign key to RPD record
+  * **Standard GDPR fields** - see below
   * Other fields containing sensitive personal data like credit card details
 
 ## Supporting Information
 
 ### Website Terms Table - website terms and conditions
 
-  * Id (GUID)
-  * Created (Date)
-  * Published (Date) - date T&C published
-  * Blob Ref of HTML containing the terms and conditions
-  * Hash of HTML
+  * **Id **(GUID)
+  * **Created** (Date)
+  * **Published** (Date) - date T&C published
+  * **Link **  link to HTML containing the terms and conditions
+  * **Hash** hash value of HTML
 
 ### User Terms Table - User acceptance of Terms and Conditions 
 
-  * Id (GUID)
-  * RpdID: Foreign key to RPD record
-  * WebsiteTermsID: Foreign key to Website Terms record
-  * Date Accepted by user (Date)
+  * **Id** (GUID)
+  * **RpdID**: Foreign key to RPD record
+  * **WebsiteTermsID**: Foreign key to Website Terms record
+  * **Date**: date accepted by user (Date)
 
 ### AutoDecisionProc Table
-
+  * [not yet defined]
 
 ### Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
 
-* ConsentType: int
+* **ConsentType**: int
   * 0=not given
   * 1=explicit
   * 2=ImpliedByUse
   * 3=impliedByContract
   * 4=impliedByStatute
   * 5=impliedByObligation 
-* PublicFields: string with names of fields for which the user has granted public access (semicolon delimited)
-* Created: date the record was created
-* LastUpdate: date the user last updated or reviewed the record 
-* NextUpdate: date the user is due to update or review the record
-* Source: where the data came from, if not the user (string)
+* **PublicFields**: string with names of fields for which the user has granted public access (semicolon delimited)
+* **Created**: date the record was created
+* **Last Update**: date the user last updated or reviewed the record 
+* **Next Update**: date the user is due to update or review the record
+* **Source**: where the data came from, if not the user (string)
 
 
 
