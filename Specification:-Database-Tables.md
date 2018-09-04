@@ -3,6 +3,8 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 ### Personal Data Schema (PDS) Table
 
 The PDS table records the fields in the database schema which contain personal data. It contains:
+  * Created: date record was created (records cannot be edited or deleted)
+  * CreatorID: Foreign key to RPD record of person who created the record 
   * Field Name: name of the field in the schema (string)
   * Table Name: name of the table containing the schema field (string)
   * Display Name: name of the schema field as described to the user (string)
@@ -41,13 +43,13 @@ The RPD table contains the record created when a user registers with the website
 
 ### Basic Personal Data (BPD) Tables
 BDP tables contain records of personal data for a given user that do not need any special measures
-  * Foreign key to Standard Personal Information Table
+  * RpdID: Foreign key to RPD record
   * Standard GDPR fields - see below
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
 SPD tables contain records of personal data for a given user that are confidential so need be encrypted, etc
-  * Foreign key to Standard Personal Information Table
+  * RpdID: Foreign key to RPD record
   * Standard GDPR fields - see below
   * Other fields containing sensitive personal data like credit card details
 
