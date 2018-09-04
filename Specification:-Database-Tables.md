@@ -14,12 +14,18 @@ The PDS table records the fields in the database schema which contain personal d
   * Consent Refusal: Implications of refusing to give consent (long string)
   * Processing Basis: Legal basis of processing this information (long string)
   * Processing Purpose: What is the field used for, why does the website need it, how will it be processed, etc (long string)
-  * Processing Flags: 0000=none, 0001=user may restrict processing
+  * Processing Flags: 0000=none, 0001=user may restrict processing (int)
   * Processing Automated: Foreign Key to AutoDecisionProc table - see below
+  * Storage Protection: link to HTML with details about encryption, pseudonymisation, security, backups, restore, etc
+  * Storage Duration: how long the information will be stored, frequency of Update/Delete in months (int)
+  * Storage Justification: justification for Storage Duration (string)
+  * Storage Archiving: link to HTML with details about archiving of the data
+  * Access Roles: details of the system roles and the type of access they have to the information (long string)
+  * Access Setting: default type of access (private, public) and how the user can change access to the data
+  * Access External: 0=no external access permitted, 1=access permitted to external systems
+  * Transfer Recipients: array of information about people or organisations that might receive the data (json)
+    * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
- 
-  
-
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record created when a user registers with the website.
   * Email address
