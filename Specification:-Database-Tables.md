@@ -1,3 +1,5 @@
+# Description
+
 GDPR Compliance is facilitated by designing the database with the following tables:
 
 ### Personal Data Schema (PDS) Table
