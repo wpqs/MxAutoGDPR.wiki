@@ -1,6 +1,6 @@
 # Justification
 
-The code of conduct needs to demonstrate that you fully embrace the spirt as well as the letter of GDPR. The spirt of GDPR can be expressed as:
+The code of conduct needs to demonstrate that you and your organisation fully embrace the spirt as well as the letter of GDPR. The spirt of GDPR can be expressed as:
 
 * Only collect the personal data you really need and destroy it once you're done. Don't just collect data and keep it because you can. Smaller amounts of personal data means easier compliance with GDPR.
 * Avoid collecting sensitive personal data unless absolutely necessary, particularly special data like information about people's race.
