@@ -61,8 +61,6 @@ Documentation useful to help demonstrate compliance with the responsibilities of
 Website features that help demonstrate compliance with GDPR and other regulations
    - [Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
    - [Cookie Consent](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Cookie-Consent)
-   - [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
-     - Asking users to check and update their personal data when its use period has expired
    - [Terms & Conditions page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Template)
      - provide specific section for GDPR
      - Rights of the Data Subject and how they are upheld by the website
@@ -84,6 +82,8 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - mechanisms to ensure the availability of the website, restore data, etc 
      - Contact details for the Data Controller
      - Where processing is done
+   - [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
+     - Asking users to check and update their personal data when its use period has expired
    - [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
      - Confirmation that user is an adult (16 years or older)
      - Adding, deleting or changing personal data
