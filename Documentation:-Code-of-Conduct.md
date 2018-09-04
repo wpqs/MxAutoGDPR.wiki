@@ -7,7 +7,7 @@ The code of conduct needs to demonstrate that you and your organisation fully em
 * Avoid collecting sensitive personal data unless absolutely necessary, particularly special data like information about people's race.
 * Avoid the processing of personal data with the aim of making automated decisions including profiling. The more such decisions might impact someone, the more you need to look for alternatives. 
 * Keep personal data confidential and apply mechanisms to keep it secure which are appropriate to the confidentiality of the data you are storing. 
-* Don't transfer personal data to someone or somewhere that doesn't embrace GDPR.
+* Don't transfer personal data to someone or somewhere that doesn't fully embrace both the spirt and letter of GDPR.
 * Operate professionally in a decent and ethical way.
 
 # Implementation
