@@ -53,7 +53,7 @@ SPD tables contain records of personal data for a given user that are confidenti
   * Standard GDPR fields - see below
   * Other fields containing sensitive personal data like credit card details
 
-# Supporting Information
+## Supporting Information
 
 ### Website Terms Table - website terms and conditions
 
