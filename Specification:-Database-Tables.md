@@ -1,5 +1,3 @@
-# Introduction
-
 GDPR Compliance is facilitated by designing the database with the following tables:
 
 ### Personal Data Registry (PDR) Table
@@ -31,7 +29,7 @@ This table contains records of personal data for a given user that need to be en
   * Standard GDPR fields - see below
   * Other fields containing sensitive personal data like credit card details
 
-### Standard GDPR fields 
+# Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data
 
