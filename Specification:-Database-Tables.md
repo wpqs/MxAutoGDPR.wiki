@@ -46,8 +46,8 @@ The RPD table contains the record created when a user registers with the website
   * **AccountDeleted**: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
   * **Standard GDPR fields** - see below
 
-### Basic Personal Data (BPD) Tables
-BDP tables contain records of personal data for a given user that do not need any special measures
+### General Personal Data (GPD) Tables
+GDP tables contain records of personal data for a given user that do not need any special measures
   * **RpdID**: Foreign key to RPD record
   * **Standard GDPR fields** - see below
   * Other fields containing personal data - not special or secure
