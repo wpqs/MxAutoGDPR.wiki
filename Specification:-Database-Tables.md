@@ -54,7 +54,24 @@ SPD tables contain records of personal data for a given user that are confidenti
   * Other fields containing sensitive personal data like credit card details
 
 # Supporting Information
+
+### Website Terms Table - website terms and conditions
+
+  * Id (GUID)
+  * Created (Date)
+  * Published (Date) - date T&C published
+  * Blob Ref of HTML containing the terms and conditions
+  * Hash of HTML
+
+### User Terms Table - User acceptance of Terms and Conditions 
+
+  * Id (GUID)
+  * RpdID: Foreign key to RPD record
+  * WebsiteTermsID: Foreign key to Website Terms record
+  * Date Accepted by user (Date)
+
 ### AutoDecisionProc Table
+
 
 ### Standard GDPR fields 
 
