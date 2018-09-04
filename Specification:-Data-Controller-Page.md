@@ -1,4 +1,4 @@
-###Only accessible to someone who has Data Controller role
+### Only accessible to someone who has Data Controller role
 
 * Shutting down the website or restricting services
 * Sending email notifications to Data Subjects (individual, categories or all) 
