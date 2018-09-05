@@ -17,8 +17,8 @@
 - AccountDeleted: date the user deleted his/her account - account is active if > 01/01/1970
 - URDId: reference to user's role(s) (foreign key to URD record)
 - Standard GDPR fields
-  - ConsentType: int in PDF) 
-  - Public Fields: string with names of fields for which the user has granted public access (semicolon delimited)
+  - ConsentType: (int in PDF) 
+  - Public Fields: names of fields for which the user has granted public access (semicolon delimited)
   - Created: date the record was created
   - Last Update: date the user last updated or reviewed the record
   - Next Update: date the user is due to update or review the record
