@@ -23,7 +23,7 @@
   
 # How the requirements can be met
 
-Create a section of your Terms and Conditions headed **General Data Protection Regulations (GDPR) **containing:
+Create a section of your Terms and Conditions headed **General Data Protection Regulations (GDPR)**:
 
 - copy sections from the template (below) and insert details specific to your website
 - add links to the pages on your website responsible for
