@@ -1,5 +1,8 @@
 # What is required
 
+Data Update Processing from Logon
+
+ - update RDP:NextUpdate so it is the earliest of all records in GDP or SPD tables as listed in PDS table
 
 # How the requirements can be met
 
