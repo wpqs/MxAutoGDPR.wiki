@@ -6,6 +6,9 @@
 **Data Controller Pages as only accessible to users with Data Controller role**
 
 - Website control page - shutting down the website or restricting services
+- Email notifications page  
+  - Notification of a Data Breach
+  - General notification to Data Subjects (individual, categories or all)
 - Creating, Viewing, Editing and Deleting records in the GDPR Tables
   - PDS - including notification about change in
     - purposes for which the personal data was collected or way it is processed
@@ -16,18 +19,15 @@
   - WST - including notification about change in
     - Terms & Conditions
   - ADP 
-- Email notifications page  
-  - Notification of a Data Breach
-  - General notification to Data Subjects (individual, categories or all)
 
 # Reference Implementations
 
 - WISA Core 2.0 MVC
   - [Integration of Data Controller Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Website-Control-Page-for-WISA-Core-2.0)
+  - [Integration of Data Controller Email Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Email-Notification-Page-for-WISA-Core-2.0)
   - [Integration of Data Controller PDS Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDS-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller DTD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DTD-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller DCD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DCD-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller PDF Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDF-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller WST Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-WST-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller ADP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-ADP-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller Email Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Email-Notification-Page-for-WISA-Core-2.0)
