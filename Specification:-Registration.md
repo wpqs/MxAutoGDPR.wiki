@@ -10,7 +10,7 @@
 - Record website usage to decide whether data should be delete as it is no longer required
   - last date user logged-in
   - number of log-ins since user last checked their data and authorized its retention (update)
-- Allow the user to 'delete' their account - needed to implement right to erasure [art 17](<https://gdpr-info.eu/art-17-gdpr/). However, the 
+- Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). However, the 
   
  
 
