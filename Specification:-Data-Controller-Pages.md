@@ -12,7 +12,8 @@
   - DTD
   - DCD
   - PDF
-  - WST - including notification about Change in Terms & Conditions
+  - WST - including notification about change in
+    - Terms & Conditions
   - ADP 
 - Website control page - shutting down the website or restricting services
 - Email notifications page  
