@@ -6,8 +6,8 @@
   - list: categories of personal data held by website together with description about the way they are handled (encryption, etc)
   - list: user roles, capabilities and responsibilities
   - list: PDS table records; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_
-  - text: how to:
-    -  obtain, change or delete personal data
+  - text: explain how to:
+    - obtain, change or delete personal data
     - change inaccurate personal data or delete it
     - change who has access to your personal data
     - generate a data subject request 
