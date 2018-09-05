@@ -84,10 +84,10 @@ Website features that help demonstrate compliance with GDPR and other regulation
      - Where processing is done
    - [Registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration)
      - Obtaining basic personal data about a user - going beyond cookie consent
+     - Confirmation that user is an adult (16 years or older)
    - [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
      - Asking users to check and update their personal data when its use period has expired
    - [Account Settings Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
-     - Confirmation that user is an adult (16 years or older)
      - Adding, deleting or changing personal data
      - Restricting the processing of personal data
      - Restricting communications from the website
