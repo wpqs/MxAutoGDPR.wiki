@@ -82,7 +82,7 @@ DTD tables contain information about types of personal data; basic, confidential
   * **Display name**: name of type as displayed to users (string)
   * **Details**: information about the data type (string)
 
-Personal Data Flags (PDF) Table
+### Personal Data Flags (PDF) Table
 PDF tables contain information about integer flags used in fields of other tables 
   * **ID**: primary key (GUID)
   * **Table name**: name of table in which flag is used (string)  
