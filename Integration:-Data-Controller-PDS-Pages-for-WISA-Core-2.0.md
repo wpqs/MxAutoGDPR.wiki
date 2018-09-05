@@ -10,5 +10,6 @@ introduction
 ### Integration with ASP.NET MVC website:
 
 * see also [List of Personal Data Items](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-List-of-Personal-Data-Item-for-WISA-Core-2.0)
+
 steps		
 ### Build and Test
