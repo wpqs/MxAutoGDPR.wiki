@@ -9,5 +9,4 @@
 
 # Reference Implementations
 
-- WISA Core 2.0 MVC
-  - [Integration of Admin Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Admin-Pages-for-WISA-Core-2.0)
+- [ WISA Core 2.0 MVC Integration of Admin Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Admin-Pages-for-WISA-Core-2.0)
