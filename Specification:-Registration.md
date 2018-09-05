@@ -24,27 +24,29 @@ does not require the website verify that the user is telling the truth, so a sim
   
 # How the requirements can be met
 
-Special users
-- Admin - created manually or programmatically and given admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
-- Data Controller - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
-- Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
-- Create a record for the RPD table from data provided by registration page, specifically
-  - Email address: user's email address - unique (string)
-  - Email confirmed: 0=not confirmed, 1=confirmed (int in PDF)
-  - Name: Users first and last names (strings)
-  - User name: user's nick-name on the website (string)
-  - ChildFlag: 1=user < 16 years old, else 0 (int in PDF)
-  - StopComms: set 0
-  - RestrictProc: set 0
-  - LastLogin: current date
-  - LoginCount: 0 
-  - AccountDeleted: set 01/01/1970
-  - URDId: set as 'standard user'
-  - ConsentType: explicitly given - user checks box 'accept T&C' with link to terms and conditions page 
-  - Public Fields: nick-name
-  - Created: current date  
-  - Next Update: obtain from _storage duration_ field of PDS Table for RDP table record corresponding to Email address (or Name, nick-name)
-  - Source: semi-colon separated list of field names - i.e. Email address=[XXX];Name=[XXX];Nick-name=[XXX] where XXX is name of an external provider like Google.com. Leave blank if information is supplied by user (default)
+- Special users
+  - Admin - created manually or programmatically and given admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
+  - Data Controller - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
+
+- Other Users
+  - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
+  - Create a record for the RPD table from data provided by registration page, specifically
+    - Email address: user's email address - unique (string)
+    - Email confirmed: 0=not confirmed, 1=confirmed (int in PDF)
+    - Name: Users first and last names (strings)
+    - User name: user's nick-name on the website (string)
+    - ChildFlag: 1=user < 16 years old, else 0 (int in PDF)
+    - StopComms: set 0
+    - RestrictProc: set 0
+    - LastLogin: current date
+    - LoginCount: 0 
+    - AccountDeleted: set 01/01/1970
+    - URDId: set as 'standard user'
+    - ConsentType: explicitly given - user checks box 'accept T&C' with link to terms and conditions page 
+    - Public Fields: nick-name
+    - Created: current date  
+    - Next Update: obtain from _storage duration_ field of PDS Table for RDP table record corresponding to Email address (or Name, nick-name)
+    - Source: semi-colon separated list of field names - i.e. Email address=[XXX];Name=[XXX];Nick-name=[XXX] where XXX is name of an external provider like Google.com. Leave blank if information is supplied by user (default)
 
 # Reference Implementations
 
