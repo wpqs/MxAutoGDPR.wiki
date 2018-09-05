@@ -16,7 +16,13 @@
 - LoginCount: number of logins since last update - see Standard GDPR fields
 - AccountDeleted: date the user deleted his/her account - account is active if > 01/01/1970
 - URDId: reference to user's role(s) (foreign key to URD record)
-- Standard GDPR fields - see below
+- Standard GDPR fields
+  - ConsentType: int in PDF) 
+  - Public Fields: string with names of fields for which the user has granted public access (semicolon delimited)
+  - Created: date the record was created
+  - Last Update: date the user last updated or reviewed the record
+  - Next Update: date the user is due to update or review the record
+  - Source: where the data came from, if not the user (string)
 
 
 # Reference Implementations
