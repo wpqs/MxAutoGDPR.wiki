@@ -26,7 +26,7 @@ does not require the website verify that the user is telling the truth, so a sim
 
 Special users
 - Admin - created manually or programmatically and given admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
-- Data Controller - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Page). 
+- Data Controller - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
 - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
 - Create a record for the RPD table from data provided by registration page, specifically
   - Email address: user's email address - unique (string)
