@@ -18,7 +18,7 @@ The PDS table records the fields in the database schema which contain personal d
   * **Data category**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
   * **Sources**: possible sources of the data (string, semi-colon delimited)
   * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int in PDF)
-  * **Consent Public**: 0= consent is optional, 1= consent is needed to publicly display this data (int in PDF)
+  * **Consent Display**: 0000=user and data controller, 0010= consent needed to display to standard role users, 0100=consent needed to display to guest role users (int in PDF)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
   * **Processing Basis**: Legal basis of processing this information (long string)
   * **Processing Purpose**: What is the field used for, why does the website need it, how will it be processed, etc (long string)
@@ -29,9 +29,9 @@ The PDS table records the fields in the database schema which contain personal d
   * **Storage Justification**: justification for Storage Duration (string)
   * **Storage Archiving**: details about archiving of the data (URL)
   * **Access Roles**: details of the system roles and the type of access they have to the information (long string)
-  * **Access Setting**: default type of access (private, public) and how the user can change access to the data (long string)
+  * **Access Setting**: default type of display access and how the user can change access to the data (long string)
   * **Access External**: 0=no external access permitted, 1=access permitted to external systems (int in PDF)
-  * **Transfer Recipients**: array of information about people or organisations that might receive the data (json)
+  * **Transfer Recipients**: if external access permitted, then array of information about people or organisations that might receive the data (json)
     * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
 ### Registration Personal Data (RPD) Table 
@@ -51,7 +51,7 @@ The RPD table contains the record created when a user registers with the website
   * **Standard GDPR fields** - see below
 
 ### User Role Definition (URD) Table
-URD Tables describe the various roles for people 
+URD Tables describe the various roles for people. It has mandatory roles for admin, standard, guest (user not logged-in) 
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
   * **Description**: capabilities and responsibilities of the role (long string)
