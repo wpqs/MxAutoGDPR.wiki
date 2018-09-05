@@ -5,7 +5,7 @@
 
 ### Only accessible to someone who has Data Controller role
 
-* GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP 
+* Creating, Viewing, Editing and Deleting records in the GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP 
 * Shutting down the website or restricting services
 * Sending email notifications to Data Subjects (individual, categories or all) 
 * Change in Terms & Conditions
