@@ -5,7 +5,7 @@
   - **Admin** - rights to create, edit and delete records in the **GDPR-URD Table**
   - **Data Controller** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the following **GDPR Tables**; PDS, DTD, DCD, PDF, WST, ADP
 
-- Registration of special and other users
+- Registration of all users
 
   - Confirmation that user is an adult (16 years or older) - needed as any consent needs to be obtained from an adult. GDPR 
 does not require the website verify that the user is telling the truth, so a simple declaration is acceptable.
