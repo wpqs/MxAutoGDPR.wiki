@@ -5,14 +5,28 @@
 
 ### Only accessible to someone who has Data Controller role
 
-* Creating, Viewing, Editing and Deleting records in the GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP 
-* Shutting down the website or restricting services
-* Sending email notifications to Data Subjects (individual, categories or all) 
-* Change in Terms & Conditions
-* Change in details about their personal data (time before expiry, transfers, etc)
-* Proposed change in purposes for which the personal data was collected or way it is processed
-* Notification of a Data Breach
+- Creating, Viewing, Editing and Deleting records in the GDPR Tables
+  - PDS - including notification about change in
+    - purposes for which the personal data was collected or way it is processed
+    - Change in details about their personal data (time before expiry, transfers, etc)
+  - DTD
+  - DCD
+  - PDF
+  - WST - including notification about Change in Terms & Conditions
+  - ADP 
+- Website control page - shutting down the website or restricting services
+- Email notifications page  
+  - Notification of a Data Breach
+  - General notification to Data Subjects (individual, categories or all)
 
 # Reference Implementations
 
-* [WISA Core 2.0 MVC - Integration of Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Pages-for-WISA-Core-2.0)
+- WISA Core 2.0 MVC
+ - [Integration of Data Controller Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Website-Control-Page-for-WISA-Core-2.0)
+ - [Integration of Data Controller Email Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Email-Notification-Page-for-WISA-Core-2.0)
+ - [Integration of Data Controller PDS Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDS-Pages-for-WISA-Core-2.0)
+ - [Integration of Data Controller DTD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DTD-Pages-for-WISA-Core-2.0)
+ - [Integration of Data Controller DCD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DCD-Pages-for-WISA-Core-2.0)
+ - [Integration of Data Controller PDF Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDF-Pages-for-WISA-Core-2.0)
+ - [Integration of Data Controller WST Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-WST-Pages-for-WISA-Core-2.0)
+ - [Integration of Data Controller ADP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-ADP-Pages-for-WISA-Core-2.0)
