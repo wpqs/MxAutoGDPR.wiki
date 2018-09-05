@@ -3,7 +3,6 @@
 
 # How the requirements can be met
 
-* Confirmation that user is an adult (16 years or older)
 * Adding, deleting or changing personal data
 * Restricting the processing of personal data
 * Restricting communications from the website
