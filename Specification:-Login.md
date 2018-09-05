@@ -1,8 +1,8 @@
 # What is required
 
 - Validation of user against supplied credentials (password, or external auth) - needed to confirm identity of user
+- Ask users to check and confirm need for their personal data (update) to be stored again after its use period has expired - needed to implement requirement for deleting data after it is no longer required (PDS:storage duration)
 - Access to website pages containing personal data is restricted to the owner of the data and other roles with access rights as detailed in the Terms and Conditions - needed to secure user data.
-- Ask users to check and confirm need for their personal data (update) to be stored again when its use period has expired - needed to implement requirement for deleting data after it is no longer required (PDS:storage duration)
 
 # How the requirements can be met
 
@@ -10,6 +10,9 @@
   - validate the user against supplied credentials
   - update users RPD record with date of last login, increment login count
   - if periodic updating is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings)   
+
+- Menus and page access restricted by role and user's RPD record 
+
 # Reference Implementations
 
 * [WISA Core 2.0 MVC - Integration of Login](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Login-for-WISA-Core-2.0)
