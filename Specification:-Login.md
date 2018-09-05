@@ -11,7 +11,8 @@
   - update users RPD record with date of last login, increment login count
   - if periodic updating is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings)   
 
-- Menus and page access restricted by role and user's RPD record 
+- Menus and page access restricted by login user's role 
+- page content restricted by RPD record so only user's data is displayed or allowed to be changed (unless user role permitted as described in terms and conditions.
 
 # Reference Implementations
 
