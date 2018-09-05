@@ -3,7 +3,7 @@
 - Registration of special users
 
   - **Admin** - rights to create, edit and delete records in the **GDPR-URD Table**
-  - **Data Controller** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the various **GDPR Tables** (PDS, DTD, DCD, PDF, WST, ADP)
+  - **Data Controller** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the following **GDPR Tables**; PDS, DTD, DCD, PDF, WST, ADP
 
 - Registration of special and other users
 
