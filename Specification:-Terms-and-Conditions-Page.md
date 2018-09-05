@@ -29,7 +29,7 @@ Create a section of your Terms and Conditions headed **General Data Protection R
 - add links to the pages on your website responsible for
   - implementing the 'how to' items
   - asking users to check and update their personal data when its use period has expired
-- display a dynamically created list of categories of personal data from [Data Category Details (DCD) Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+- display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 
 # Reference Implementations
 
