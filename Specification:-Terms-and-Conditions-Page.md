@@ -24,7 +24,7 @@
   
 # How the requirements can be met
 
-Create a section of your Terms and Conditions headed **General Data Protection Regulations (GDPR)**:
+Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 
 - copy sections from the template (below) and insert details specific to your website
 - add links to the pages on your website responsible for
@@ -32,7 +32,7 @@ Create a section of your Terms and Conditions headed **General Data Protection R
   - asking users to check and update their personal data when its use period has expired
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
-- display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; display name, data type, data category, consent store, consent display, storage duration, access roles, access external 
+- display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_ 
 
 # Reference Implementations
 
