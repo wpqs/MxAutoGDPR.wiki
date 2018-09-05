@@ -3,7 +3,7 @@
 
 # How the requirements can be met
 
-### Only accessible to someone who has Data Controller role
+**Data Controller Pages as only accessible to users with Data Controller role**
 
 - Website control page - shutting down the website or restricting services
 - Creating, Viewing, Editing and Deleting records in the GDPR Tables
