@@ -17,8 +17,7 @@
           - add item to update list
             - add details from PDS about the record
             - add data from the record
-            - add option to retain, edit or delete the data
-```
+ ```
 - Display the update list to the user and allow selection of action; retain, edit or delete
 - Process the actions
 ```
