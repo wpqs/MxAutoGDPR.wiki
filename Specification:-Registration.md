@@ -28,7 +28,7 @@ does not require the website verify that the user is telling the truth, so a sim
 # How the requirements can be met
 
 - Special users
-  - Admin - created manually or programmatically and given admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
+  - Admin - RPD record created programmatically along with admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
   - Data Controller - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
 
 - Special and other Users
