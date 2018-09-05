@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+* [Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 
 ### Source Code:
 
