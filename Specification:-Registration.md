@@ -1,27 +1,32 @@
 # What is required
 
-- Registration of key users
+- Registration of special users
   - Admin - special user with right to assign roles to other users
   - Data Controller - special user with rights to create, edit and delete records in the GDPR Tables
-- Confirmation that user is an adult (16 years or older) - needed as any consent needs to be obtained from an adult. GDPR does not require the website verify that the user is telling the truth, so a simple declaration is acceptable.
-- User's email address - needed to send notifications, for example, about a data breach
-- User's full name - needed to make a legal agreement, for example acceptance of terms and conditions
-- User's nick-name - needed so users can keep their real name hidden from other users
-- Flags for
-  - stop sending all communications to user (exceptions in the case of a data breach or other serious matter)
-  - restrict processing for the user
-- Record website usage to decide whether data should be deleted as it is no longer required
-  - date of registration
-  - date user last checked their data and authorized its retention (data update)
-  - date user next needs to perform a data update
-  - last date user logged-in
-  - number of log-ins since last data update
-- Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). However, the RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
-- Record user's consent to the website's current terms and conditions - basis for legal processing
-- Record source of record data, or particular fields. For example 'name' might obtained from Google - needed to produce a data subject report for the user   
+- Registration of users
+  - Confirmation that user is an adult (16 years or older) - needed as any consent needs to be obtained from an adult. GDPR 
+does not require the website verify that the user is telling the truth, so a simple declaration is acceptable.
+  - User's email address - needed to send notifications, for example, about a data breach
+  - User's full name - needed to make a legal agreement, for example acceptance of terms and conditions
+  - User's nick-name - needed so users can keep their real name hidden from other users
+  - Flags for
+    - stop sending all communications to user (exceptions in the case of a data breach or other serious matter)
+    - restrict processing for the user
+  - Record website usage to decide whether data should be deleted as it is no longer required
+    - date of registration
+    - date user last checked their data and authorized its retention (data update)
+    - date user next needs to perform a data update
+    - last date user logged-in
+    - number of log-ins since last data update
+  - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). However, the RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
+  - Record user's consent to the website's current terms and conditions - basis for legal processing
+  - Record source of record data, or particular fields. For example 'name' might obtained from Google - needed to produce a data subject report for the user   
   
 # How the requirements can be met
 
+Special users
+- Admin - created manually or programmatically and given admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
+- Data Controller - user assigned Data Controller role by admin. Website implements menu items and pages that can only be accessed when the Data Controller logs-in - see Requirements. 
 - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
 - Create a record for the RPD table from data provided by registration page, specifically
   - Email address: user's email address - unique (string)
