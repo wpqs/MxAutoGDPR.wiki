@@ -102,7 +102,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - Automated Decision Making Report
      - Account deletion
      - Reporting defects
-   - [Data Controller pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Page)
+   - [Data Controller pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
      - Creating, viewing, editing and deleting GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP
      - Shutting down the website or restricting services
      - Sending email notifications to Data Subjects (individual, categories or all)
