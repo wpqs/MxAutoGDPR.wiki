@@ -83,6 +83,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
      - Contact details for the Data Controller
      - Where processing is done
    - [Registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration)
+     - Obtaining basic personal data about a user - going beyond cookie consent
    - [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
      - Asking users to check and update their personal data when its use period has expired
    - [Account Settings Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
