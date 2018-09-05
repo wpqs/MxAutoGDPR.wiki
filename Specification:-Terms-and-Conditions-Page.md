@@ -26,13 +26,14 @@
 Create a section of your Terms and Conditions headed **General Data Protection Regulations (GDPR) **containing:
 
 - copy sections from the template (below) and insert details specific to your website
-- display a dynamically created list of categories of personal data from [Data Category Details (DCD) Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables):
 - add links to the pages on your website responsible for
   - implementing the 'how to' items
   - asking users to check and update their personal data when its use period has expired
+- display a dynamically created list of categories of personal data from [Data Category Details (DCD) Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 
 # Reference Implementations
 
 * Template Terms and Conditions
-* WISA Core20 - display a dynamically created list of categories of personal data
+* [WISA Core 2.0 MVC - Integration of Categories of Personal Data](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Categories-of-Personal-Data-for-WISA-Core-2.0)
+
 
