@@ -1,6 +1,6 @@
 # What is required
 
-- Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
+- Periodic Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
 
  
 # How the requirements can be met
