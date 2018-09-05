@@ -1,8 +1,8 @@
 # What is required
 
 - Registration of special users
-  - Admin - special user with right with rights to create, edit and delete records in the GDPR-URD Table;
-  - Data Controller - special user with rights to create, edit and delete records in the GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP
+  - Admin - special user with right with rights to create, edit and delete records in the **GDPR-URD Table**
+  - Data Controller - special user with rights to create, edit and delete records in the **GDPR Tables; PDS, DTD, DCD, PDF, WST, ADP**
 - Registration of users
   - Confirmation that user is an adult (16 years or older) - needed as any consent needs to be obtained from an adult. GDPR 
 does not require the website verify that the user is telling the truth, so a simple declaration is acceptable.
