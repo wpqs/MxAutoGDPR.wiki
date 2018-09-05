@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
+* [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
 
 ### Source Code:
 
