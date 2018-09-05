@@ -8,5 +8,7 @@
 ### Overview
 introduction
 ### Integration with ASP.NET MVC website:
+
+* see also [Listing Categories of Personal Data](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Categories-of-Personal-Data-for-WISA-Core-2.0)
 steps		
 ### Build and Test
