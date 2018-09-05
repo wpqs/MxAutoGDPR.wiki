@@ -7,7 +7,7 @@
 - Flags for
   - stop sending all communications to user (exceptions in the case of a data breach or other serious matter)
   - restrict processing for the user
-- Record website usage to decide whether data should be delete as it is no longer required
+- Record website usage to decide whether data should be deleted as it is no longer required
   - date of registration
   - date user last checked their data and authorized its retention (data update)
   - date user next needs to perform a data update
