@@ -1,7 +1,7 @@
 # What is required
 
 - Periodic Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
-
+- Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). However, the RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
  
 # How the requirements can be met
 
@@ -37,7 +37,7 @@
       - foreach record in the list
         - update RDP:NextUpdate so it is the earliest of all records in the list
 ```
-
+### Deleting account
 ### Adding, deleting or changing personal data
 ### Restricting the processing of personal data
 ### Restricting communications from the website
