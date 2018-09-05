@@ -1,6 +1,6 @@
 # What is required
 
-Data Update Processing from Logon
+Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
 
  - update RDP:NextUpdate so it is the earliest of all records in GDP or SPD tables as listed in PDS table
 
