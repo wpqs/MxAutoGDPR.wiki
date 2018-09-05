@@ -118,7 +118,7 @@ Note: A user can have multiple ProcIDs and one process can have multiple RpdIDs.
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
 
-* **ConsentType**: int in PDF)
+* **ConsentType**: (int in PDF)
   * 0=not given
   * 1=explicit
   * 2=ImpliedByUse
