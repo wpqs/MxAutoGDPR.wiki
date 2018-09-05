@@ -1,5 +1,6 @@
 # What is required
 
+* Confirmation that user is an adult (16 years or older)
 
 # How the requirements can be met
 
