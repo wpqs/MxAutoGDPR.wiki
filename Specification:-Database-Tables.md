@@ -80,7 +80,7 @@ DTD tables contain information about data types used to store personal data (int
 DTD tables contain information about types of personal data; basic, confidential, special, etc
   * **Code**: specific value as used in other tables (int, primary key)
   * **Display name**: name of type as displayed to users (string)
-  * **Details**: information about the data type (string)
+  * **Details**: information about the data type including use of encryption, Pseudonymisation, (string)
 
 ### Personal Data Flags (PDF) Table
 PDF tables contain information about integer flags used in fields of other tables 
