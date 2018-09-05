@@ -27,7 +27,7 @@ Create a section of your Terms and Conditions headed **General Data Protection R
 
 - copy sections from the template (below) and insert details specific to your website
 - dynamically create lists of categories of personal data:
-  - held by website together with description 
+  - held by website together with description - see [Data Category Details (DCD) Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) 
   - encrypted, pseudonymised, minimised, etc
 - add links to the pages on your website responsible for
   - implementing the 'how to' items
