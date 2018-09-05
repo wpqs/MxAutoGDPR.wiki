@@ -16,7 +16,7 @@
     - request restriction of processing
     - revoke consent  
     - delete your account and information about what is not deleted
-  - text: General details about handling security for personal data
+  - text: General details about handling security for the categories of personal data listed
     - text: mechanisms implemented to ensure personal data kept confidential
     - text: mechanisms to ensure the availability of the website, restore data, etc
   - text: Contact details for the Data Controller
