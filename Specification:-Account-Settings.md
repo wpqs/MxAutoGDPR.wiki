@@ -5,7 +5,7 @@
  
 # How the requirements can be met
 
-### Periodic updating of user's personal data
+### Periodic Data Update Processing
 
 - Prepare an update list
 ```
