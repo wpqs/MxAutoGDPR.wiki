@@ -12,16 +12,15 @@ does not require the website verify that the user is telling the truth, so a sim
   - User's email address - needed to send notifications, for example, about a data breach
   - User's full name - needed to make a legal agreement, for example acceptance of terms and conditions
   - User's nick-name - needed so users can keep their real name hidden from other users
-  - Flags for
+  - Flags - needed so user can control processing
     - stop sending all communications to user (exceptions in the case of a data breach or other serious matter)
     - restrict processing for the user
-  - Record website usage to decide whether data should be deleted as it is no longer required
+  - Record website usage - needed to decide whether data should be deleted as it is no longer required
     - date of registration
     - date user last checked their data and authorized its retention (data update)
     - date user next needs to perform a data update
     - last date user logged-in
     - number of log-ins since last data update
-  - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). However, the RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
   - Record user's consent to the website's current terms and conditions - basis for legal processing
   - Record source of record data, or particular fields. For example 'name' might obtained from Google - needed to produce a data subject report for the user   
   
