@@ -13,15 +13,15 @@ The PDS table records the fields in the database schema which contain personal d
   * **Field Name**: name of the field in the schema (string)
   * **Table Name**: name of the table containing the schema field (string)
   * **Display Name**: name of the schema field as described to the user (string)
-  * **Data type**: data type of the schema field; integer, string, date, etc (int)
-  * **Data type**: type of personal data; basic, confidential, special, etc (int)
+  * **Data type**: Foreign key to DTD record - data type of the schema field; integer, string, date, etc
+  * **Data category**: Foreign key to DCD record - type of personal data; basic, confidential, special, etc
   * **Sources**: possible sources of the data (string, semi-colon delimited)
-  * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int)
-  * **Consent Public**: 0= consent is optional, 1= consent is needed to publicly display this data (int
+  * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int in PDF)
+  * **Consent Public**: 0= consent is optional, 1= consent is needed to publicly display this data (int in PDF)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
   * **Processing Basis**: Legal basis of processing this information (long string)
   * **Processing Purpose**: What is the field used for, why does the website need it, how will it be processed, etc (long string)
-  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int)
+  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
   * **Processing Automated**: Foreign Key to AutoDecisionProc table - see below
   * **Storage Protection**: link to HTML with details about encryption, pseudonymisation, security, backups, restore, etc
   * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
@@ -29,7 +29,7 @@ The PDS table records the fields in the database schema which contain personal d
   * **Storage Archiving**: link to HTML with details about archiving of the data
   * **Access Roles**: details of the system roles and the type of access they have to the information (long string)
   * **Access Setting**: default type of access (private, public) and how the user can change access to the data
-  * **Access External**: 0=no external access permitted, 1=access permitted to external systems
+  * **Access External**: 0=no external access permitted, 1=access permitted to external systems (int in PDF)
   * **Transfer Recipients**: array of information about people or organisations that might receive the data (json)
     * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
@@ -39,12 +39,16 @@ The RPD table contains the record created when a user registers with the website
   * **Name** (First, Last)
   * **User name**
   * **ChildFlag**: 1=user < 16 years old, else 0
-  * **StopComms**: 1=stop sending all communications to user
-  * **RestrictProc**: 1=restricting processing for this user
+  * **StopComms**: 1=stop sending all communications to user (int in PDF)
+  * **RestrictProc**: 1=restricting processing for this user (int in PDF)
   * **LastLogin**: date of the user's last login
   * **LoginCount**: number of logins since last update - see Standard GDPR fields
-  * **AccountDeleted**: date the user deleted his/her account - i.e. account is ghost. Account is active if not set
+  * **AccountDeleted**: date the user deleted his/her account (account is active if > 01/01/1970)
+  * **URDId**: Foreign key to URD record
   * **Standard GDPR fields** - see below
+
+### User Role Definition (URD) Table
+
 
 ### General Personal Data (GPD) Tables
 GDP tables contain records of personal data for a given user that do not need any special measures
@@ -58,25 +62,48 @@ SPD tables contain records of personal data for a given user that are confidenti
   * **Standard GDPR fields** - see below
   * Other fields containing sensitive personal data like credit card details
 
-### Website Terms Table - website terms and conditions
+### Data Type Details (DTD) Table
+DTD tables contain information about data types used to store personal data (integers, strings, etc)
+  * **Code** - specific value as used in other tables (int, primary key)
+  * **Display name** - name of type as displayed to users (string)
+  * **Details** - information about the data type (string)
 
+### Data Category Details (DCD) Table
+DTD tables contain information about types of personal data; basic, confidential, special, etc
+  * **Code** - specific value as used in other tables (int, primary key)
+  * **Display name** - name of type as displayed to users (string)
+  * **Details** - information about the data type (string)
+
+Personal Data Flags (PDF) Table
+PDF tables contain information about integer flags used in fields of other tables 
+  * **ID** (GUID)
+  * **Table name** - name of table in which flag is used (string)  
+  * **Field name** - name of field in table using flag (string)
+  * **Value** - specific value of flag (int)
+  * **Combine** - bool (true=values can be combined, 0000, 0001, 0010, etc) 
+  * **Description** - what the specific value means (string)
+
+### Website Terms (WST) Table
+WST tables define versions of the website terms and conditions
   * **Id** (GUID)
   * **Created** (Date)
   * **Published** (Date) - date T&C published
   * **Link** link to HTML containing the terms and conditions
   * **Hash** hash value of HTML
 
-### User Terms Table - User acceptance of Terms and Conditions 
-
+### User Terms Acceptance (UTA) Table
+UTA Tables record user acceptance of Terms and Conditions 
   * **Id** (GUID)
   * **RpdID**: Foreign key to RPD record
   * **WebsiteTermsID**: Foreign key to Website Terms record
   * **Date**: date accepted by user (Date)
 
-### AutoDecisionProc Table
+### AutoDecisionProc (ADP) Table
+ADP Tables contain details about automatic decision processes that apply to particular types of user (Role).
+  * **Id** (GUID) 
+  * **RpdID**: Foreign key to RPD record
   * [not yet defined]
-
-(needs to be a table as same PDS fields can be used by multiple processes and one process can use multiple PDS fields)
+Note: e used by multiple processes and one process can use multiple PDS fields)
 
 ### Standard GDPR fields 
 
