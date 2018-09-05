@@ -9,8 +9,7 @@
 - Login page with processing to
   - validate the user against supplied credentials
   - update users RPD record with date of last login, increment login count
-  - redirect users to the account setting page - update data if RDP:NextUpdate <= last login
-  
+  - if RDP:NextUpdate <= last login then redirect users to the (account settings page)[https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings]   
 # Reference Implementations
 
 * [WISA Core 2.0 MVC - Integration of Login](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Login-for-WISA-Core-2.0)
