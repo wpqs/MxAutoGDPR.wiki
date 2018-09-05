@@ -1,5 +1,8 @@
 # What is required
 
+- Registration of key users
+  - Admin - special user with right to assign roles to other users
+  - Data Controller - special user with rights to create, edit and delete records in the GDPR Tables
 - Confirmation that user is an adult (16 years or older) - needed as any consent needs to be obtained from an adult. GDPR does not require the website verify that the user is telling the truth, so a simple declaration is acceptable.
 - User's email address - needed to send notifications, for example, about a data breach
 - User's full name - needed to make a legal agreement, for example acceptance of terms and conditions
