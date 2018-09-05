@@ -5,6 +5,20 @@
 # How the requirements can be met
 
 
+- Email address: user's email address - unique (string)
+- Email confirmed: 0=not confirmed, 1=confirmed (int in PDF)
+- Name: Users first and last names (strings)
+- User name: user's nick-name on the website (string)
+- ChildFlag: 1=user < 16 years old, else 0 (int in PDF)
+- StopComms: 1=stop sending all communications to user (int in PDF)
+- RestrictProc: 1=restricting processing for this user (int in PDF)
+- LastLogin: date of the user's last login
+- LoginCount: number of logins since last update - see Standard GDPR fields
+- AccountDeleted: date the user deleted his/her account - account is active if > 01/01/1970
+- URDId: reference to user's role(s) (foreign key to URD record)
+- Standard GDPR fields - see below
+
+
 # Reference Implementations
 
 * [WISA Core 2.0 MVC - Integration of Cookie-Consent](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Cookie-Consent-for-WISA-Core-2.0)
