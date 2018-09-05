@@ -31,8 +31,11 @@ does not require the website verify that the user is telling the truth, so a sim
   - **Admin** - RPD record created programmatically along with admin role in URD table. Website implements menu items and pages to administer the URD table that can only be accessed when the Admin logs-in;  list users, create user role, edit user role, delete user role
   - **Data Controller** - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in; see [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
 
-- Special and other Users
-  - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
+- All Users
+  - Checkbox to confirm the user is an adult
+    - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
+  - Checkbox to confirm acceptance of Terms and Conditions
+    - provide link to website's [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page)
   - Create a record for the RPD table from data provided by registration page, specifically
     - Email address: user's email address - unique (string)
     - Email confirmed: 0=not confirmed, 1=confirmed (int in PDF)
@@ -50,6 +53,10 @@ does not require the website verify that the user is telling the truth, so a sim
     - Created: current date  
     - Next Update: obtain from _storage duration_ field of PDS Table for RDP table record corresponding to Email address (or Name, nick-name)
     - Source: semi-colon separated list of field names - i.e. Email address=[XXX];Name=[XXX];Nick-name=[XXX] where XXX is name of an external provider like Google.com. Leave blank if information is supplied by user (default)
+  - Create a record for the UTA table 
+    - Date - current date
+    - RpdID - user's RPD ID
+    - WstId - latest record in Website Terms table
 
 # Reference Implementations
 
