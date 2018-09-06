@@ -13,7 +13,7 @@ The PDS table records the fields in the database schema which contain personal d
   * **CreatorID:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
   * **Table Name**: name of the table containing the field (string)
   * **Field Name**: name of the field  (string)
-  * **Published:** has the field been implemented and published to production (int in PDF)
+  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)
   * **UserUpdate:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
   * **Display Name**: name of the schema field as described to the user (string)
   * **Data type**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
