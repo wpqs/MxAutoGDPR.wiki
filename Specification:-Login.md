@@ -13,7 +13,7 @@
   - update users RPD record with date of last login, increment login count
   - if periodic updating is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings). 
     - RPD.UpdateFlag is set if RPD.NextUpdate < RPD.LastLogin. RPD.NextUpdate is set by last update processing.
-  - if acceptance of new terms and conditions is needed then redirect user to the [terms and conditions page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page). 
+  - if acceptance of new terms and conditions is needed then redirect user to the [T&C page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page). 
     - RPD.UpdateFlag is set for effected users when [Data Controller adds new record to WST table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
   - if acceptance of changes in PDS is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings). 
     - RPD.UpdateFlag is set for all users when [Data Controller changes PDS table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
