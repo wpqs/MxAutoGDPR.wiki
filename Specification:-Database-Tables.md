@@ -14,6 +14,7 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Table Name**: name of the table containing the field (string)
   * **Field Name**: name of the field  (string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)
+  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change (int in PDF)
   * **UserUpdate:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
   * **Display Name**: name of the schema field as described to the user (string)
   * **Data type**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
