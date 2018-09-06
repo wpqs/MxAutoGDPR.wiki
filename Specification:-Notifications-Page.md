@@ -1,6 +1,6 @@
 # What is required
 
-* Data Controller needs to provide some notification to some or all users at next login
+* Data Controller needs to provide some notification to some or all users at next login. For example advise of specific changes made to PDS and what the user needs to do (review Data Subject Report and accept, or delete account, or select T&C with restricted services)
 
 # How the requirements can be met
 
