@@ -1,6 +1,8 @@
 # What is required
 
-Menus and pages accessible to a user with the Controller role are needed 
+Menus and pages accessible to a user with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) are needed to implement GDPR in respect of the Data Controller:
+
+
 
 # How the requirements can be met
 
