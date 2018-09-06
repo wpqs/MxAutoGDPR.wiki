@@ -5,7 +5,7 @@ A registered user of the website has one or more roles. A number of predefined r
 - **admin:** a user with website admin responsibilities and associated rights  
 - **controller:** a user with website GDPR data controller responsibilities and associated rights
 - **standard:** a user who is not concerned with website management
-- **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in cannot be given a role.
+- **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
 When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role. A user with the admin role is responsible for creating user roles as well as setting and changing the roles of other users.
 
