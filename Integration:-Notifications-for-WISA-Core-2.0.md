@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
+* [Notification](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
 
 ### Source Code:
 
