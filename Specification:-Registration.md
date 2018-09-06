@@ -27,7 +27,7 @@ does not require the website verify that the user is telling the truth, so a sim
 # How the requirements can be met
 
 - Special users
-  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - admin role is predefined in URD table and a user registering with a predefined email (admin@mysite.com) is automatically given this role. 
+  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - admin role is predefined in [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table) and a user registering with a predefined email (admin@mysite.com) is automatically given this role. 
   - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - user assigned Data Controller role by admin.  
 
 - All Users
