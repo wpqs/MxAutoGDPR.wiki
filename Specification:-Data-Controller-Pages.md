@@ -1,5 +1,6 @@
 # What is required
 
+Menus and pages accessible to a user with the Controller role are needed 
 
 # How the requirements can be met
 
