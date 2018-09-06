@@ -18,7 +18,7 @@ To implement GDPR in respect of the duties of a Data Controller a user with the 
 When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided:
 - **Menus and Pages only accessible to users with Data Controller role**
   - Website control page - shutting down the website or restricting services
-  - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)notifications page  
+  - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
   - Creating, Viewing, Editing and Deleting records in the GDPR Tables
