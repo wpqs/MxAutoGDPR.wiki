@@ -14,7 +14,6 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Table Name**: name of the table containing the field (string)
   * **Field Name**: name of the field  (string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)
-  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
   * **UserUpdate:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
   * **Display Name**: name of the schema field as described to the user (string)
   * **Data type**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
@@ -40,6 +39,8 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
   * **ID**: (GUID)
+  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
+  * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
   * **Email address**: user's email address - unique (string)
   * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
   * **Name**: Users first and last names (strings)
