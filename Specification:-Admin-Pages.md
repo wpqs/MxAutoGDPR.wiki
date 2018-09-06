@@ -2,7 +2,7 @@
 
 Whilst not specifically required by GDPR, the assignment of roles to users facilitates implementation. A particular role is needed for user(s) who are responsible for setting and changing the roles of other users where this is not done automatically during registration. In addition there needs to be mechanism for creating user roles as well as editing and deleting them.
 
-GDPR suggests that users who do not accept all terms should be given alternatives with corresponding reduction in services rather than an all or nothing approach. Therefore roles need to be associated with Terms and Conditions that serve different purposes. The Data Controller is responsible for creating such different terms and conditions as well as defining their purpose in terms of associated services. The Admin user is just responsible for creating the corresponding roles.
+GDPR suggests that users who do not accept all terms should be given alternatives with a corresponding reduction in services rather than taking an all or nothing approach. One way of implementing this requirement is to associate a particular role with a given collection of services. The Data Controller would then be responsible for defining such collections of services and naming the corresponding role as well as its purpose so it could be created by the Admin user as described below. In addition the Data Controller would need to create different terms and conditions specific to each role to provide a legal basis for the provision of its services.
 
 # How the requirements can be met
 
