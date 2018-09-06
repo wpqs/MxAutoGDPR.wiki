@@ -44,6 +44,13 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
 
   - RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
 
+### Accept changes to PDS
+
+  - Display Data Subject Report
+  - Display checkbox for acceptance
+    - if change accepted then user's RDP:UpdateFlag=x0xxx
+  
+
 ### Adding, deleting or changing personal data
 ### Restricting the processing of personal data
 ### Restricting communications from the website
