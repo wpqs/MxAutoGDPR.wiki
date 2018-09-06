@@ -21,6 +21,7 @@
     - text: mechanisms to ensure the availability of the website, restore data, etc
   - text: Contact details for the Data Controller
   - text: Information about where processing is done
+- Notification of new or changes in T&C
   
 # How the requirements can be met
 
@@ -33,6 +34,9 @@ Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_ 
+- if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
+  - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x
+   
 
 # Reference Implementations
 
