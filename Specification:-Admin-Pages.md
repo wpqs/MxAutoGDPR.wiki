@@ -3,7 +3,7 @@
 A registered user of the website has one or more roles. A number of predefined roles are automatically created for the website:
 
 - **admin:** a user with website admin responsibilities and associated rights  
-- **controller:** a user with website GDPR data controller responsibilities and associated rights
+- **[controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages):** a user with website GDPR data controller responsibilities and associated rights
 - **standard:** a user who is not concerned with website management
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
