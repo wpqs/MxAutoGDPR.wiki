@@ -1,7 +1,7 @@
 # What is required
 
 - Periodic Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) - needed so only required data is retained.
-- Allow users to change roles so that they can elect to get fewer services for undertaking fewer terms.
+- Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
 - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
  
 # How the requirements can be met
