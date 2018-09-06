@@ -14,7 +14,7 @@ Menus and pages accessible to a user with the admin role are needed for creating
 # How the requirements can be met
 
 - **Admin Pages and associated menus are only accessible to users with Admin role**
-- Creating, Viewing, Editing and Deleting records in the GDPR URD Table
+- Creating, Viewing, Editing and Deleting records in the GDPR URD Table, though predefined roles cannot be deleted.
 - Searching for a user by email address to view, edit or add role
 
 # Reference Implementations
