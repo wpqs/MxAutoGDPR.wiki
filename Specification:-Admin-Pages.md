@@ -1,5 +1,9 @@
 # What is required
 
+Menus and pages accessible to a user with the admin role are needed for creating further user roles as well as editing and deleting them. In addition a user with admin role is responsible for setting and changing the roles of other users where this is not done automatically during registration. 
+
+# How the requirements can be met
+
 A registered user of the website has one or more roles. A number of predefined roles are automatically created for the website:
 
 - **admin:** a user with website admin responsibilities and associated rights  
@@ -7,12 +11,7 @@ A registered user of the website has one or more roles. A number of predefined r
 - **standard:** a user who is not concerned with website management
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
-When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role. 
-
-Menus and pages accessible to a user with the admin role are needed for creating further user roles as well as editing and deleting them. In addition a user with admin role is responsible for setting and changing the roles of other users where this is not done automatically during registration. 
-
-# How the requirements can be met
-
+When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role will the following features:
 - **Admin Pages and associated menus are only accessible to users with Admin role**
 - Creating, Viewing, Editing and Deleting records in the GDPR URD Table, though predefined roles cannot be deleted.
 - Searching for a user by email address to view, edit or add role
