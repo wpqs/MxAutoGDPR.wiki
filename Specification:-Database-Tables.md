@@ -58,6 +58,7 @@ The RPD table contains the record automatically created when a user [registers](
 The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and describes the various roles for users. 
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
+  * **Purpose**: objective of the role (string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
 ### General Personal Data (GPD) Tables
@@ -96,11 +97,11 @@ The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Description**: what the specific value means (string)
 
 ### Website Terms (WST) Table
-The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding different services to support the GDPR requirement for services to removed according to user acceptance of conditions rather than an all or nothing approach.
+The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding to their roles.
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
-  * **PurposeCode**: 0=general T&C for standard users (int in PDF)
+  * **URDId**: reference to the role associated with these terms and conditions (foreign key to URD table)
   * **Published**: date T&C published (date)
   * **PreviousId**: Id of previous terms and conditions (GUID, null if no previous)
   * **Link**: link to HTML containing the terms and conditions (URL)
