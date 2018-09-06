@@ -3,7 +3,7 @@
 - Registration of users assigned special roles
 
   - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - rights to create, edit and delete records in the **GDPR-URD Table**
-  - **Data Controller** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the following **GDPR Tables**; PDS, DTD, DCD, PDF, WST, ADP
+  - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the following **GDPR Tables**; PDS, DTD, DCD, PDF, WST, ADP
 
 - Registration of all users
 
