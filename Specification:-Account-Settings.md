@@ -6,6 +6,7 @@
 # How the requirements can be met
 
 ### Periodic Data Update Processing
+This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when the RDP.NextUpdate < RDP.LastLogin (current date) or when RDP.UpdateFlag is set.
 
 - Prepare an update list
 ```
