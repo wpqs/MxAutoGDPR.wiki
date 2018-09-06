@@ -2,8 +2,8 @@
 
 - Registration of users assigned special roles
 
-  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - rights to create, edit and delete records in the **GDPR-URD Table**
-  - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - rights to shutdown the website or restrict its services as well as sending notification to user. In addition the rights to create, view, edit and delete records in the following **GDPR Tables**; PDS, DTD, DCD, PDF, WST, ADP
+  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - rights to create, edit and delete records in the **URD Table**
+  - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - rights needed to fulfil the duties of a Data Controller
 
 - Registration of all users
 
@@ -27,8 +27,8 @@ does not require the website verify that the user is telling the truth, so a sim
 # How the requirements can be met
 
 - Special users
-  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - admin role is predefined in URD table and a user registering with a predefined email (admin@mysite.com) is automatically given this role. Website implements menu items and pages to administer the URD table that can only be accessed when a user with the admin role logs-in;  list users, create user role, edit user role, delete user role
-  - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - user assigned Data Controller role by admin. Website implements menu items that can only be accessed when the Data Controller logs-in. 
+  - **[Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)** - admin role is predefined in URD table and a user registering with a predefined email (admin@mysite.com) is automatically given this role. 
+  - **[Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)** - user assigned Data Controller role by admin.  
 
 - All Users
   - Checkbox to confirm the user is an adult
