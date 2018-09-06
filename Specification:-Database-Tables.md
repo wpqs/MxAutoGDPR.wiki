@@ -58,6 +58,7 @@ The RPD table contains the record automatically created when a user [registers](
 The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and describes the various roles for users. 
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
+  * **Code**: users can elect to change roles with the same code (int in PDF)
   * **Purpose**: objective of the role (string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
