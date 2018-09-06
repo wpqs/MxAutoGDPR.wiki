@@ -9,8 +9,11 @@ Menus and pages accessible to a user with the [Controller role](https://github.c
   - events related to their personal data (transfer, expiry of storage duration, etc)
   - other events related to GDPR
 
-  
+- Control of the website in event of a data breach or other serious event
+  - complete shutdown
+  - removal of services
 
+- Control of website design and operation in respect to the collecting and processing personal data  
 
 # How the requirements can be met
 
