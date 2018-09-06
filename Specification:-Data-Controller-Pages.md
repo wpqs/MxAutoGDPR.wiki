@@ -22,15 +22,12 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
   - Creating, Viewing, Editing and Deleting records in the GDPR Tables
-    - [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) - Personal Data Schema table including notification about change in
-      - purposes for which the personal data was collected or way it is processed
-      - Change in details about their personal data (time before expiry, transfers, etc)
-    - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table)
-    - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table)
-    - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table)
-    - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - including notification about change in
-      - Terms & Conditions
-    - [ADP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#autodecisionproc-adp-table) 
+    - [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) - Personal Data Schema table acts as a registry of the tables and fields in the database that hold personal data as well as defining their type, use, how consent is managed, storage duration, access and transfer. Users are notified by email about any changes to the PDS that might impact them.
+    - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
+    - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
+    - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
+    - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in - Terms & Conditions
+    - [ADP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#autodecisionproc-adp-table) - Automatic Decision Processing table allows users to obtain information about any automatic decision processing performed on them using their personal data (like profiling users).
 
 # Reference Implementations
 
