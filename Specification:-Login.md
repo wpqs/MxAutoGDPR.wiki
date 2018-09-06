@@ -1,7 +1,9 @@
 # What is required
 
 - Validation of user against supplied credentials (password, or external auth) - needed to confirm identity of user
-- Ask users to check and confirm need for retention of their personal data (update) - needed to implement requirement for deleting data after it is no longer required 
+- Ask user to accept any changes to terms and conditions - needed to update legal contract
+- Ask user to accept any changes to PDS - needed to perform lawful processing
+- Ask user to check and confirm need for retention of their personal data (update) - needed to implement requirement for deleting data after it is no longer required 
 - Access to website pages containing personal data is restricted to the owner of the data and other roles with access rights as detailed in the Terms and Conditions - needed to secure user data.
 
 # How the requirements can be met
