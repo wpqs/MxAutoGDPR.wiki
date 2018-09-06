@@ -1,5 +1,6 @@
 # What is required
 
+Data base tables to support implementation of features for GDPR
 
 # How the requirements can be met
 
