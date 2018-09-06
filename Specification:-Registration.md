@@ -33,7 +33,8 @@ does not require the website verify that the user is telling the truth, so a sim
 - All Users
   - Checkbox to confirm the user is an adult
     - Do not allow users < 16 years old to register. Alternatively, suggest that they use a parent's registration / login.
-  - Checkbox to confirm acceptance of Terms and Conditions
+  - optional: dropdown list with collection of latest T&C for different purposes and services - see WST:
+  - Checkbox to confirm acceptance of selected Terms and Conditions
     - provide link to website's [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page)
   - User automatically assigned [Standard role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)
   - Create a record for the RPD table from data provided by registration page, specifically
