@@ -8,11 +8,9 @@ To implement GDPR in respect of the duties of a Data Controller a user with the 
   - changes in the GDPR section of the website's terms and conditions
   - events related to their personal data (transfer, expiry of storage duration, etc)
   - other events related to GDPR
-
 - Control of the website in event of a data breach or other serious event
   - complete shutdown
   - removal of services
-
 - Control of website design and operation in respect to the collecting and processing personal data  
 
 # How the requirements can be met
