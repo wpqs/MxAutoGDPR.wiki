@@ -37,7 +37,7 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
     * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
 ### Registration Personal Data (RPD) Table 
-The RPD table contains the record automatically created when a user registers with the website.
+The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
   * **ID**: (GUID)
   * **Email address**: user's email address - unique (string)
   * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
@@ -102,7 +102,7 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Hash**: hash value of HTML (int)
 
 ### User Terms Acceptance (UTA) Table
-The UTA Tables contains records created upon user registration and acceptance of Terms and Conditions 
+The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions 
   * **Id**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **WebsiteTermsID**: reference to terms and conditions (Foreign key to WST)
