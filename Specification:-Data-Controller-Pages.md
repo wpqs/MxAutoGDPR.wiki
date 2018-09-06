@@ -22,15 +22,15 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
   - Creating, Viewing, Editing and Deleting records in the GDPR Tables
-    - PDS - Personal Data Schema table including notification about change in
+    - [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) - Personal Data Schema table including notification about change in
       - purposes for which the personal data was collected or way it is processed
       - Change in details about their personal data (time before expiry, transfers, etc)
-    - DTD
-    - DCD
-    - PDF
-    - WST - including notification about change in
+    - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table)
+    - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table)
+    - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table)
+    - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - including notification about change in
       - Terms & Conditions
-    - ADP 
+    - [ADP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#autodecisionproc-adp-table) 
 
 # Reference Implementations
 
