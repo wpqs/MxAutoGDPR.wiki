@@ -17,22 +17,22 @@ Menus and pages accessible to a user with the [Controller role](https://github.c
 
 # How the requirements can be met
 
-**Data Controller Pages as only accessible to users with Data Controller role**
-
-- Website control page - shutting down the website or restricting services
-- Email notifications page  
-  - Notification of a Data Breach
-  - General notification to Data Subjects (individual, categories or all)
-- Creating, Viewing, Editing and Deleting records in the GDPR Tables
-  - PDS - including notification about change in
-    - purposes for which the personal data was collected or way it is processed
-    - Change in details about their personal data (time before expiry, transfers, etc)
-  - DTD
-  - DCD
-  - PDF
-  - WST - including notification about change in
-    - Terms & Conditions
-  - ADP 
+When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided:
+- **Menus and Pages only accessible to users with Data Controller role**
+  - Website control page - shutting down the website or restricting services
+  - Email notifications page  
+    - Notification of a Data Breach
+    - General notification to Data Subjects (individual, categories or all)
+  - Creating, Viewing, Editing and Deleting records in the GDPR Tables
+    - PDS - including notification about change in
+      - purposes for which the personal data was collected or way it is processed
+      - Change in details about their personal data (time before expiry, transfers, etc)
+    - DTD
+    - DCD
+    - PDF
+    - WST - including notification about change in
+      - Terms & Conditions
+    - ADP 
 
 # Reference Implementations
 
