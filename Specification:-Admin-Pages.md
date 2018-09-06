@@ -7,7 +7,8 @@ A registered user of the website has one or more roles. A number of predefined r
 - **standard:** a user who is not concerned with website management
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
-When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role. A user with the admin role is responsible for creating user roles as well as setting and changing the roles of other users.
+* When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role. 
+* Menus and pages accessible to a user with the admin role are needed for creating further user roles as well as editing and deleting them. In addition a user with admin role is responsible for setting and changing the roles of other users where this is not done automatically during registration. 
 
 # How the requirements can be met
 
