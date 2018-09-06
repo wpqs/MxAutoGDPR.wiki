@@ -24,11 +24,13 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
 ```
   - edit
     - update the record
-  - retain or edit
-      - LastUpdate = RDP:LastLogin
-      - NextUpdate = RDP:LastLogin + item:PDS:Storage Duration
    - delete
      - Delete the record (or set RDPId reference to a ghost user)
+  - retain, edit, or delete
+      - LastUpdate = RDP:LastLogin
+      - NextUpdate = RDP:LastLogin + item:PDS:Storage Duration
+      - Reset UpdateFlag = xxx1
+
 ```
 - Set RDP:NextUpdate
 ```
