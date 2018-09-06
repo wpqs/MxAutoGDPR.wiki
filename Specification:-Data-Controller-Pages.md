@@ -22,7 +22,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
   - Creating, Viewing, Editing and Deleting records in the GDPR Tables
-    - PDS - including notification about change in
+    - PDS - Personal Data Schema table including notification about change in
       - purposes for which the personal data was collected or way it is processed
       - Change in details about their personal data (time before expiry, transfers, etc)
     - DTD
