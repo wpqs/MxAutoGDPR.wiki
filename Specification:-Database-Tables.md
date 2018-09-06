@@ -7,7 +7,7 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 
 ### Personal Data Schema (PDS) Table
 
-The PDS table records the fields in the database schema which contain personal data.
+The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **ID**: primary key (GUID)
   * **Created**: date record was created - records cannot be edited or deleted
   * **CreatorID:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
@@ -37,7 +37,7 @@ The PDS table records the fields in the database schema which contain personal d
     * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
 ### Registration Personal Data (RPD) Table 
-The RPD table contains the record created when a user registers with the website.
+The RPD table contains the record automatically created when a user registers with the website.
   * **ID**: (GUID)
   * **Email address**: user's email address - unique (string)
   * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
@@ -53,39 +53,39 @@ The RPD table contains the record created when a user registers with the website
   * **Standard GDPR fields** - see below
 
 ### User Role Definition (URD) Table
-URD Tables describe the various roles for people. It has mandatory roles for admin, standard, guest (user not logged-in) 
+The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and describes the various roles for users. 
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
 ### General Personal Data (GPD) Tables
-GDP tables contain records of personal data for a given user that do not need any special measures
+GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **Standard GDPR fields** - see below
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
-SPD tables contain records of personal data for a given user that are confidential so need be encrypted, etc
+SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **Standard GDPR fields** - see below
   * Other fields containing sensitive personal data like credit card details
 
 ### Data Type Details (DTD) Table
-DTD tables contain information about data types used to store personal data (integers, strings, etc)
+The DTD table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about data types used to store personal data (integers, strings, etc)
   * **Code**: specific value as used in other tables (int, primary key)
   * **Display name**: name of type as displayed to users (string)
   * **Details**: information about the data type (string)
 
 ### Data Category Details (DCD) Table
-DTD tables contain information about types of personal data; basic, confidential, special, etc
+The DTD table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about types of personal data; basic, confidential, special, etc
   * **Code**: specific value as used in other tables (int, primary key)
   * **Display name**: name of type as displayed to users (string)
   * **Details**: information about the data type including use of encryption, Pseudonymisation, (string)
 
 ### Personal Data Flags (PDF) Table
-PDF tables contain information about integer flags used in fields of other tables 
+The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about integer flags used in fields of other tables 
   * **ID**: primary key (GUID)
   * **Table name**: name of table in which flag is used (string)  
   * **Field name**: name of field in table using flag (string)
@@ -94,7 +94,7 @@ PDF tables contain information about integer flags used in fields of other table
   * **Description**: what the specific value means (string)
 
 ### Website Terms (WST) Table
-WST tables define versions of the website terms and conditions
+The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
   * **Published**: date T&C published (date)
@@ -102,14 +102,14 @@ WST tables define versions of the website terms and conditions
   * **Hash**: hash value of HTML (int)
 
 ### User Terms Acceptance (UTA) Table
-UTA Tables record user acceptance of Terms and Conditions 
+The UTA Tables contains records created upon user registration and acceptance of Terms and Conditions 
   * **Id**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **WebsiteTermsID**: reference to terms and conditions (Foreign key to WST)
   * **Date**: date accepted by user (date)
 
 ### AutoDecisionProc (ADP) Table
-ADP Tables contain details about automatic decision processes that apply to particular types of user (Role).
+The ADP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains details about automatic decision processes that apply to particular types of user (Role).
   * **Id** : primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **ProcID**: reference to process description (Foreign key to Proc record [not yet defined])
