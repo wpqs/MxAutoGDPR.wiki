@@ -96,7 +96,7 @@ The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Description**: what the specific value means (string)
 
 ### Website Terms (WST) Table
-The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding different services.
+The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding different services to support the GDPR requirement for services to removed according to user acceptance of conditions rather than an all or nothing approach.
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
