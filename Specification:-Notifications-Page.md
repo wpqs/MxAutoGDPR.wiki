@@ -4,12 +4,27 @@
 
 # How the requirements can be met
 
-- Data Controller page allows selection of user whose RDP record will be updated
-  - UpdateFlag = 1xxx - notification pending 
-  - NotificationURL - URL containing content to display in notification
-- Checking of UpdateFlag at Login triggers redirection of user to notification page
+- Creation of a notification
+  - Text pasted into an edit field
+  - Edit field saved in BLOB
+  - Save BLOB reference as URL
+  - Create email content (From: Data Controller's RPD.Email, subject: BLOB header, body: BLOB text)
+
+- Selection of users who need to be notified about something 
+  - Query RPD and other tables to create a list of RPD records 
+
+- Process notification
+```
+- foreach record in list of RPD records
+  - record.UpdateFlag = 1xxx - notification pending 
+  - record.NotificationURL - URL containing content to display in notification
+  - create email from email content and send to record.Email
+```
+
+- Checking of RPD.UpdateFlag at Login triggers redirection of user to notification page
+
 - Notification page
-  - Display content given by NotificationURL in page body
+  - Display content given by RDP.NotificationURL in page body
   - Reset UpdateFlag = 0xxx 
   
 # Reference Implementations
