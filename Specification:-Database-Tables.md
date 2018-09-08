@@ -116,14 +116,28 @@ The UTA Tables contains records created upon user [registration](https://github.
   * **WebsiteTermsID**: reference to terms and conditions (Foreign key to WST)
   * **Date**: date accepted by user (date)
 
-### AutoDecisionProc (ADP) Table
-The ADP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains details about automatic decision processes that apply to particular types of user (Role).
+### Role X Processing  (RXP) Table (was ADP)
+The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and allows linking of processes to Roles.
   * **Id** : primary key (GUID)
-  * **RpdID**: reference to user (Foreign key to RPD record)
-  * **ProcID**: reference to process description (Foreign key to Proc record [not yet defined])
+  * **UrdID**: reference to role (Foreign key to URD record)
+  * **FdpID**: reference to feature processing details (Foreign key to FPD record)
 
-Note: A user can have multiple ProcIDs and one process can have multiple RpdIDs.
+### Data X Processing  (DXP) Table (was ADP)
+The DPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and allows linking of processes to Data.
+  * **Id** : primary key (GUID)
+  * **Table Name**: name of the table containing the field (string)
+  * **Field Name**: name of the field  (string)
+  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
+  * **FdpID**: reference to feature processing details (Foreign key to FPD record)
 
+### Feature Processing Details (FPD) Table
+The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about how data is processed.
+  * **Id** : primary key (GUID)
+  * **Name**: name of the feature
+  * **Description**: information about the processing performed by the feature
+  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
+  * **ProcType**: 0001=auto-decision processing
+  
 ### Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
