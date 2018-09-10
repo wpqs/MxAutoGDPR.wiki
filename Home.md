@@ -12,8 +12,9 @@ The content of this project does not constitute any form of professional advice.
 ## Discussions and information about GDPR
 
 - [Latest News](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Latest-News)
+- [Useful Articles](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Latest-News)
 - [Important Legal Cases](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Legal-Cases)
-- [Forums and Information](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Forums)
+- [Forums and General Information](https://github.com/wpqs/GDPR-Samples/wiki/Discussion:-Forums)
 
 ## Supported Technology Stacks
 
