@@ -151,7 +151,7 @@ The following fields need to be included in any table holding personal data. Sch
 * **Next Update**: date the user is due to update or review the record
 * **Source**: where the data came from, if not the user (string)
 
-#Notes
+# Notes
 
 1. Any PDS records without a corresponding record in the DXP table have no legal basis for processing as there is no link to a FDP record.
 
