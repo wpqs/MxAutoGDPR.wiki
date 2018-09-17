@@ -27,7 +27,8 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
     - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
     - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
-    - [ADP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#autodecisionproc-adp-table) - Automatic Decision Processing table allows users to obtain information about any automatic decision processing performed on them using their personal data (like profiling users). This is not yet fully specified.
+    - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table) - Automatic Decision Processing table allows users to obtain information about any automatic decision processing performed on them using their personal data (like profiling users). This is not yet fully specified.
+    - [CXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--dxp-table) - Automatic Decision Processing table allows users to obtain information about any automatic decision processing performed on them using their personal data (like profiling users). This is not yet fully specified.
 
 # Reference Implementations
 
