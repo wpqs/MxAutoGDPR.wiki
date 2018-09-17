@@ -7,7 +7,7 @@ Create database tables so your website can implement features to automate its GD
 GDPR Compliance is facilitated by designing the database with the following tables:
 
 ### Personal Data Schema (PDS) Table
-* see [Notes 1,2,3](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+* see [Notes 1,2,3,5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **ID**: primary key (GUID)
@@ -91,6 +91,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ExternDetails**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
   
 ### Role X Processing  (RXP) Table 
+* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+
 The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail records (FPD) and user role definition records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key (GUID)
   * **UrdID**: reference to role (Foreign key to URD record)
@@ -99,7 +101,9 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Consent**: Is explicit user consent needed for the role to have this access?  (boolean)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
-### Data X Processing  (DXP) Table 
+### Data X Processing  (DXP) Table
+* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+ 
 The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail (FDP) records and Personal Data Schema (PDS) records (PDS). One process can have multiple data records and one data record can have multiple process records.
   * **Id** : primary key (GUID)
   * **PdsID**: reference to personal data schema (Foreign key to PDS record)
@@ -129,6 +133,8 @@ The RPD table contains the record automatically created when a user [registers](
   * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
  
 ### General Personal Data (GPD) Tables
+* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+
 GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
@@ -136,6 +142,8 @@ GDP tables contain records of personal data created by website processing for a 
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
+* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+
 SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
@@ -164,7 +172,8 @@ The following fields need to be included in any table holding personal data. Sch
 1. Any PDS record without a corresponding record in the DXP table has no legal basis for processing as there is no link to a FDP record describing the processing.
 2. Any PDS records without a corresponding record in the RXP table cannot be accessed as there is no link to a URD record describing the role with the access to the data. PDS data that is only used for internal processing would reference the URD record for the 'system role'.
 3. Any PDS records without a corresponding record in the DXP table which references a FPD record with ProcType=0010 cannot be transferred externally.
-4. If the user requests restricted processing by setting RestrictProc in his/her Registration Personal Data (RPD) then any records in the DXP table that reference this RPD record and have ProcessingFlags=0001 will have the corresponding feature (FPDId) disabled for this user. If implies that before the execution of a feature a check is made of the user's RPD.RestrictProc so processing only proceeds if all records in the DXP table with FdpID corresponding to the feature have ProcessingFlags=0000.
+4. If the user requests restricted processing by setting RestrictProc in his/her Registration Personal Data (RPD) then any records in the DXP table that reference this RPD record and have ProcessingFlags=0001 will have the corresponding feature (FPDId) disabled for this user. If implies that before the execution of a feature a check is made of the user's RPD.RestrictProc so processing only proceeds if all records in the DXP table with FdpID corresponding to the feature have ProcessingFlags=0000. Further, in a production environment, the PdsID corresponding to the personal data schema records has Status=10 - see Note 5.
+5. The Data Controller is responsible to initiating the addition of fields to the database schema that contain personal data by creating a PDS record and corresponding records in the DXP and RXP tables as well as, if necessary, a FPD record. Depending upon the type of personal data the addition of the field may make the table either GDP or SPD and so require the addition of the Standard GDPR fields defined above. The Developers are then responsible for implementing these changes, though the Data Controller is responsible for setting PDS.Status=10 upon publishing to production. 
 
 # Reference Implementations
 
