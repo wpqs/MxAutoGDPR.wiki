@@ -133,7 +133,7 @@ The RPD table contains the record automatically created when a user [registers](
   * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
  
 ### General Personal Data (GPD) Tables
-* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+* see [Note 5,6](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
   * **ID**: primary key (GUID)
@@ -142,7 +142,7 @@ GDP tables contain records of personal data created by website processing for a 
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
-* see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+* see [Note 5,6](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
   * **ID**: primary key (GUID)
@@ -172,8 +172,9 @@ The following fields need to be included in any table holding personal data. Sch
 1. Any PDS record without a corresponding record in the DXP table has no legal basis for processing as there is no link to a FDP record describing the processing.
 2. Any PDS records without a corresponding record in the RXP table cannot be accessed as there is no link to a URD record describing the role with the access to the data. PDS data that is only used for internal processing would reference the URD record for the 'system role'.
 3. Any PDS records without a corresponding record in the DXP table which references a FPD record with ProcType=0010 cannot be transferred externally.
-4. If the user requests restricted processing by setting RestrictProc in his/her Registration Personal Data (RPD) then any records in the DXP table that reference this RPD record and have ProcessingFlags=0001 will have the corresponding feature (FPDId) disabled for this user. If implies that before the execution of a feature a check is made of the user's RPD.RestrictProc so processing only proceeds if all records in the DXP table with FdpID corresponding to the feature have ProcessingFlags=0000. Further, in a production environment, the PdsID corresponding to the personal data schema records has Status=10 - see Note 5.
-5. The Data Controller is responsible to initiating the addition of fields to the database schema that contain personal data by creating a PDS record and corresponding records in the DXP and RXP tables as well as, if necessary, a FPD record. Depending upon the type of personal data the addition of the field may make the table either GDP or SPD and so require the addition of the Standard GDPR fields defined above. The Developers are then responsible for implementing these changes, though the Data Controller is responsible for setting PDS.Status=10 upon publishing to production. 
+4. If the user requests restricted processing by setting RestrictProc in his/her Registration Personal Data (RPD) then any records in the DXP table that reference this RPD record and have ProcessingFlags=0001 will have the corresponding feature (FPDId) disabled for this user. This implies that before the execution of a feature a check is made of the user's RPD.RestrictProc so processing only proceeds if all records in the DXP table with FdpID corresponding to the feature have ProcessingFlags=0000. Further, in a production environment, the PdsID corresponding to the personal data schema records have Status=10 as explained in Note 5.
+5. The Data Controller is responsible to initiating the addition of fields to the database schema that contain personal data by creating a PDS record and corresponding records in the DXP and RXP tables as well as, if necessary, a FPD record. The Developers are then responsible for implementing these changes, though the Data Controller is responsible for setting PDS.Status=10 upon publishing to production. 
+6. A table is defined as either GDP or SPD depending upon the type of personal data it contains. The addition of personal data to a table may require the addition of the Standard GDPR fields defined above if it wasn't previously GDP or SPD.
 
 # Reference Implementations
 
