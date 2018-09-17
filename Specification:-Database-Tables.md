@@ -107,7 +107,7 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
   * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **Storage Justification**: justification for Storage Duration (string)
-  * **Consent **: Is explicit user consent for this processing  (boolean)
+  * **Consent**: Is explicit user consent for this processing  (boolean)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
 
 ### Registration Personal Data (RPD) Table 
