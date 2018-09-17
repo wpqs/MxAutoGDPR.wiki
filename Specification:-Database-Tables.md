@@ -6,7 +6,8 @@ Create database tables so your website can implement features to automate its GD
 
 GDPR Compliance is facilitated by designing the database with the following tables:
 
-### Personal Data Schema (PDS) Table - see note 1
+### Personal Data Schema (PDS) Table
+* see [Note 1](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **ID**: primary key (GUID)
