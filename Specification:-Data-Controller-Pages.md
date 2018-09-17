@@ -40,4 +40,5 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
   - [Integration of Data Controller DCD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DCD-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller PDF Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDF-Pages-for-WISA-Core-2.0)
   - [Integration of Data Controller WST Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-WST-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller ADP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-ADP-Pages-for-WISA-Core-2.0)
+  - [Integration of Data Controller RXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-RXP-Pages-for-WISA-Core-2.0)
+  - [Integration of Data Controller DXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DXP-Pages-for-WISA-Core-2.0)
