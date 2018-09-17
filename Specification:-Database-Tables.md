@@ -26,24 +26,6 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Storage Protection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
   * **Storage Archiving**: details about archiving of the data (URL)
   
-### Registration Personal Data (RPD) Table 
-The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
-  * **ID**: (GUID)
-  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
-  * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
-  * **Email address**: user's email address - unique (string)
-  * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
-  * **Name**: Users first and last names (strings)
-  * **User name**: user's nick-name on the website (string)
-  * **ChildFlag**: 1=user < 16 years old, else 0 (int in PDF)
-  * **StopComms**: 1=stop sending all communications to user (int in PDF)
-  * **RestrictProc**: 1=restricting processing for this user (int in PDF)
-  * **LastLogin**: date of the user's last login
-  * **LoginCount**: number of logins since last update - see Standard GDPR fields
-  * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
-  * **URDId**: reference to user's role(s) (foreign key to URD record)
-  * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
-
 ### User Role Definition (URD) Table
 * see [Note 2](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
@@ -125,6 +107,24 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Storage Justification**: justification for Storage Duration (string)
   * **Consent **: Is explicit user consent for this processing  (boolean)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
+
+### Registration Personal Data (RPD) Table 
+The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
+  * **ID**: (GUID)
+  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
+  * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
+  * **Email address**: user's email address - unique (string)
+  * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
+  * **Name**: Users first and last names (strings)
+  * **User name**: user's nick-name on the website (string)
+  * **ChildFlag**: 1=user < 16 years old, else 0 (int in PDF)
+  * **StopComms**: 1=stop sending all communications to user (int in PDF)
+  * **RestrictProc**: 1=restricting processing for this user (int in PDF)
+  * **LastLogin**: date of the user's last login
+  * **LoginCount**: number of logins since last update - see Standard GDPR fields
+  * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
+  * **URDId**: reference to user's role(s) (foreign key to URD record)
+  * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
  
 ### General Personal Data (GPD) Tables
 GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
