@@ -37,7 +37,7 @@ does not require the website verify that the user is telling the truth, so a sim
   - Checkbox to confirm acceptance of selected Terms and Conditions
     - provide link to website's [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page)
   - User automatically assigned [Standard role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)
-  - Create a record for the RPD table from data provided by registration page, specifically
+  - Create a record for the [RPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#registration-personal-data-rpd-table) table from data provided by registration page, particularly
     - Email address: user's email address - unique (string)
     - Email confirmed: 0=not confirmed, 1=confirmed (int in PDF)
     - Name: Users first and last names (strings)
