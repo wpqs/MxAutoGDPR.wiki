@@ -42,7 +42,7 @@ The RPD table contains the record automatically created when a user [registers](
   * **LoginCount**: number of logins since last update - see Standard GDPR fields
   * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
   * **URDId**: reference to user's role(s) (foreign key to URD record)
-  * **Standard GDPR fields** - see below
+  * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
 
 ### User Role Definition (URD) Table
 * see [Note 2](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -130,14 +130,14 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
-  * **Standard GDPR fields** - see below
+  * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
   * Other fields containing personal data - not special or secure
 
 ### Secure Personal Information (SPD) Tables
 SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
   * **ID**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
-  * **Standard GDPR fields** - see below
+  * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
   * Other fields containing sensitive personal data like credit card details
 
 ### Standard GDPR fields 
