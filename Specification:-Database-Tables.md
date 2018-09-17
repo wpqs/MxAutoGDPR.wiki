@@ -26,7 +26,6 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Processing Basis**: Legal basis of processing this information (long string)
   * **Processing Purpose**: What is the field used for, why does the website need it, how will it be processed, etc (long string)
   * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
-  * **Processing Automated**: reference to automatic decision processing (Foreign Key to ADP record)
   * **Storage Protection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
   * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **Storage Justification**: justification for Storage Duration (string)
