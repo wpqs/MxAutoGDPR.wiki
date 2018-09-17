@@ -1,6 +1,6 @@
 # What is required
 
-Create database tables for your website to support implementation of features for GDPR
+Create database tables so your website can implement features to automate its GDPR compliance
 
 # How the requirements can be met
 
