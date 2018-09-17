@@ -7,7 +7,7 @@ Create database tables so your website can implement features to automate its GD
 GDPR Compliance is facilitated by designing the database with the following tables:
 
 ### Personal Data Schema (PDS) Table
-* see [Note 1](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+* see [Notes 1,2,3](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **ID**: primary key (GUID)
@@ -22,17 +22,9 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Data category**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
   * **Sources**: possible sources of the data (string, semi-colon delimited)
   * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int in PDF)
-  * **Consent Display**: 0000=user and data controller, 0010= consent needed to display to standard role users, 0100=consent needed to display to guest role users (int in PDF)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
   * **Storage Protection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
-  * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
-  * **Storage Justification**: justification for Storage Duration (string)
   * **Storage Archiving**: details about archiving of the data (URL)
-  * **Access Roles**: details of the system roles and the type of access they have to the information (long string)
-  * **Access Setting**: default type of display access and how the user can change access to the data (long string)
-  * **Access External**: 0=no external access permitted, 1=access permitted to external systems (int in PDF)
-  * **Transfer Recipients**: if external access permitted, then array of information about people or organisations that might receive the data (json)
-    * Name, Address, Country code, Safeguard (link to HTML), class | individual
   
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
@@ -53,6 +45,8 @@ The RPD table contains the record automatically created when a user [registers](
   * **Standard GDPR fields** - see below
 
 ### User Role Definition (URD) Table
+* see [Note 2](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+
 The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and describes the various roles for users. 
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
@@ -118,22 +112,33 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Id** : primary key (GUID)
   * **UrdID**: reference to role (Foreign key to URD record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
+  * **Access Type**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
+  * **Consent **: Is explicit user consent for the role to have this access  (boolean)
+  * **Consent Refusal**: Implications of refusing to give consent (long string)
 
 ### Data X Processing  (DXP) Table 
-The DPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FDP) and data description records (PDS). One process can have multiple data descriptions and one data item can have multiple processes.
+The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FDP) and data description records (PDS). One process can have multiple data descriptions and one data item can have multiple processes.
   * **Id** : primary key (GUID)
   * **PdsID**: reference to data description (Foreign key to PDS record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)  
-  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
-
+  * **Processing Flags**: 0000=none, 0001=user may restrict processing, 0010=external transfer (int in PDF)
+  * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
+  * **Storage Justification**: justification for Storage Duration (string)
+  * **Consent **: Is explicit user consent for this processing  (boolean)
+  * **Consent Refusal**: Implications of refusing to give consent (long string)
+ 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
   * **Id** : primary key (GUID)
   * **Name**: name of the feature (string)
   * **Processing Basis**: Legal basis of processing the associated PDS records - i.e. records in the DXP table with foreign keys to this record.  (long string)
-  * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? For how long do these records need to be held? (long string)
+  * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
-  * **ProcType**: 0001=auto-decision processing, 0010=user profiling (int in PDF)
+  * **ProcType**: 0001=auto-decision processing, 0010=external transfer(int in PDF)
+  * **Extern Name**: Name of party receiving data, if external transfer set (string)
+  * **Extern Address**: Address of party receiving data, if external transfer set (string)
+  * **Extern Country Code**: Country code of party receiving data, if external transfer set (string)
+  * **Extern Details**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
   
 ### Standard GDPR fields 
 
@@ -154,7 +159,9 @@ The following fields need to be included in any table holding personal data. Sch
 
 # Notes
 
-1. Any PDS records without a corresponding record in the DXP table have no legal basis for processing as there is no link to a FDP record.
+1. Any PDS record without a corresponding record in the DXP table has no legal basis for processing as there is no link to a FDP record describing the processing.
+2. Any PDS records without a corresponding record in the RXP table cannot be accessed as there is no link to a URD record describing the role with the access to the data. PDS data that is only used for internal processing would reference the URD record for the 'system'.
+3. Any PDS records without a corresponding record in the DXP table with Processing Flags=0010 cannot be transferred externally  
 
 # Reference Implementations
 
