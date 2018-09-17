@@ -15,7 +15,7 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **CreatorID:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
   * **Table Name**: name of the table containing the field (string)
   * **Field Name**: name of the field  (string)
-  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)
+  * **Status:** 0=field or table not implemented, 10=published to production (int in PDF)
   * **UserUpdate:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
   * **Display Name**: name of the schema field as described to the user (string)
   * **Data type**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
@@ -33,6 +33,7 @@ The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ID**: primary key (GUID)
   * **Name**: name as displayed to user (string)
   * **Code**: users can elect to change roles with the same code (int in PDF)
+  * **Status:** 0=role not implemented, 10=published to production (int in PDF)
   * **Purpose**: objective of the role (string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
@@ -63,7 +64,8 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
   * **URDId**: reference to the role associated with these terms and conditions (foreign key to URD table)
-  * **Published**: date T&C published - 01/01/1970 means not yet published (date)
+  * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
+  * **Published**: date T&C published (date)
   * **PreviousId**: Id of previous terms and conditions (GUID, null if no previous)
   * **Link**: link to HTML containing the terms and conditions (URL)
   * **Hash**: hash value of HTML (int)
@@ -81,8 +83,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **Name**: name of the feature (string)
   * **Processing Basis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
   * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
-  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
-  * **ProcType**: 0001=auto-decision processing, 0010=external transfer(int in PDF)
+  * **Status:** 0=process not implemented, 10=published to production (int in PDF)  
+  * **ProcType**: 0001=auto-decision processing, 0010=external transfer (int in PDF)
   * **Extern Name**: Name of party receiving data, if external transfer set (string)
   * **Extern Address**: Address of party receiving data, if external transfer set (string)
   * **Extern Country Code**: Country code of party receiving data, if external transfer set (string)
@@ -119,7 +121,7 @@ The RPD table contains the record automatically created when a user [registers](
   * **User name**: user's nick-name on the website (string)
   * **ChildFlag**: 1=user < 16 years old, else 0 (int in PDF)
   * **StopComms**: 1=stop sending all communications to user (int in PDF)
-  * **RestrictProc**: 1=restricting processing for this user (int in PDF)
+  * **RestrictProc**: 1=restricting processing for this user - see DXP.Processing Flags (int in PDF)
   * **LastLogin**: date of the user's last login
   * **LoginCount**: number of logins since last update - see Standard GDPR fields
   * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
