@@ -117,26 +117,24 @@ The UTA Tables contains records created upon user [registration](https://github.
   * **Date**: date accepted by user (date)
 
 ### Role X Processing  (RXP) Table (was ADP)
-The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and allows linking of processes to Roles.
+The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FPD) and Role records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key (GUID)
   * **UrdID**: reference to role (Foreign key to URD record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
 
-### Data X Processing  (DXP) Table (was ADP)
-The DPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and allows linking of processes to Data.
+### Data X Processing  (DXP) Table 
+The DPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FDP) and data description records (PDS). One process can have multiple data descriptions and one data item can have multiple processes.
   * **Id** : primary key (GUID)
-  * **Table Name**: name of the table containing the field (string)
-  * **Field Name**: name of the field  (string)
-  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
+  * **PdsID**: reference to data description (Foreign key to PDS record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
 
 ### Feature Processing Details (FPD) Table
-The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about how data is processed.
+The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
   * **Id** : primary key (GUID)
-  * **Name**: name of the feature
-  * **Description**: information about the processing performed by the feature
+  * **Name**: name of the feature (string)
+  * **Description**: information about the processing performed by the feature (long string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
-  * **ProcType**: 0001=auto-decision processing
+  * **ProcType**: 0001=auto-decision processing, 0010=user profiling (int in PDF)
   
 ### Standard GDPR fields 
 
