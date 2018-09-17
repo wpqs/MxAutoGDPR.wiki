@@ -54,20 +54,6 @@ The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **Purpose**: objective of the role (string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
-### General Personal Data (GPD) Tables
-GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
-  * **ID**: primary key (GUID)
-  * **RpdID**: reference to user (Foreign key to RPD record)
-  * **Standard GDPR fields** - see below
-  * Other fields containing personal data - not special or secure
-
-### Secure Personal Information (SPD) Tables
-SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
-  * **ID**: primary key (GUID)
-  * **RpdID**: reference to user (Foreign key to RPD record)
-  * **Standard GDPR fields** - see below
-  * Other fields containing sensitive personal data like credit card details
-
 ### Data Type Details (DTD) Table
 The DTD table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about data types used to store personal data (integers, strings, etc)
   * **Code**: specific value as used in other tables (int, primary key)
@@ -107,6 +93,19 @@ The UTA Tables contains records created upon user [registration](https://github.
   * **WebsiteTermsID**: reference to terms and conditions (Foreign key to WST)
   * **Date**: date accepted by user (date)
 
+### Feature Processing Details (FPD) Table
+The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
+  * **Id** : primary key (GUID)
+  * **Name**: name of the feature (string)
+  * **Processing Basis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
+  * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
+  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
+  * **ProcType**: 0001=auto-decision processing, 0010=external transfer(int in PDF)
+  * **Extern Name**: Name of party receiving data, if external transfer set (string)
+  * **Extern Address**: Address of party receiving data, if external transfer set (string)
+  * **Extern Country Code**: Country code of party receiving data, if external transfer set (string)
+  * **Extern Details**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
+  
 ### Role X Processing  (RXP) Table (was ADP)
 The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail records (FPD) and user role definition records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key (GUID)
@@ -127,19 +126,20 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Consent **: Is explicit user consent for this processing  (boolean)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
  
-### Feature Processing Details (FPD) Table
-The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
-  * **Id** : primary key (GUID)
-  * **Name**: name of the feature (string)
-  * **Processing Basis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
-  * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
-  * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
-  * **ProcType**: 0001=auto-decision processing, 0010=external transfer(int in PDF)
-  * **Extern Name**: Name of party receiving data, if external transfer set (string)
-  * **Extern Address**: Address of party receiving data, if external transfer set (string)
-  * **Extern Country Code**: Country code of party receiving data, if external transfer set (string)
-  * **Extern Details**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
-  
+### General Personal Data (GPD) Tables
+GDP tables contain records of personal data created by website processing for a given user that do not need any special measures
+  * **ID**: primary key (GUID)
+  * **RpdID**: reference to user (Foreign key to RPD record)
+  * **Standard GDPR fields** - see below
+  * Other fields containing personal data - not special or secure
+
+### Secure Personal Information (SPD) Tables
+SPD tables contain records of personal data created by website processing for a given user that are confidential so need be encrypted, etc
+  * **ID**: primary key (GUID)
+  * **RpdID**: reference to user (Foreign key to RPD record)
+  * **Standard GDPR fields** - see below
+  * Other fields containing sensitive personal data like credit card details
+
 ### Standard GDPR fields 
 
 The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
