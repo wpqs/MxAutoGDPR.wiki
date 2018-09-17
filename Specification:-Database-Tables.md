@@ -94,7 +94,7 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **UrdID**: reference to role (Foreign key to URD record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
   * **Access Type**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
-  * **Consent **: Is explicit user consent for the role to have this access  (boolean)
+  * **Consent**: Is explicit user consent for the role to have this access  (boolean)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
 
 ### Data X Processing  (DXP) Table 
