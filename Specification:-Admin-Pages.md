@@ -16,7 +16,7 @@ A number of predefined roles are automatically created for the website:
 
 When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role will the following features:
 - **Admin Pages and associated menus are only accessible to users with Admin role**
-  - Creating, Viewing, Editing and Deleting records in the GDPR URD Table, though predefined roles cannot be deleted.
+  - Creating, Viewing, Editing and Deleting records in the [URD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table) Table, though predefined roles cannot be deleted.
   - Searching for a user by email address to view, edit or add role
 
 A registered user of the website has one or more roles. The standard role is automatically assigned to a user upon registration
