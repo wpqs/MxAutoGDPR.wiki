@@ -95,8 +95,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
 
 The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail records (FPD) and user role definition records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key (GUID)
-  * **UrdID**: reference to role (Foreign key to URD record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
+  * **UrdID**: reference to role (Foreign key to URD record)
   * **AccessType**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
   * **Consent**: Is explicit user consent needed for the role to have this access?  (boolean)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
@@ -106,8 +106,8 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
  
 The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail (FDP) records and Personal Data Schema (PDS) records (PDS). One process can have multiple data records and one data record can have multiple process records.
   * **Id** : primary key (GUID)
-  * **PdsID**: reference to personal data schema (Foreign key to PDS record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)  
+  * **PdsID**: reference to personal data schema (Foreign key to PDS record)
   * **ProcessingFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
   * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **StorageJustification**: justification for Storage Duration (string)
