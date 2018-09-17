@@ -6,7 +6,7 @@ Create database tables so your website can implement features to automate its GD
 
 GDPR Compliance is facilitated by designing the database with the following tables:
 
-### Personal Data Schema (PDS) Table
+### Personal Data Schema (PDS) Table - see note 1
 
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **ID**: primary key (GUID)
@@ -23,9 +23,6 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Consent Storage**: 0= consent is optional, 1= consent is needed to store this data (int in PDF)
   * **Consent Display**: 0000=user and data controller, 0010= consent needed to display to standard role users, 0100=consent needed to display to guest role users (int in PDF)
   * **Consent Refusal**: Implications of refusing to give consent (long string)
-  * **Processing Basis**: Legal basis of processing this information (long string)
-  * **Processing Purpose**: What is the field used for, why does the website need it, how will it be processed, etc (long string)
-  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
   * **Storage Protection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
   * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **Storage Justification**: justification for Storage Duration (string)
@@ -125,13 +122,15 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 The DPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FDP) and data description records (PDS). One process can have multiple data descriptions and one data item can have multiple processes.
   * **Id** : primary key (GUID)
   * **PdsID**: reference to data description (Foreign key to PDS record)
-  * **FdpID**: reference to feature processing details (Foreign key to FPD record)
+  * **FdpID**: reference to feature processing details (Foreign key to FPD record)  
+  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
   * **Id** : primary key (GUID)
   * **Name**: name of the feature (string)
-  * **Description**: information about the processing performed by the feature (long string)
+  * **Processing Basis**: Legal basis of processing the associated PDS records - i.e. records in the DXP table with foreign keys to this record.  (long string)
+  * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? For how long do these records need to be held? (long string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
   * **ProcType**: 0001=auto-decision processing, 0010=user profiling (int in PDF)
   
@@ -151,6 +150,10 @@ The following fields need to be included in any table holding personal data. Sch
 * **Last Update**: date the user last updated or reviewed the record 
 * **Next Update**: date the user is due to update or review the record
 * **Source**: where the data came from, if not the user (string)
+
+#Notes
+
+1. Any PDS records without a corresponding record in the DXP table have no legal basis for processing as there is no link to a FDP record.
 
 # Reference Implementations
 
