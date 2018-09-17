@@ -11,6 +11,7 @@ A number of predefined roles are automatically created for the website:
 - **admin:** a user with website admin responsibilities and associated rights  
 - **[controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages):** a user with website GDPR data controller responsibilities and associated rights
 - **standard:** a user who is not concerned with website management
+- **system:** This role is just a placeholder for internal system processing - i.e. processing that is not initiated by a user.
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
 When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role will the following features:
