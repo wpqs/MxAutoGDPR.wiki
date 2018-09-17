@@ -28,7 +28,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
     - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
     - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table) - Role X Processing table builds links between feature processing (FPD) records and  user role definition (URD) records so allowing associations between the data and the people allowed to access it.
-    - [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table) - Data X Processing table builds links between feature processing (FPD) records and personal data schema (PDS) records so allowing associations between the data and its processing mechanisms.
+    - [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table) - Data X Processing table builds links between feature processing (FPD) records and personal data schema [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) records so allowing associations between the data and its processing mechanisms.
 
 # Reference Implementations
 
