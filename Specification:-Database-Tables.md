@@ -95,7 +95,7 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
   * **URDId**: reference to the role associated with these terms and conditions (foreign key to URD table)
-  * **Published**: date T&C published (date)
+  * **Published**: date T&C published - 01/01/1970 means not yet published (date)
   * **PreviousId**: Id of previous terms and conditions (GUID, null if no previous)
   * **Link**: link to HTML containing the terms and conditions (URL)
   * **Hash**: hash value of HTML (int)
@@ -108,7 +108,7 @@ The UTA Tables contains records created upon user [registration](https://github.
   * **Date**: date accepted by user (date)
 
 ### Role X Processing  (RXP) Table (was ADP)
-The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FPD) and Role records (URD). One process can have multiple roles and one role can have multiple processes.
+The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail records (FPD) and user role definition records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key (GUID)
   * **UrdID**: reference to role (Foreign key to URD record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
@@ -117,11 +117,11 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Consent Refusal**: Implications of refusing to give consent (long string)
 
 ### Data X Processing  (DXP) Table 
-The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between process records (FDP) and data description records (PDS). One process can have multiple data descriptions and one data item can have multiple processes.
+The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail (FDP) records and Personal Data Schema (PDS) records (PDS). One process can have multiple data records and one data record can have multiple process records.
   * **Id** : primary key (GUID)
-  * **PdsID**: reference to data description (Foreign key to PDS record)
+  * **PdsID**: reference to personal data schema (Foreign key to PDS record)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)  
-  * **Processing Flags**: 0000=none, 0001=user may restrict processing, 0010=external transfer (int in PDF)
+  * **Processing Flags**: 0000=none, 0001=user may restrict processing (int in PDF)
   * **Storage Duration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **Storage Justification**: justification for Storage Duration (string)
   * **Consent **: Is explicit user consent for this processing  (boolean)
@@ -131,7 +131,7 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
   * **Id** : primary key (GUID)
   * **Name**: name of the feature (string)
-  * **Processing Basis**: Legal basis of processing the associated PDS records - i.e. records in the DXP table with foreign keys to this record.  (long string)
+  * **Processing Basis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
   * **Processing Purpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
   * **Status:** 0=field or table not implemented, 1=published to production (int in PDF)  
   * **ProcType**: 0001=auto-decision processing, 0010=external transfer(int in PDF)
@@ -160,8 +160,8 @@ The following fields need to be included in any table holding personal data. Sch
 # Notes
 
 1. Any PDS record without a corresponding record in the DXP table has no legal basis for processing as there is no link to a FDP record describing the processing.
-2. Any PDS records without a corresponding record in the RXP table cannot be accessed as there is no link to a URD record describing the role with the access to the data. PDS data that is only used for internal processing would reference the URD record for the 'system'.
-3. Any PDS records without a corresponding record in the DXP table with Processing Flags=0010 cannot be transferred externally  
+2. Any PDS records without a corresponding record in the RXP table cannot be accessed as there is no link to a URD record describing the role with the access to the data. PDS data that is only used for internal processing would reference the URD record for the 'system role'.
+3. Any PDS records without a corresponding record in the DXP table which references a FPD record with ProcType=0010 cannot be transferred externally.  
 
 # Reference Implementations
 
