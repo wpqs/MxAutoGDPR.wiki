@@ -53,8 +53,8 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 ```
 - Get a list of URD records with URD.Code that match the user's current URD.Code
 - Allow the user to select a different role from this list - URD.Id
-- Find the WST record for the selected role and display WST.Link so the user can view the terms and conditions
-- Upon acceptance of these terms and conditions
+- Find the WST record for the selected role and display WST.Link so the user can view T&C
+- Upon acceptance of these T&C
     - Create a new UTA record for the user with UTA.RpdID set as user's RPD.Id
     - Set the user's RPD.UrdId record to the selected role's URD.Id
 ```
