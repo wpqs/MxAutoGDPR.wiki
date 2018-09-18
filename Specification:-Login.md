@@ -23,6 +23,8 @@
 - Menus and page access restricted by login user's role 
 - page content restricted by RPD record so only user's data is displayed or allowed to be changed (unless user role permitted as described in terms and conditions.
 
+**Note**: The User is prompted to accept T&C at login when there isn't a record in the UTA table with the user's RpdId and WebsiteTermsId corresponding a record in the WST table that has UrdID matching the user's new role RPD.UrdId
+
 # Reference Implementations
 
 * [WISA Core 2.0 MVC - Integration of Login](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Login-for-WISA-Core-2.0)
