@@ -55,12 +55,14 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 - Allow the user to select a different role from this list - URD.Id
 - Find the WST record for the selected role and display WST.Link so the user can view T&C
 - Upon acceptance of these T&C
-    - Create a new UTA record for the user with UTA.RpdID set as user's RPD.Id
     - Set the user's RPD.UrdId record to the selected role's URD.Id
+    - Set the user's RPD.UpdateFlag - causes user to be prompted to accept T&C at next login.
+    - Force the user to Login again
 ```
 
-**Note**: The website Admin can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
+**Note 1**: The website Admin can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
 
+**Note 2**: The User is prompted to accept T&C at next login as there isn't a record in the UTA table with the user's RpdId and WebsiteTermsId corresponding a record in the WST table that has UrdID matching the new role 
 
 ### Accept changes to PDS
 
