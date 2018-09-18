@@ -56,7 +56,7 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 - Find the WST record for the selected role and display WST.Link so the user can view T&C
 - Upon acceptance of these T&C
     - Set the user's RPD.UrdId record to the selected role's URD.Id
-    - Set the user's RPD.UpdateFlag - causes user to be prompted to accept T&C at next login.
+    - Set the user's RPD.UpdateFlag - prompt to accept T&C at next login.
     - Force the user to Login again
 ```
 
