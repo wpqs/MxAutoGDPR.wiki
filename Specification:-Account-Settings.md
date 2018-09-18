@@ -65,7 +65,7 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 
 ### Accept changes to PDS
 
-The Personal Data Schema (PDS) table holds a record for each fields in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
+The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
 
 ```
   - Display Data Subject Report
@@ -73,7 +73,22 @@ The Personal Data Schema (PDS) table holds a record for each fields in the datab
     - if change accepted then user's RDP:UpdateFlag=x0xxx
 ```  
 
-### Adding, deleting or changing personal data
+### Deleting or updating personal data
+
+The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is referenced by its table name and field name. This information is used list the user's personal data with an option to edit or delete it, depending upon the corresponding PDS.UserUpdate value.
+
+``` 
+- create a PDS list of all PDS records
+- foreach item in the PDS list
+   - use PDS.TableName and PDS.FieldName to search RPD, GPD or SPD tables  
+       -  where RpdId field matches the user's RPD.Id
+   - add value and PDS item to a data item list 
+- Display list of data items - value as well as selected PDS details 
+- Allow user update of data item list according to PDS.UserUpdate value (delete, edit)
+- Save changes to data item list in corresponding RPD, GPD or SPD tables  
+
+``` 
+
 ### Restricting the processing of personal data
 ### Restricting communications from the website
 ### Revoking consents
