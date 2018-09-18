@@ -15,15 +15,13 @@
   - if periodic updating is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings). 
     - RPD.UpdateFlag is set if RPD.NextUpdate < RPD.LastLogin. RPD.NextUpdate is set by last update processing.
   - if acceptance of new terms and conditions is needed then redirect user to the [T&C page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page). 
-    - RPD.UpdateFlag is set for effected users when [Data Controller adds new record to WST table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). 
+    - RPD.UpdateFlag is set for effected users when [Data Controller adds new record to WST table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) or when user elects to change role. 
   - if acceptance of changes in PDS is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings). 
     - RPD.UpdateFlag is set for all users when [Data Controller changes PDS table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) or when user elects in [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings)  
   - if user notification of some issue is need then redirect user to the [notifications page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Notifications-Page). 
     - RPD.UpdateFlag is set for all users when [Data Controller sets a notification](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)   
 - Menus and page access restricted by login user's role 
 - page content restricted by RPD record so only user's data is displayed or allowed to be changed (unless user role permitted as described in terms and conditions.
-
-**Note**: The User is prompted to accept T&C at login when there isn't a record in the UTA table with the user's RpdId and WstId corresponding a record in the WST table that has UrdID matching the user's new role as specified by his/her RPD.UrdId
 
 # Reference Implementations
 
