@@ -75,7 +75,7 @@ The Personal Data Schema (PDS) table holds a record for each field in the databa
 
 ### Deleting or updating personal data
 
-The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is referenced by its table name and field name. This information is used list the user's personal data with an option to edit or delete it, depending upon the corresponding PDS.UserUpdate value.
+The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is held in a RDP, GPD or SPD table and referenced by its table name and field name. This information is used list the user's personal data with an option to edit or delete it, depending upon the corresponding PDS.UserUpdate value.
 
 ``` 
 - create a PDS list of all PDS records
@@ -107,6 +107,15 @@ The user's Registration Personal Data record has the field RPD.StopComms which c
 - Continue if false 
 ``` 
 ### Revoking consents
+
+The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is held in a RDP, GPD or SPD table and referenced by its table name and field name. All RDP, GPD and SPD tables have a ConsentType field which records the type of consent obtained for all field in the record. The user should be allowed to change the value of this ConsentType in certain instances as defined by the corresponding PDS.ConsentStorage or RXP.ConsentAccess or DXP.ConsentProc records. 
+
+The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsConsentGiven()** is passed the PDS.Id as well as the appropriate Feature Processing Details (FPD) record so it can return true or false depending on the Consent values found in matching DXP records. 
+
+
+
+Note: Due to the ConsentType field applying to all fields in the record, it is necessary to design the table so that the fields are processed as a unit in terms of obtaining and revoking consent.
+
 ### Settings to control visibility of personal data to others (default private)
 ### Importing and exporting your personal data
 ### Sending requests to the Data Controller 
