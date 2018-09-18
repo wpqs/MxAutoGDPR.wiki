@@ -66,10 +66,11 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 
 ### Accept changes to PDS
 
+```
   - Display Data Subject Report
   - Display checkbox for acceptance
     - if change accepted then user's RDP:UpdateFlag=x0xxx
-  
+```  
 
 ### Adding, deleting or changing personal data
 ### Restricting the processing of personal data
