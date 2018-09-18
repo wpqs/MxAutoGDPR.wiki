@@ -46,6 +46,21 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
       - foreach record in the list
         - update RDP:NextUpdate so it is the earliest of all records in the list
 ```
+### Changing Roles
+
+A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
+
+```
+- Get a list of URD records with URD.Code that match the user's current URD.Code
+- Allow the user to select a different role from this list - URD.Id
+- Find the WST record for the selected role and display WST.Link so the user can view the terms and conditions
+- Upon acceptance of these terms and conditions
+    - Create a new UTA record for the user with UTA.RpdID set as user's RPD.Id
+    - Set the user's RPD.UrdId record to the selected role's URD.Id
+```
+
+**Note**: The website Admin can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
+
 
 ### Accept changes to PDS
 
