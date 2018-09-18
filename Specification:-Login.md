@@ -1,7 +1,7 @@
 # What is required
 
 - Validation of user against supplied credentials (password, or external auth) - needed to confirm identity of user
-- Ask user to accept any changes to [terms and conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page) - needed to update legal contract
+- Ask user to accept any changes to [terms and conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page) or new terms and conditions resulting from a change to their role - needed to update legal contract
 - Ask user to accept any changes to [PDS table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) - needed to perform lawful processing
 - Ask user to check and confirm need for retention of their personal data [(account settings - update)](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings) - needed to implement requirement for deleting data after it is no longer required
 - Notification of some issue - needed to advise about possible data breaches, etc 
