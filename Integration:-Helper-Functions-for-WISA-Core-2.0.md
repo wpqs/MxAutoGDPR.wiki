@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
+* [Helper Functions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions)
 
 ### Source Code:
 
