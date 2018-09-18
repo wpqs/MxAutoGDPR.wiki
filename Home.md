@@ -60,6 +60,7 @@ Documentation useful to help demonstrate compliance with the responsibilities of
   - [Code of Conduct](https://github.com/wpqs/GDPR-Samples/wiki/Documentation:-Code-of-Conduct)  
 
 Website features that help demonstrate compliance with GDPR and other regulations
+   - [Helper Functions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions)
    - [Cookie Consent](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Cookie-Consent)
    - [Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
    - [Admin pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages)
