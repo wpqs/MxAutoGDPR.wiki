@@ -117,14 +117,22 @@ The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Hel
 Note: Due to the ConsentType field applying to all fields in the record, it is necessary to design the table so that the fields are processed as a unit in terms of obtaining and revoking consent.
 
 ### Settings to control visibility of personal data to others (default private)
+
 ### Importing and exporting your personal data
+
+JSON
+
 ### Sending requests to the Data Controller 
-### Asking for human review of an automated decision
+
+Email
+- Reporting defects
+- Asking for human review of an automated decision
+
 ### Report Generation 
 - Data Subject Report
 - Automated Decision Making Report
 - Account deletion
-- Reporting defects
+
 
 # Reference Implementations
 
