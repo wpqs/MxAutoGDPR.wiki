@@ -4,7 +4,7 @@ Programming support for GDPR implementation
 
 # How the requirements can be met
 
-* Function passed user's RPD.RestrictProc or RPD.StopComms and a feature name returns true only if the feature is allowed for the user
+* IsProcAllowed Function passed user's RPD.RestrictProc or RPD.StopComms and a feature name returns true only if the feature is allowed for the user
 
 # Reference Implementations
 
