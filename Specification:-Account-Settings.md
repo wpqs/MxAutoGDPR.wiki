@@ -91,7 +91,12 @@ The Personal Data Schema (PDS) table holds a record for each field in the databa
 
 ### Restricting the processing of personal data
 
-The user's Registration Personal Data (RDP) record has the field RestrictProc which can be set to restrict processing of the user's personal data as identified by PDS records and held in RDP, GDP and SDP tables. The [IsProcAllowed() Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) is passed the 
+The user's Registration Personal Data record has the field RPD.RestrictProc which can be set to restrict processing of the user's personal data as identified by PDS records and held in RDP, GDP and SDP tables. The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsProcAllowed()** is passed the RPD.RestrictProc as well as the appropriate Feature Processing Details (FPD) record so it can return true or false depending on the ProcessingFlags values found in matching DXP records. 
+
+``` 
+- Call IsProcAllowed() at the start of any feature processing code
+- Continue if true, else display error 
+``` 
   
 ### Restricting communications from the website
 ### Revoking consents
