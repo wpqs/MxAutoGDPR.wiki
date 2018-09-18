@@ -90,6 +90,9 @@ The Personal Data Schema (PDS) table holds a record for each field in the databa
 ``` 
 
 ### Restricting the processing of personal data
+
+The user's Registration Personal Data (RDP) record has the field RestrictProc which can be set to restrict processing of the user's personal data as identified by PDS records and held in RDP, GDP and SDP tables. The Help Function
+  
 ### Restricting communications from the website
 ### Revoking consents
 ### Settings to control visibility of personal data to others (default private)
