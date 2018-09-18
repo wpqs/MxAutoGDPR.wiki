@@ -99,6 +99,13 @@ The user's Registration Personal Data record has the field RPD.RestrictProc whic
 ``` 
   
 ### Restricting communications from the website
+
+The user's Registration Personal Data record has the field RPD.StopComms which can be set to stop the user being sent  all but essential  communication like notification of a data breach.  
+
+``` 
+- Check RPD.StopComms at the start of any communication sending code
+- Continue if false 
+``` 
 ### Revoking consents
 ### Settings to control visibility of personal data to others (default private)
 ### Importing and exporting your personal data
