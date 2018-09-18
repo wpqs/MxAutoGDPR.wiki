@@ -55,6 +55,7 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 - Allow the user to select a different role from this list - URD.Id
 - Find the WST record for the selected role and display WST.Link so the user can view T&C
 - Upon acceptance of these T&C
+    - Set the user's UTA record as revoked. 
     - Set the user's RPD.UrdId record to the selected role's URD.Id
     - Set the user's RPD.UpdateFlag  0010=accept new T&C.
     - Force the user to Login again
