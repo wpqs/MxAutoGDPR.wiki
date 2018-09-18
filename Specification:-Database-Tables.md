@@ -63,7 +63,7 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
-  * **URDId**: reference to the role associated with these terms and conditions (foreign key to URD table)
+  * **UrdId**: reference to the role associated with these terms and conditions (foreign key to URD table)
   * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
   * **Published**: date T&C published (date)
   * **PreviousId**: Id of previous terms and conditions (GUID, null if no previous)
@@ -74,7 +74,7 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions 
   * **Id**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
-  * **WebsiteTermsID**: reference to terms and conditions (Foreign key to WST)
+  * **WstID**: reference to terms and conditions (Foreign key to WST)
   * **Date**: date accepted by user (date)
 
 ### Feature Processing Details (FPD) Table
@@ -119,17 +119,17 @@ The RPD table contains the record automatically created when a user [registers](
   * **ID**: (GUID)
   * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
   * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
-  * **Email address**: user's email address - unique (string)
-  * **Email confirmed**: 0=not confirmed, 1=confirmed (int in PDF)
+  * **EmailAddress**: user's email address - unique (string)
+  * **EmailConfirmed**: 0=not confirmed, 1=confirmed (int in PDF)
   * **Name**: Users first and last names (strings)
-  * **User name**: user's nick-name on the website (string)
+  * **UserName**: user's nick-name on the website (string)
   * **ChildFlag**: 1=user < 16 years old, else 0 (int in PDF)
   * **StopComms**: 1=stop sending all communications to user (int in PDF)
   * **RestrictProc**: 1=restricting processing for this user - see note 4 (int in PDF)
   * **LastLogin**: date of the user's last login
   * **LoginCount**: number of logins since last update - see Standard GDPR fields
   * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
-  * **URDId**: reference to user's role(s) (foreign key to URD record)
+  * **UrdId**: reference to user's role(s) (foreign key to URD record)
   * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
  
 ### General Personal Data (GPD) Tables
