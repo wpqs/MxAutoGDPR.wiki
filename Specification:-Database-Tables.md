@@ -99,7 +99,7 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
   * **UrdID**: reference to role (Foreign key to URD record)
   * **AccessType**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
-  * **Consent**: Is explicit user consent needed for the role to have this access?  (boolean)
+  * **ConsentAccess**: Is explicit user consent needed for the role to have this access? (Boolean) 
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
 ### Data X Processing  (DXP) Table
@@ -112,7 +112,7 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **ProcessingFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
   * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **StorageJustification**: justification for Storage Duration (string)
-  * **Consent**:  Is explicit user consent needed for this processing?  (boolean)
+  * **ConsentProc**:  Is explicit user consent needed for this processing?  (boolean)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
 ### Registration Personal Data (RPD) Table 
