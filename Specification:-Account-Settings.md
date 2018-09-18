@@ -65,6 +65,8 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 
 ### Accept changes to PDS
 
+The Personal Data Schema (PDS) table holds a record for each fields in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
+
 ```
   - Display Data Subject Report
   - Display checkbox for acceptance
