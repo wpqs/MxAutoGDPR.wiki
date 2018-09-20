@@ -5,7 +5,7 @@ Programming support for GDPR implementation
 # How the requirements can be met
 
 * **IsProcAllowed** Function passed user's RPD.RestrictProc or RPD.StopComms and a feature name returns true only if the feature is allowed for the user
-* **IsConsentGiven** Function is passed the PDS.Id and RDP.Id as well as the appropriate Feature Processing Details (FPD) record so it can return true or false depending on the Consent values found in matching DXP records. ???CHECK???
+* **IsConsentGiven** Function is passed the GPD.ConsentType, SPD.ConsentType or RDP.ConsentType as well as the FPD.Id,  the user's URD.Id and the PDS.Id of the personal data being processed. It returns true or false depending on the Consent values found in matching DXP and RXP record are compatible with the data's ConsentType.
 
 # Reference Implementations
 
