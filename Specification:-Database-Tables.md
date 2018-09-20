@@ -99,7 +99,7 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
   * **UrdID**: reference to role (Foreign key to URD record)
   * **AccessType**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
-  * **ConsentAccess**: Is explicit user consent needed for the role to have this access? (Boolean) 
+  * **ConsentAccess**: Type of consent for role to have access; 0= consent not needed, 1= explicit consent needed (int in PDF)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
 ### Data X Processing  (DXP) Table
@@ -112,7 +112,7 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **ProcessingFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
   * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **StorageJustification**: justification for Storage Duration (string)
-  * **ConsentProc**:  Is explicit user consent needed for this processing?  (boolean)
+  * **ConsentProc**: Type of consent for this processing; 0= consent not needed, 1= explicit consent needed (int in PDF)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
 ### Registration Personal Data (RPD) Table 
@@ -153,20 +153,13 @@ SPD tables contain records of personal data created by website processing for a 
 
 ### Standard GDPR fields 
 
-The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. 
+The following fields need to be included in any table holding personal data. Schema should be designed so that all fields in a table share common attributes like consent type, source. Further the all the fields are created and updated as a entire record. The user can revoke any explicitly given consent, but not other types of consent without selecting  different terms and conditions and thereby changing the associated implied consents.
 
-* **ConsentType**: (int in PDF)
-  * 0=not given
-  * 1=explicit
-  * 2=ImpliedByUse
-  * 3=impliedByContract
-  * 4=impliedByStatute
-  * 5=impliedByObligation 
-* **PublicFields**: string with names of fields for which the user has granted public access (semicolon delimited)
 * **Created**: date the record was created
 * **LastUpdate**: date the user last updated or reviewed the record 
 * **NextUpdate**: date the user is due to update or review the record
 * **Source**: where the data came from, if not the user (string)
+
 
 # Notes
 
