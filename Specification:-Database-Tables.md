@@ -90,7 +90,14 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ExternAddress**: Address of party receiving data, if external transfer set (string)
   * **ExternCountryCode**: Country code of party receiving data, if external transfer set (string)
   * **ExternDetails**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
-  
+
+### Consent X Processing  (CXP) Table 
+The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages), though records are created at automatically at User Registration. A CXP record relates to consent given for particular types of processing performed on a specific item of personal data as defined by a PDS record. A list of user roles able to access the given DXP.PdsID is obtained from RXP where RXP.FdpID == DXP.FdpID.
+
+  * **Id** : primary key (GUID)
+  * **DxpID**: reference to feature processing details and personal data schema (Foreign key to DXP record)
+  * **RpdID**: reference to user who has granted access (Foreign key to RPD record)
+
 ### Role X Processing  (RXP) Table 
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
