@@ -6,6 +6,8 @@ GDPR suggests that users who do not accept all terms should be given alternative
 
 # How the requirements can be met
 
+### Creating predefined roles
+
 A number of predefined roles are automatically created for the website:
 
 - **admin:** a user with website admin responsibilities and associated rights  
@@ -14,12 +16,24 @@ A number of predefined roles are automatically created for the website:
 - **system:** This role is just a placeholder for internal system processing - i.e. processing that is not initiated by a user.
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
 
+### Creating new roles
+
 When a user registers with a predefined email address (admin@mysite.com) then the account is automatically given admin role will the following features:
 - **Admin Pages and associated menus are only accessible to users with Admin role**
   - Creating, Viewing, Editing and Deleting records in the [URD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table) Table, though predefined roles cannot be deleted.
   - Searching for a user by email address to view, edit or add role
 
-A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
+### Assigning a User to a Role
+
+- Prepare an update list
+```
+- Get a list of GDP or SPD tables from PDS table
+```
+
+### Notes
+
+1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
+2. A user can elect to change roles so long as the new role has the same URD.Code. Changing role involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.
 
 # Reference Implementations
 
