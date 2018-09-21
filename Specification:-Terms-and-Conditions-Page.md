@@ -27,7 +27,7 @@
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 
-- optional : create dropdown list with latest T&C for different roles 
+- optional : create dropdown list with latest T&C from the WST table with matching WST.UrdId.Codes
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
 - copy sections from the template (below) and insert details specific to your website
 - add links to the pages on your website responsible for
