@@ -94,11 +94,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ExternDetails**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
 
 ### Consent X Processing  (CXP) Table 
-The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages), though records are created at automatically at User Registration or when a user's role is changed. A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal.
-
-Personal data is initially stored using a certain feature process, so a CXP record is created for the User (CXP.RpdId) and process (CXP.FpdID) with CXP.ConsentType = FPD.ConsentType.  A user who subsequently elects to allow a feature process that shares a collection of personal data publicly (or with some sort of group) would create a further CXP record, so the collection of data is defined by a set of DXP records linking FdpID to PdsID with the roles allowed access defined by a set of RXP records linking FdpID to UrdID.
-
-A record of the consent granted and revoked for a particular feature is maintained by creating a new CXP record whenever a user grants consent. The current CXP record is the one with the most recent grant date later than revoked date. 
+* see [Note 7, 8](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages), though records are created at User Registration or when a user's role is changed. A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal.
 
   * **Id** : primary key (GUID)
   * **FpdID**: reference to feature processing details (Foreign key to FPD record)
@@ -106,7 +103,6 @@ A record of the consent granted and revoked for a particular feature is maintain
   * **ConsentType**: 0=not given, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
   * *GrantDate**: date consent granted (date)
   * *RevokeDate**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
-
 
 ### Role X Processing  (RXP) Table 
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -186,6 +182,8 @@ The following fields need to be included in any table holding personal data. Sch
 4. If the user requests restricted processing by setting RestrictProc in his/her Registration Personal Data (RPD) then any records in the DXP table that reference this RPD record and have ProcessingFlags=0001 will have the corresponding feature (FPDId) disabled for this user. This implies that before the execution of a feature a check is made of the user's RPD.RestrictProc so processing only proceeds if all records in the DXP table with FdpID corresponding to the feature have ProcessingFlags=0000. Further, in a production environment, the PdsID corresponding to the personal data schema records have Status=10 as explained in Note 5.
 5. The Data Controller is responsible to initiating the addition of fields to the database schema that contain personal data by creating a PDS record and corresponding records in the DXP and RXP tables as well as, if necessary, a FPD record. The Developers are then responsible for implementing these changes, though the Data Controller is responsible for setting PDS.Status=10 upon publishing to production. 
 6. A table is defined as either GDP or SPD depending upon the type of personal data it contains. The addition of personal data to a table may require the addition of the Standard GDPR fields defined above if it wasn't previously GDP or SPD.
+7. Personal data is initially stored using a certain feature process, so a CXP record is created for the User (CXP.RpdId) and process (CXP.FpdID) with CXP.ConsentType = FPD.ConsentType.  A user who subsequently elects to allow a feature process that shares a collection of personal data publicly (or with some sort of group) would create a further CXP record, so the collection of data is defined by a set of DXP records linking FdpID to PdsID with the roles allowed access defined by a set of RXP records linking FdpID to UrdID.
+8. The consent granted and revoked for a particular feature is recorded in a list of CXP records with the same CXP.RpdId and CXP.FpdId such that a new CXP record is created whenever consent is granted. The current CXP record is the one with the most recent grant date which is later than the revoked date. 
 
 # Reference Implementations
 
