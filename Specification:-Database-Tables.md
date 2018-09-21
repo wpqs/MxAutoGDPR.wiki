@@ -21,10 +21,10 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **DataType**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
   * **DataCategory**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
   * **Sources**: possible sources of the data (string, semi-colon delimited)
-  * **ConsentStorage**: 0= consent not needed, 1= explicit consent needed (int in PDF)
-  * **ConsentRefusal**: Implications of refusing to give consent (long string)
   * **StorageProtection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
   * **StorageArchiving**: details about archiving of the data (URL)
+  * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
+  * **StorageJustification**: justification for Storage Duration (string)
   
 ### User Role Definition (URD) Table
 * see [Note 2](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -71,12 +71,15 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Hash**: hash value of HTML (int)
 
 ### User Terms Acceptance (UTA) Table
-The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions 
+* see [Note 9](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
+
+The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions. One user can grant consent to multiple T&C and one T&C can have multiple user consents, but a user can only have one T&C where Accepted is later than revoked.
+ 
   * **Id**: primary key (GUID)
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **WstID**: reference to terms and conditions (Foreign key to WST)
-  * **Date**: date accepted by user (date)
-  * **DateRevoked**: date revoked - 1/1/1970 means not revoked (date)
+  * **Accepted**: date accepted by user (date)
+  * **Revoked**: date revoked - 1/1/1970 means not revoked, other dates related to revocation of a previous UTA (date)
 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
@@ -86,6 +89,7 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ProcessingPurpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
   * **ConsentType**: 0=not required, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
+  * **ConsentChange**: How the user can change consent, if possible (long string)
   * **Status:** 0=process not implemented, 10=published to production (int in PDF)  
   * **ProcType**: 0001=auto-decision processing, 0010=external transfer (int in PDF)
   * **ExternName**: Name of party receiving data, if external transfer set (string)
@@ -95,7 +99,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
 
 ### Consent X Processing  (CXP) Table 
 * see [Note 7, 8](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
-The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings), though records are created at [User Registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) or when a user's role is changed either by the [User](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings) or [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal.
+
+The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings), though records are created at [User Registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) or when a user's role is changed either by the [User](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings) or [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal. One user can grant consent to multiple features and one feature can have multiple user consents.
 
   * **Id** : primary key (GUID)
   * **FpdID**: reference to feature processing details (Foreign key to FPD record)
@@ -111,9 +116,7 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Id** : primary key (GUID)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
   * **UrdID**: reference to role (Foreign key to URD record)
-  * **AccessType**: type of access the role defined by UrdID has to the data defined by FdpID and how the user can change this access, if possible (long string)
-  * **ConsentAccess**: Type of consent for role to have access; 0= consent not needed, 1= explicit consent needed (int in PDF)
-  * **ConsentRefusal**: Implications of refusing to give consent (long string)
+  * **ProcessingFlags**: 0000=no restrictions (int in PDF)
 
 ### Data X Processing  (DXP) Table
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -123,10 +126,6 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)  
   * **PdsID**: reference to personal data schema (Foreign key to PDS record)
   * **ProcessingFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
-  * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
-  * **StorageJustification**: justification for Storage Duration (string)
-  * **ConsentProc**: Type of consent for this processing; 0= consent not needed, 1= explicit consent needed (int in PDF)
-  * **ConsentRefusal**: Implications of refusing to give consent (long string)
 
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
@@ -184,6 +183,7 @@ The following fields need to be included in any table holding personal data. Sch
 6. A table is defined as either GDP or SPD depending upon the type of personal data it contains. The addition of personal data to a table may require the addition of the Standard GDPR fields defined above if it wasn't previously GDP or SPD.
 7. Personal data is initially stored using a certain feature process, so a CXP record is created for the User (CXP.RpdId) and process (CXP.FpdID) with CXP.ConsentType = FPD.ConsentType.  A user who subsequently elects to allow a feature process that shares a collection of personal data publicly (or with some sort of group) would create a further CXP record, so the collection of data is defined by a set of DXP records linking FdpID to PdsID with the roles allowed access defined by a set of RXP records linking FdpID to UrdID.
 8. The consent granted and revoked for a particular feature is recorded in a list of CXP records with the same CXP.RpdId and CXP.FpdId such that a new CXP record is created whenever consent is granted. The current CXP record is the one with the most recent grant date which is later than the revoked date. 
+9. User acceptance or revocation of particular Terms & Conditions is recorded in a list of UTA records with the same UTA.RpdID such that a new UTA record is created whenever T&C are accepted with UTA.Revoked being either 1/1/1970 or date the previous UTA was revoked. The current UTA record is the one with the most acceptance grant date which is later than the revoked date. 
 
 # Reference Implementations
 
