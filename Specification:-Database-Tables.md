@@ -116,7 +116,7 @@ The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Id** : primary key (GUID)
   * **FdpID**: reference to feature processing details (Foreign key to FPD record)
   * **UrdID**: reference to role (Foreign key to URD record)
-  * **ProcessingFlags**: 0000=no restrictions (int in PDF)
+  * **ProcessingFlags**: 0000=optional processing for role, 0001=mandatory processing for role (int in PDF)
 
 ### Data X Processing  (DXP) Table
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
