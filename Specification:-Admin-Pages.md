@@ -33,7 +33,7 @@ When a user registers with a predefined email address (admin@mysite.com) then th
 ### Notes
 
 1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
-2. A user can elect to change roles so long as the new role has the same URD.Code. Changing role involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.
+2. A user can change roles using their [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#changing-roles) so long as the new role has the same URD.Code. 
 
 # Reference Implementations
 
