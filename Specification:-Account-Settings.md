@@ -63,6 +63,8 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 
 **Note 1**: The website Admin can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
 
+**Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.
+
 ### Accept changes to PDS
 
 The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
