@@ -79,7 +79,7 @@ The UTA Tables contains records created upon user [registration](https://github.
   * **RpdID**: reference to user (Foreign key to RPD record)
   * **WstID**: reference to terms and conditions (Foreign key to WST)
   * **Accepted**: date accepted by user (date)
-  * **Revoked**: date revoked - 1/1/1970 means not revoked, other dates related to revocation of a previous UTA (date)
+  * **Revoked**: date revoked - 1/1/1970 means not revoked, other dates relate to revocation of a previous UTA (date)
 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
