@@ -106,8 +106,8 @@ The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Sampl
   * **FpdID**: reference to feature processing details (Foreign key to FPD record)
   * **RpdID**: reference to user who has granted access (Foreign key to RPD record)
   * **ConsentType**: 0=not given, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
-  * *GrantDate**: date consent granted (date)
-  * *RevokeDate**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
+  * **GrantDate**: date consent granted (date)
+  * **RevokeDate**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
 
 ### Role X Processing  (RXP) Table 
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
