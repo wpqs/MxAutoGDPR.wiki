@@ -84,6 +84,8 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **Name**: name of the feature (string)
   * **ProcessingBasis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
   * **ProcessingPurpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
+  * **ConsentType**: 0=not required, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
+  * **ConsentRefusal**: Implications of refusing to give consent (long string)
   * **Status:** 0=process not implemented, 10=published to production (int in PDF)  
   * **ProcType**: 0001=auto-decision processing, 0010=external transfer (int in PDF)
   * **ExternName**: Name of party receiving data, if external transfer set (string)
@@ -92,11 +94,19 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ExternDetails**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
 
 ### Consent X Processing  (CXP) Table 
-The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages), though records are created at automatically at User Registration. A CXP record relates to consent given for particular types of processing performed on a specific item of personal data as defined by a PDS record. A list of user roles able to access the given DXP.PdsID is obtained from RXP where RXP.FdpID == DXP.FdpID.
+The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages), though records are created at automatically at User Registration or when a user's role is changed. A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal.
+
+Personal data is initially stored using a certain feature process, so a CXP record is created for the User (CXP.RpdId) and process (CXP.FpdID) with CXP.ConsentType = FPD.ConsentType.  A user who subsequently elects to allow a feature process that shares a collection of personal data publicly (or with some sort of group) would create a further CXP record, so the collection of data is defined by a set of DXP records linking FdpID to PdsID with the roles allowed access defined by a set of RXP records linking FdpID to UrdID.
+
+A record of the consent granted and revoked for a particular feature is maintained by creating a new CXP record whenever a user grants consent. The current CXP record is the one with the most recent grant date later than revoked date. 
 
   * **Id** : primary key (GUID)
-  * **DxpID**: reference to feature processing details and personal data schema (Foreign key to DXP record)
+  * **FpdID**: reference to feature processing details (Foreign key to FPD record)
   * **RpdID**: reference to user who has granted access (Foreign key to RPD record)
+  * **ConsentType**: 0=not given, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
+  * *GrantDate**: date consent granted (date)
+  * *RevokeDate**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
+
 
 ### Role X Processing  (RXP) Table 
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
