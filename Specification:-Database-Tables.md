@@ -63,12 +63,14 @@ The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
   * **Description**: purpose and summary of services
-  * **UrdId**: reference to the role associated with these terms and conditions (foreign key to URD table)
+  * **UrdID**: reference to the role associated with these terms and conditions (foreign key to URD table)
   * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
   * **Published**: date T&C published (date)
-  * **PreviousId**: Id of previous terms and conditions (GUID, null if no previous)
+  * **Updated**: date these T&C were updated - 1/1/1970 if first T&C, or date previous record was updated (date)
   * **Link**: link to HTML containing the terms and conditions (URL)
   * **Hash**: hash value of HTML (int)
+
+For records with matching UrdID values there can only be one record where Published is later than Updated 
 
 ### User Terms Acceptance (UTA) Table
 * see [Note 9](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
