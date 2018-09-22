@@ -25,10 +25,14 @@ When a user registers with a predefined email address (admin@mysite.com) then th
 
 ### Assigning a User to a Role
 
-- Prepare an update list
+A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role
+
 ```
-- Get a list of GDP or SPD tables from PDS table
-```
+- find user's RPD record
+- set user's RPD.UrdId = new role
+- set user's RPD.UpdateFlag = 0010
+- force user to logoff so prompted to accept T&C for role at next login
+``` 
 
 ### Notes
 
