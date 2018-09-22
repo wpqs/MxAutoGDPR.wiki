@@ -25,10 +25,13 @@ When a user registers with a predefined email address (admin@mysite.com) then th
 
 ### Assigning a User to a Role
 
-A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role
+A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role. This can be done manually from the Admin pages, or as part of registration, or some other process.
 
 ```
 - find user's RPD record
+- find user's current UTA record
+  - where UTA.Accepted is later than UTA.Revoked
+- set UTA.Revoked with current date (makes UTA.Accepted earlier than UTA.Revoked)
 - set user's RPD.UrdId = new role
 - set user's RPD.UpdateFlag = 0010
 - force user to logoff so prompted to accept T&C for role at next login
