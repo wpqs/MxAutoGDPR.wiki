@@ -4,7 +4,7 @@
   - text: Rights of the Data Subject and how they are upheld by the website
   - text: How make a complaint to Data Controller or Supervisory Authority
   - list: categories of personal data held by website together with description about the way they are handled (encryption, etc)
-  - list: user roles, capabilities and responsibilities
+  - list: user role, capabilities and responsibilities
   - list: features for terms and conditions 
      - processing details: legal basis, purpose, consent type
      - processing type and details of any transfer to external party
@@ -29,6 +29,25 @@
 - Notification of new or changes in T&C
   
 # How the requirements can be met
+
+### Create a collection of terms and conditions
+
+Create a T&C document with section placeholders and store in a blob
+```
+- for each role in URD
+  - create a WST record
+    - set WST.created as current date
+    - set WST.description as purpose and summary of feature collection
+    - set WST.UrdID= role.ID
+    - set WST.Status = 0 (not published)
+    - if WST record with same UrdID not found
+      - set WST.Updated as 1/1/1970
+    - else for latest WST.Updated
+      - for both new and existing WST set WST.Updated as current date
+   - set WST.Link as reference for blob used to store T&C document
+   - set WST.Hash as hash for T&C document  
+``` 
+
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
