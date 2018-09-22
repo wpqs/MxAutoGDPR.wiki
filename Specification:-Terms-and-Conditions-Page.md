@@ -5,7 +5,12 @@
   - text: How make a complaint to Data Controller or Supervisory Authority
   - list: categories of personal data held by website together with description about the way they are handled (encryption, etc)
   - list: user roles, capabilities and responsibilities
-  - list: PDS table records; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_
+  - list: features for terms and conditions 
+     - processing details: legal basis, purpose, consent type
+     - processing type and details of any transfer to external party
+     - list of roles with access to the feature and the user's data
+     - list personal data needed for the process including
+        - display name, data type, data category, storage duration, 
   - text: explain how to:
     - obtain, change or delete personal data
     - change inaccurate personal data or delete it
@@ -26,8 +31,6 @@
 # How the requirements can be met
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
-
-
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
 - copy sections from the template (below) and insert details specific to your website
 - add links to the pages on your website responsible for
@@ -57,6 +60,10 @@ A user is only properly assigned to a role after he/she has accepts the terms an
 else
   - logoff (user has to accept T&C defined by the WST record referenced in dropdown)
 
+  - Create a record for the UTA table 
+    - Date - current date
+    - RpdID - user's RPD ID
+    - WstId - latest record in Website Terms table
 
 
 ``` 
