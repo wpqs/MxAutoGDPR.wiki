@@ -27,7 +27,7 @@
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 
-- optional : create dropdown list with latest T&C from the WST table with matching WST.UrdId.Codes
+
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
 - copy sections from the template (below) and insert details specific to your website
 - add links to the pages on your website responsible for
@@ -39,7 +39,27 @@ Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 - if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
   - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x
    
+A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role
+```
+- find user's RPD record
+- set user's RPD.UrdId = new role
+- set user's RPD.UpdateFlag = 0010
+- force user to logoff so prompted to accept T&C for role at next login
 
+- find user's RPD record
+- search WST table for records with WST.UrdID matching RPD.UrdID
+  - where WST.Published is later than WST.Updated
+- create dropdown list with latest T&C from the WST table with matching WST.UrdId.Codes
+  - display content defined by selected WST record's WST.Link
+- if accepted 
+  - create UTA record where UTA.RpdID = user's RPD and UTA.WstID = WST displayed.
+  - set user's RPD.UpdateFlag = 0000
+else
+  - logoff (user has to accept T&C defined by the WST record referenced in dropdown)
+
+
+
+``` 
 # Reference Implementations
 
 - Template Terms and Conditions
