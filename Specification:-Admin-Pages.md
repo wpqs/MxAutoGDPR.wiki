@@ -25,7 +25,7 @@ When a user registers with a predefined email address (admin@mysite.com) then th
 
 ### Assigning a User to a Role
 
-Performed from the Admin pages, or as part of user registration, or when a user changes roles using their [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#changing-roles). 
+Performed from the Admin pages, or as part of [user registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration), or when a user changes roles using their [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#changing-roles). 
 
 ```
 - find user's RPD record
