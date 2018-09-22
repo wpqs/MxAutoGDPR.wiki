@@ -54,10 +54,7 @@ does not require the website verify that the user is telling the truth, so a sim
     - Created: current date  
     - Next Update: obtain from _storage duration_ field of PDS Table for RDP table record corresponding to Email address (or Name, nick-name)
     - Source: semi-colon separated list of field names - i.e. Email address=[XXX];Name=[XXX];Nick-name=[XXX] where XXX is name of an external provider like Google.com. Leave blank if information is supplied by user (default)
-  - Create a record for the UTA table 
-    - Date - current date
-    - RpdID - user's RPD ID
-    - WstId - latest record in Website Terms table
+
 
 # Reference Implementations
 
