@@ -32,7 +32,6 @@
 
 ### Create a collection of terms and conditions
 
-Create a T&C document with section placeholders and store in a blob
 ```
 - for each role in URD
   - create a WST record
@@ -44,6 +43,7 @@ Create a T&C document with section placeholders and store in a blob
       - set WST.Updated as 1/1/1970
     - else for latest WST.Updated
       - for both new and existing WST set WST.Updated as current date
+   - create a T&C document with section placeholders and store in a blob
    - set WST.Link as reference for blob used to store T&C document
    - set WST.Hash as hash for T&C document  
 ``` 
