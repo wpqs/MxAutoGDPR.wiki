@@ -25,7 +25,7 @@ When a user registers with a predefined email address (admin@mysite.com) then th
 
 ### Assigning a User to a Role
 
-A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role. This can be done manually from the Admin pages, or as part of registration, or some other process.
+Performed from the Admin pages, or as part of user registration, or when a user changes roles using their [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#changing-roles). 
 
 ```
 - find user's RPD record
@@ -40,7 +40,7 @@ A user is only properly assigned to a role after he/she has accepts the terms an
 ### Notes
 
 1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
-2. A user can change roles using their [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#changing-roles) so long as the new role has the same URD.Code. 
+
 
 # Reference Implementations
 
