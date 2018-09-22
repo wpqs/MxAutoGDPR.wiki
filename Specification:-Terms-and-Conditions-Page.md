@@ -48,6 +48,7 @@ Create a T&C document with section placeholders and store in a blob
    - set WST.Hash as hash for T&C document  
 ``` 
 
+### Publish terms and conditions
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
