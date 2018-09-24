@@ -30,6 +30,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     -  Create a collection of Personal Data Schema records
     -  Assign a collection of Personal Data Schema records to a Feature Processing Details record
     -  Assign a collection of Feature Processing Details to a role
+    -  Go Live Processing
 
 ### Menu Action: Create a collection of terms and conditions
 
@@ -68,6 +69,10 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 
 - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table); Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the way personal data is processed and the people allowed to access such processes. For example a Standard user role might be limited to viewing his/her own personal data whereas an Admin user role might be able to view certain items of any user's personal data. 
 
+### Menu Action: Go Live Processing
+
+The Data Controller creates new PDS, URD, WST, FPD records to initiate the development work needed to support them. Therefore records for items that have not yet been implemented in production have their status field set accordingly (typically 0) so website production code will ignore them. The Data Controller may or may not notify users of the impending change, but must notify them about changes that impact the way their personal data is processed at Go Live. 
+Therefore it is envisioned that part of the Go Live process will logoff all users and cause automatic notifications to be sent so users can accept modified terms and conditions at next login. 
 
 # Reference Implementations
 
