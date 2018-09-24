@@ -26,13 +26,12 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
     - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
-    - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) - Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
-    - [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) - Feature Processing table contains information about the various processes implemented by the website that operate on personal data including the legal basis of the processing, what the process does, how it is performed, and why personal data is needed. 
-    - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table) - Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the data and the people allowed to access it.
     - [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table) - Data X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and personal data schema ([PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table)) records so allowing associations between the data and its processing mechanisms.
 
 
 ### Create a collection of terms and conditions
+
+- [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table); Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
 
 ```
 - for each role in URD
@@ -49,6 +48,16 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
    - set WST.Link as reference for blob used to store T&C document
    - set WST.Hash as hash for T&C document  
 ``` 
+
+### Create a collection of Feature Processing Details
+
+- [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table); Feature Processing table contains information about the various processes implemented by the website that operate on personal data including the legal basis of the processing, what the process does, how it is performed, and why personal data is needed. 
+
+### Assign a collection of Feature Processing Details to a role
+
+- [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table); Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the way personal data is processed and the people allowed to access such processes. For example a Standard user role might be limited to displaying his own personal data whereas an Admin user role might be able to display any user's personal data. 
+
+
 
 # Reference Implementations
 
