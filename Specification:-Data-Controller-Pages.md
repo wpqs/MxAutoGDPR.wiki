@@ -71,8 +71,9 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 
 ### Menu Action: Go Live Processing
 
-The Data Controller creates new PDS, URD, WST, FPD records to initiate the development work needed to support them. Therefore records for items that have not yet been implemented in production have their status field set accordingly (typically 0) so website production code will ignore them. The Data Controller may or may not notify users of the impending change, but must notify them about changes that impact the way their personal data is processed at Go Live. 
-Therefore it is envisioned that part of the Go Live process will logoff all users and cause automatic notifications to be sent so users can accept modified terms and conditions at next login. 
+The Data Controller creates new PDS, WST, FPD records to initiate the development work needed to support them. Therefore records for items that have not yet been implemented in production have their status field set accordingly (typically 0) so website production code will ignore them. Admin is responsible for creating any new URD records required to support such changes.
+
+The Data Controller may or may not notify users of the impending change, but must notify them about changes that impact the way their personal data is processed at Go Live. Therefore it is envisioned that part of the Go Live process will logoff all users and cause automatic notifications to be sent so users can accept modified terms and conditions at next login. 
 
 # Reference Implementations
 
