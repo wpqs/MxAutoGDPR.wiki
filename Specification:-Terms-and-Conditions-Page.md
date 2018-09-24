@@ -38,6 +38,10 @@
 
 - Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
 
+### Notification of change to terms and conditions
+
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+
 ### Display Terms and Conditions
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
