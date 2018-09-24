@@ -41,8 +41,8 @@ Performed from the Admin pages, or as part of [user registration](https://github
 
 1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
 2. The requirement for a Standard user to allow a defined group of other Standard users to view their personal data could be met by creating a role for this group - i.e. UCL-IfWH group. However, given that many such groups are likely to be created, it may be better to create a GRP table and corresponding tables:
-- GXR table allowing a single user (RPD.Id) to belong to many groups and a single group to have many users.
-- GXP table allowing a single group (GRP.Id) to have multiple features (FPD) and a single feature to be shared by multiple groups.
+ - GXR table allowing a single user (RPD.Id) to belong to many groups and a single group to have many users.
+ - GXP table allowing a single group (GRP.Id) to have multiple features (FPD) and a single feature to be shared by multiple groups.
 
  
 # Reference Implementations
