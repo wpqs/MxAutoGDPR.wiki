@@ -55,7 +55,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 
 ### Assign a collection of Feature Processing Details to a role
 
-- [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table); Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the way personal data is processed and the people allowed to access such processes. For example a Standard user role might be limited to displaying his own personal data whereas an Admin user role might be able to display any user's personal data. 
+- [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table); Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the way personal data is processed and the people allowed to access such processes. For example a Standard user role might be limited to viewing his/her own personal data whereas an Admin user role might be able to view certain items of any user's personal data. 
 
 
 
