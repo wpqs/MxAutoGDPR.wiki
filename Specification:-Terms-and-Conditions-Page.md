@@ -38,10 +38,6 @@
 
 - Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
 
-### Notification of change to terms and conditions
-
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
-
 ### Display Terms and Conditions
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
@@ -80,9 +76,13 @@ else
     - Date - current date
     - RpdID - user's RPD ID
     - WstId - latest record in Website Terms table
-
-
 ``` 
+
+### Notification of change to terms and conditions
+
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+
+
 # Reference Implementations
 
 - Template Terms and Conditions
