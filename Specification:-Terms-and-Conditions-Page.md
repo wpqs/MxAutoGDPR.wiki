@@ -32,7 +32,7 @@
 
 ### Create a collection of terms and conditions
 
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#create-a-collection-of-terms-and-conditions)
 
 ### Publish terms and conditions
 
