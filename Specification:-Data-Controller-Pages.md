@@ -15,17 +15,20 @@ To implement GDPR in respect of the duties of a Data Controller a user with the 
 
 # How the requirements can be met
 
-### Menus and Pages only accessible to users with Data Controller role
-
-When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided:
-  - Website control page - shutting down the website or restricting services
+When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided by menus and pages that are only accessing to users with such a role:
+  - [Website control page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Website-Control-Page) - shutting down the website or restricting services
   - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
   - Creating, Viewing, Editing and Deleting records in various GDPR Tables
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
-    - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
+    - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables.
+    -  Create a collection of terms and conditions
+    -  Create a collection of Feature Processing Detail records
+    -  Create a collection of Personal Data Schema records
+    -  Assign a collection of Personal Data Schema records to a Feature Processing Details record
+    -  Assign a collection of Feature Processing Details to a role
 
 ### Create a collection of terms and conditions
 
@@ -63,7 +66,6 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 ### Assign a collection of Feature Processing Details to a role
 
 - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table); Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the way personal data is processed and the people allowed to access such processes. For example a Standard user role might be limited to viewing his/her own personal data whereas an Admin user role might be able to view certain items of any user's personal data. 
-
 
 
 # Reference Implementations
