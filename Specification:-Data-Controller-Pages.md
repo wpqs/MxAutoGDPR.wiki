@@ -21,7 +21,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
   - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
     - General notification to Data Subjects (individual, categories or all)
-  - Creating, Viewing, Editing and Deleting records in the GDPR Tables
+  - Creating, Viewing, Editing and Deleting records in various GDPR Tables
     - [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) - Personal Data Schema table acts as a registry of the tables and fields in the database that hold personal data as well as defining their type, use, how consent is managed, storage duration, access and transfer. Users are notified by email about any changes to the PDS that might impact them and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
@@ -30,6 +30,25 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) - Feature Processing table contains information about the various processes implemented by the website that operate on personal data including the legal basis of the processing, what the process does, how it is performed, and why personal data is needed. 
     - [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table) - Role X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and  user role definition ([UDR](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#user-role-definition-urd-table)) records so allowing associations between the data and the people allowed to access it.
     - [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table) - Data X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and personal data schema ([PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table)) records so allowing associations between the data and its processing mechanisms.
+
+
+### Create a collection of terms and conditions
+
+```
+- for each role in URD
+  - create a WST record
+    - set WST.created as current date
+    - set WST.description as purpose and summary of feature collection
+    - set WST.UrdID= role.ID
+    - set WST.Status = 0 (not published)
+    - if WST record with same UrdID not found
+      - set WST.Updated as 1/1/1970
+    - else for latest WST.Updated
+      - for both new and existing WST set WST.Updated as current date
+   - create a T&C document with section placeholders and store in a blob
+   - set WST.Link as reference for blob used to store T&C document
+   - set WST.Hash as hash for T&C document  
+``` 
 
 # Reference Implementations
 
