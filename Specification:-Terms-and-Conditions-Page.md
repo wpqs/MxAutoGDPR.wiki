@@ -32,23 +32,13 @@
 
 ### Create a collection of terms and conditions
 
-```
-- for each role in URD
-  - create a WST record
-    - set WST.created as current date
-    - set WST.description as purpose and summary of feature collection
-    - set WST.UrdID= role.ID
-    - set WST.Status = 0 (not published)
-    - if WST record with same UrdID not found
-      - set WST.Updated as 1/1/1970
-    - else for latest WST.Updated
-      - for both new and existing WST set WST.Updated as current date
-   - create a T&C document with section placeholders and store in a blob
-   - set WST.Link as reference for blob used to store T&C document
-   - set WST.Hash as hash for T&C document  
-``` 
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
 
 ### Publish terms and conditions
+
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+
+### Display Terms and Conditions
 
 Create a T&C section headed **General Data Protection Regulations (GDPR)**:
   - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
@@ -62,7 +52,9 @@ Create a T&C section headed **General Data Protection Regulations (GDPR)**:
 - if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
   - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x
    
-A user is only properly assigned to a role after he/she has accepts the terms and conditions that apply to the role
+### Accept Terms and Conditions
+
+A user must accept the terms and conditions that apply to their role, or select a different role, or logoff
 ```
 - find user's RPD record
 - set user's RPD.UrdId = new role
