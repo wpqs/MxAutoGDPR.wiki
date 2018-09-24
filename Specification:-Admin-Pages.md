@@ -37,6 +37,15 @@ Performed from the Admin pages, or as part of [user registration](https://github
 - force user to logoff so prompted to accept T&C for role at next login
 ``` 
 
+### Go Live Processing
+
+Settings PDS.Status, URD.Status, WST.Status, FPD.Status fields when the items have been implemented, tested and moved to production. It is envisioned that the developers will send a list of such items to the Admin as part of the release notes so the Admin can use the 'Go Live' page to:
+``` 
+- find the record
+- update the record's Status field
+``` 
+Upon completion the Admin will inform the Data Controller that 'Go Live' processing is complete.
+
 ### Notes
 
 1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
