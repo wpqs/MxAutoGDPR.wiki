@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings)
+* [Website Control](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Website-Control-Page)
 
 ### Source Code:
 
