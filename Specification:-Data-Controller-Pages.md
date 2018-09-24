@@ -15,8 +15,9 @@ To implement GDPR in respect of the duties of a Data Controller a user with the 
 
 # How the requirements can be met
 
+### Menus and Pages only accessible to users with Data Controller role
+
 When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided:
-- **Menus and Pages only accessible to users with Data Controller role**
   - Website control page - shutting down the website or restricting services
   - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
@@ -25,8 +26,6 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
     - [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) - Personal Data Flags table contains information about the meaning of integer flags used in the database tables. 
-    - [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table) - Data X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and personal data schema ([PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table)) records so allowing associations between the data and its processing mechanisms.
-
 
 ### Create a collection of terms and conditions
 
@@ -56,6 +55,10 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 ### Create a collection of Personal Data Schema records
 
 - [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table); Personal Data Schema table acts as a registry of the tables and fields in the database that hold personal data as well as defining their type, use, how consent is managed, storage duration, access and transfer. Users are notified by email about any changes to the PDS that might impact them and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
+
+### Assign a collection of Personal Data Schema records to a Feature Processing Details record
+
+- [DXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-x-processing--dxp-table); Data X Processing table builds links between feature processing ([FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table)) records and personal data schema ([PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table)) records so allowing associations between the data and its processing mechanisms.
 
 ### Assign a collection of Feature Processing Details to a role
 
