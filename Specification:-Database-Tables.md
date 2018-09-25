@@ -94,10 +94,16 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **ConsentChange**: How the user can change consent, if possible (long string)
   * **Status:** 0=process not implemented, 10=published to production (int in PDF)  
   * **ProcType**: 0001=auto-decision processing, 0010=external transfer (int in PDF)
-  * **ExternName**: Name of party receiving data, if external transfer set (string)
-  * **ExternAddress**: Address of party receiving data, if external transfer set (string)
-  * **ExternCountryCode**: Country code of party receiving data, if external transfer set (string)
-  * **ExternDetails**: Details about external transfer, if external transfer set. Includes safeguards and justification (long string)
+
+### External Data Transfer (EDT) Table
+
+  * **Id** : primary key (GUID)
+  * **FpdID**: reference to feature processing details (Foreign key to FPD record)
+  * **TransferFlag:** xxx0=import, xxx1=export, xx0x=in EU, xx1x=outside EU (int in PDF)  
+  * **Name**: Name of party receiving data, if external transfer set (string)
+  * **Address**: Address of party receiving data, if external transfer set (string)
+  * **CountryCode**: Country code of party receiving data, if external transfer set (string)
+  * **Details**: Details including justification and safeguards if export outside EU  (long string)
 
 ### Consent X Processing  (CXP) Table 
 * see [Note 7, 8](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
