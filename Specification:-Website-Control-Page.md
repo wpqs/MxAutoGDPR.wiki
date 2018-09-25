@@ -19,11 +19,9 @@ Data Controller and Admin have access to Website Control menu/pages allowing:
 
 ### Logoff all users
 
-Data Controller and Admin have access to Website Control menu/pages allowing:
+Data Controller and Admin have access to Website Control menu/pages allowing selection of roles and action:
 
-```
-- remote user logoff for certain roles
-```
+- [ForceLogoff](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions#forcelogoff)
 
 ### Shutdown of database server and presentation of alternative home page
 
