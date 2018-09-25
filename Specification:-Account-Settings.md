@@ -1,18 +1,22 @@
 # What is required
 
 - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
-- Periodic Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) - needed so only required data is retained.
+- Respond to change or expiry consents from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login)
+  - Periodic Update - needed so only required data is retained.
+  - Accept changes to way personal data is processed - needed for legal processing
+  - Accept changes to terms and conditions - needed for legal processing
 - Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
-- Accept changes to Processing of Personal Data
-- Deleting or updating personal data
-- Restricting the processing of personal data
-- Restricting communications from the website
-- Revoking consents
+- Deleting or updating personal data - needed to ensure personal data is correct
+- Restricting the processing of personal data - needed for processing complaints
+- Restricting communications from the website - needed to comply with article xxx
+- Revoking consents - needed to comply with article xxx
 - Settings to control visibility of personal data to others (default private)
 - Importing and exporting your personal data
 - Sending requests to the Data Controller 
-- Reporting defects
-- Asking for human review of an automated decision
+  - Reporting defects
+  - Asking for human review of an automated decision
+  - Making a complaint
+  - (anything else)
 - Report Generation
   - Data Subject Report
   - Automated Decision Making Report
