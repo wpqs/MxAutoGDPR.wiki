@@ -96,7 +96,7 @@ else
 
 - Implement change in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-create-a-collection-of-terms-and-conditions)
 - Implement notification in [Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
-- Ask users to accept change at next login
+- Ask users to accept change at next login or [force logoff](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions#forcelogoff)
 
 ```
 - create a list of users impacted by the change (RPD.UrdID == URD.Id)
@@ -104,7 +104,7 @@ else
   - find user's RPD record
   - set user's RPD.UrdId = new role
   - set user's RPD.UpdateFlag = 0010
-  - force user to logoff so prompted to accept T&C for role at next login
+  - [optional] force user to logoff so prompted to accept T&C for role at next login
 ```
 
 
