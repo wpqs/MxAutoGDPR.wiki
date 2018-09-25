@@ -1,7 +1,7 @@
 # What is required
 
 ### Display Terms and Conditions
-The content of the website's terms and conditions page depends upon the selected role. If the user isn't logged-in then the terms and conditions for the guest role are displayed.
+The content of the website's terms and conditions page depends upon the selected role. If the user isn't logged-in then the terms and conditions for the [guest role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages#creating-predefined-roles) are displayed.
   
 - Specific section in Terms and Conditions for GDPR containing:
   - text: Rights of the Data Subject and how they are upheld by the website
