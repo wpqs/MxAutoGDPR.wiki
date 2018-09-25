@@ -39,19 +39,23 @@
 - Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
 
 ### Display Terms and Conditions
+Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions.  
 
-Create a T&C section headed **General Data Protection Regulations (GDPR)**:
-  - selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
-- copy sections from the template (below) and insert details specific to your website
-- add links to the pages on your website responsible for
-  - implementing the 'how to' items
-  - asking users to check and update their personal data when its use period has expired
+```
+- Find roles for user to select where  URD.Code == RPD.UrdID.Code
+  - List WST records for these roles WST.UrdID == list.UrdID
+- Populate dropdown with above list of WST records
+- Set Selected WST as the dropdown item where WST.UrdID == RPD.UrdID
+
+``` 
+Terms and Conditions are presented as a document template with ection headed **General Data Protection Regulations (GDPR)** as well as subsections that can be dynamically inserted as part of its rendering in a HTML page. The document template is stored in a BLOB referenced by [WST.Link](selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
+
+The following subsections are dynamically inserted:
+
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_ 
-- if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
-  - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x
-   
+
 ### Accept Terms and Conditions
 
 A user must accept the terms and conditions that apply to their role, or select a different role, or logoff
@@ -60,6 +64,10 @@ A user must accept the terms and conditions that apply to their role, or select 
 - set user's RPD.UrdId = new role
 - set user's RPD.UpdateFlag = 0010
 - force user to logoff so prompted to accept T&C for role at next login
+
+
+- if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
+  - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x   
 
 - find user's RPD record
 - search WST table for records with WST.UrdID matching RPD.UrdID
