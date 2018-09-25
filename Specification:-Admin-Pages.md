@@ -48,7 +48,7 @@ Performed from the Admin pages, or as part of [user registration](https://github
 ``` 
 ### Website Control
 
-- Implemented in the [Website Control Page]() accessed from menu item available only to users with Admin (or Data Controller) role.
+- Implemented in the [Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Website-Control-Page) accessed from menu item available only to users with Admin (or Data Controller) role.
 
 ### Go Live Processing
 
