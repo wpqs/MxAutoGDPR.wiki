@@ -1,7 +1,7 @@
 # What is required
 
 ### Display Terms and Conditions
-The content of the website's terms and conditions page depends upon the selected role. If the user isn't logged-in then the WST for the guest role is displayed together with a dropdown list box containing WST records for other roles that might be selected upon registration.
+The content of the website's terms and conditions page depends upon the selected role. If the user isn't logged-in then the terms and conditions for the guest role are displayed.
   
 - Specific section in Terms and Conditions for GDPR containing:
   - text: Rights of the Data Subject and how they are upheld by the website
