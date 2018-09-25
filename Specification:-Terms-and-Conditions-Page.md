@@ -93,7 +93,7 @@ else
 
 ### Notification of change to terms and conditions
 
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+- Implemented in [Notifications](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
 
 
 # Reference Implementations
