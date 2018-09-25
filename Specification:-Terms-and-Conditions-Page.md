@@ -48,6 +48,7 @@ Terms and Conditions are displayed for informational purposes and also as part o
 ```
 - Find roles for user to select where  URD.Code == RPD.UrdID.Code
   - List WST records for these roles WST.UrdID == list.UrdID
+    - where WST.Published is later than WST.Updated
 - Populate dropdown with above list of WST records
 - Set Selected WST as the dropdown item where WST.UrdID == RPD.UrdID
 
@@ -61,32 +62,16 @@ Terms and Conditions are presented as a document template with ection headed **G
 
 ### Accept Terms and Conditions
 
-A user must accept the terms and conditions that apply to their role, or select a different role, or logoff
+display checkbox to confirm acceptance of new or changed terms and conditions
 ```
-- find user's RPD record
-- set user's RPD.UrdId = new role
-- set user's RPD.UpdateFlag = 0010
-- force user to logoff so prompted to accept T&C for role at next login
-
-
-- if user's RPD.UpdateFlag=xx1x display checkbox to confirm acceptance of new or changed terms and conditions
-  - upon acceptance create new UTA record and clear RPD.UpdateFlag=xx1x   
-
-- find user's RPD record
-- search WST table for records with WST.UrdID matching RPD.UrdID
-  - where WST.Published is later than WST.Updated
-- create dropdown list with latest T&C from the WST table with matching WST.UrdId.Codes
-  - display content defined by selected WST record's WST.Link
 - if accepted 
   - create UTA record where UTA.RpdID = user's RPD and UTA.WstID = WST displayed.
-  - set user's RPD.UpdateFlag = 0000
-else
-  - logoff (user has to accept T&C defined by the WST record referenced in dropdown)
-
-  - Create a record for the UTA table 
     - Date - current date
     - RpdID - user's RPD ID
     - WstId - latest record in Website Terms table
+  - set user's RPD.UpdateFlag = xx0x
+else
+  - logoff 
 ``` 
 ### Create a collection of terms and conditions
 
