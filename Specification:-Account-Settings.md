@@ -1,7 +1,7 @@
 # What is required
 
 - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
-- Respond to change or expiry consents as part of [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) processing:
+- Update consents as part of [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) processing:
   - Periodic Update - needed so only required data is retained.
   - Accept changes to way personal data is processed - needed for legal processing
   - Accept changes to terms and conditions - needed for legal processing
