@@ -138,7 +138,8 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
   * **ID**: (GUID)
-  * **UpdateFlag:** 0000=no update needed, 0001=update data retention, 0010=accept new T&C, 0100=accept PDS change, 1000=other notification (int in PDF)
+  * **UpdateFlag:** 00000=no update needed, xxxx1=update data retention, xxx1x=accept new T&C, xx1xx=accept PDS change, 
+x1xxx=accept FPD or EDT change, 1xxxx=other notification (int in PDF)
   * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
   * **EmailAddress**: user's email address - unique (string)
   * **EmailConfirmed**: 0=not confirmed, 1=confirmed (int in PDF)
