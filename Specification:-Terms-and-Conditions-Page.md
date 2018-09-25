@@ -1,5 +1,8 @@
 # What is required
 
+### Display Terms and Conditions
+The content of the website's terms and conditions page depends upon the selected role. If the user isn't logged-in then the WST for the guest role is displayed together with a dropdown list box containing WST records for other roles that might be selected upon registration.
+  
 - Specific section in Terms and Conditions for GDPR containing:
   - text: Rights of the Data Subject and how they are upheld by the website
   - text: How make a complaint to Data Controller or Supervisory Authority
@@ -31,17 +34,13 @@
   - text: Contact details for the Data Controller
   - text: Information about where processing is done
 - Notification of new or changes in T&C
-  
-# How the requirements can be met
+### Other Actions
+- Accept Terms and Conditions
+- Create a collection of terms and conditions
+- Notification of change to terms and conditions
+- Publish terms and conditions
 
-### Create a collection of terms and conditions
-
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-create-a-collection-of-terms-and-conditions)
-
-### Publish terms and conditions
-
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-go-live-processing)
-
+ 
 ### Display Terms and Conditions
 Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions.  
 
@@ -90,11 +89,17 @@ else
     - RpdID - user's RPD ID
     - WstId - latest record in Website Terms table
 ``` 
+### Create a collection of terms and conditions
+
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-create-a-collection-of-terms-and-conditions)
 
 ### Notification of change to terms and conditions
 
 - Implemented in [Notifications](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
 
+### Publish terms and conditions
+
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-go-live-processing)
 
 # Reference Implementations
 
