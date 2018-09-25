@@ -1,12 +1,44 @@
 # What is required
 
-* Data Controller or Admin needs to shutdown the website
+* Data Controller or Admin needs to have operational control of the website, specifically:
+
+- Prevent user login
+- Logoff all users
+- Shutdown of database server and presentation of alternative home page
+- Complete shutdown
 
 # How the requirements can be met
 
-- Website Shutdown
+### Prevent user login
+
+Data Controller and Admin have access to Website Control menu/pages allowing:
+
 ```
-- change Application Setting - Shutdown
+- disable/enable user login for certain roles
+```
+
+### Logoff all users
+
+Data Controller and Admin have access to Website Control menu/pages allowing:
+
+```
+- remote user logoff for certain roles
+```
+
+### Shutdown of database server and presentation of alternative home page
+
+Data Controller and Admin have access to the Portal hosting the WebApp and Database allowing:
+
+```
+- Switch to alternative host WebApp server and database server
+```
+
+### Complete shutdown
+
+Data Controller and Admin have access to the Portal hosting the WebApp and Database allowing:
+
+```
+- Shutdown host WebApp server and database server
 ```
   
 # Reference Implementations
