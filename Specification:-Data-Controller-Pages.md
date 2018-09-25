@@ -36,10 +36,6 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 
 - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table); Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
 
-- add links to the pages on your website responsible for
-  - implementing the 'how to' items
-  - asking users to check and update their personal data when its use period has expired
-
 ```
 - for each role in URD
   - create a WST record
@@ -55,6 +51,8 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
    - set WST.Link as reference for blob used to store T&C document
    - set WST.Hash as hash for T&C document  
 ``` 
+
+Terms and Conditions are presented as a document template with a section headed **General Data Protection Regulations (GDPR)** as described in [Website Terms and Conditions](). The document template is stored in a BLOB referenced by WST.Link. 
 
 ### Menu Action: Create a collection of Feature Processing Detail records
 
