@@ -6,16 +6,17 @@
   - Accept changes to way personal data is processed - needed for legal processing
   - Accept changes to terms and conditions - needed for legal processing
 - Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
-- Deleting or updating personal data - needed to ensure personal data is correct
-- Restricting the processing of personal data - needed for processing complaints
-- Restricting communications from the website - needed to comply with article xxx
-- Revoking consents - needed to comply with article xxx
-- Settings to control visibility of personal data to others (default private)
-- Importing and exporting your personal data
-- Sending requests to the Data Controller 
+- Control of Personal Data
+  - Deleting or updating personal data - needed to ensure personal data is correct
+  - Revoking consents - needed to comply with article xxx
+  - Settings to control visibility of personal data to others (default private)
+  - Importing and exporting your personal data
+- Requests to Data Controller
   - Reporting defects
   - Asking for human review of an automated decision
   - Making a complaint
+  - Restricting the processing of personal data - needed for processing complaints
+  - Restricting communications from the website - needed to comply with article xxx
   - (anything else)
 - Report Generation
   - Data Subject Report
