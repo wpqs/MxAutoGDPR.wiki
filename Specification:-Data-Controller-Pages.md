@@ -36,6 +36,10 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
 
 - [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table); Web Site Terms Table contains references to all versions of the website terms and conditions. Users are notified by email about any change in Terms & Conditions and at next [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login).
 
+- add links to the pages on your website responsible for
+  - implementing the 'how to' items
+  - asking users to check and update their personal data when its use period has expired
+
 ```
 - for each role in URD
   - create a WST record
