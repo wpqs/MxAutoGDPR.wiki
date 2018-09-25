@@ -1,6 +1,6 @@
 # What is required
 
-- Specific section for GDPR containing:
+- Specific section in Terms and Conditions for GDPR containing:
   - text: Rights of the Data Subject and how they are upheld by the website
   - text: How make a complaint to Data Controller or Supervisory Authority
   - list: categories of personal data held by website together with description about the way they are handled (encryption, etc)
@@ -10,8 +10,12 @@
      - processing type and details of any transfer to external party
      - list of roles with access to the feature and the user's data
      - list personal data needed for the process including
-        - display name, data type, data category, storage duration, 
-  - text: explain how to:
+        - display name, data type, data category, storage duration
+  - text: updating personal data 
+    - explain the need to update - e.g. use period expired, change in PDS, etc
+    - explain the mechanisms to prompt for update - e.g. email, next login
+    - explain how to update at other times with appropriate link to website
+  - text: provide appropriate links to the website and explain how to:
     - obtain, change or delete personal data
     - change inaccurate personal data or delete it
     - change who has access to your personal data
