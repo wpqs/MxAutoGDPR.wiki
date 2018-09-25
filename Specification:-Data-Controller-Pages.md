@@ -52,7 +52,7 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
    - set WST.Hash as hash for T&C document  
 ``` 
 
-Terms and Conditions are presented as a document template with a section headed **General Data Protection Regulations (GDPR)** as described in [Website Terms and Conditions](). The document template is stored in a BLOB referenced by WST.Link. 
+Terms and Conditions are presented as a document template with a section headed **General Data Protection Regulations (GDPR)** as described in [Website Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#what-is-required). The document template is created using some sort of HTML editor and stored in a BLOB referenced by WST.Link. 
 
 ### Menu Action: Create a collection of Feature Processing Detail records
 
