@@ -40,6 +40,7 @@ The content of the website's terms and conditions page depends upon the selected
 - Notification of change to terms and conditions
 - Publish terms and conditions
 
+# How the requirements can be met
  
 ### Display Terms and Conditions
 Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions.  
