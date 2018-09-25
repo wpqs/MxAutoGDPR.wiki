@@ -19,7 +19,8 @@ When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Sa
   - [Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Website-Control-Page) - shutting down the website or restricting services
   - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
-    - General notification to Data Subjects (individual, categories or all)
+    - Notification to Data Subjects (individual, categories or all) about changes terms and conditions, etc
+    - General Notifications to Data Subjects
   - Creating, Viewing, Editing and Deleting records in various GDPR Tables
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
