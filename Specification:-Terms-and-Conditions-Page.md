@@ -40,7 +40,7 @@
 
 ### Publish terms and conditions
 
-- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)
+- Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-go-live-processing)
 
 ### Display Terms and Conditions
 Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions.  
