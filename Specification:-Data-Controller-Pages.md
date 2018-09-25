@@ -1,26 +1,35 @@
 # What is required
 
 To implement GDPR in respect of the duties of a Data Controller a user with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) needs to:
-
+- Control of the website 
+  - complete shutdown
+  - removal of services
 - Notify users about
   - a data breach
   - changes in the purposes for which the personal data was collected or way it is processed
   - changes in the GDPR section of the website's terms and conditions
   - events related to their personal data (transfer, expiry of storage duration, etc)
   - other events related to GDPR
-- Control of the website in event of a data breach or other serious event
-  - complete shutdown
-  - removal of services
 - Control of website design and operation in respect to the collecting and processing personal data  
 
 # How the requirements can be met
 
-When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided by menus and pages that are only accessing to users with such a role:
+When a user registers with the [Controller role](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) logs-in the following features are provided by menus and pages that are only accessing to users with such a role.
+
+### Control of the website 
+
+In event of a data breach or other serious event
   - [Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Website-Control-Page) - shutting down the website or restricting services
+
+### Notify users
+
   - [Notifications Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)  
     - Notification of a Data Breach
     - Notification to Data Subjects (individual, categories or all) about changes terms and conditions, etc
     - General Notifications to Data Subjects
+
+### Control of website design and operation
+
   - Creating, Viewing, Editing and Deleting records in various GDPR Tables
     - [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) - Data Type Details table gives a user understandable description for the fundamental types of personal data in terms of being integers, strings, etc
     - [DCD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table) - Data Category Details table gives a user understandable description for the categories of personal data in terms of being confidential, special, basic, etc
