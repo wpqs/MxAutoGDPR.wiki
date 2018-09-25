@@ -92,9 +92,21 @@ else
 
 - Implemented in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-create-a-collection-of-terms-and-conditions)
 
-### Notification of change to terms and conditions
+### Change to terms and conditions
 
-- Implemented in [Notifications](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
+- Implement change in [Data Controller Pages](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages#menu-action-create-a-collection-of-terms-and-conditions)
+- Implement notification in [Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page)
+- Ask users to accept change at next login
+
+```
+- create a list of users impacted by the change (RPD.UrdID == URD.Id)
+- for each user in list
+  - find user's RPD record
+  - set user's RPD.UrdId = new role
+  - set user's RPD.UpdateFlag = 0010
+  - force user to logoff so prompted to accept T&C for role at next login
+```
+
 
 ### Publish terms and conditions
 
