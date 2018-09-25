@@ -18,7 +18,7 @@
   - if acceptance of new terms and conditions is needed then redirect user to the [T&C page](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page). 
     - RPD.UpdateFlag is set for effected users when [Data Controller adds new record to WST table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) or when user elects to change role. 
   - if acceptance of changes in PDS is needed then redirect user to the [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings). 
-    - RPD.UpdateFlag is set for all users when [Data Controller changes PDS table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) or when user elects in [account settings page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Account-Settings)  
+    - RPD.UpdateFlag is set for all users when [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) changes FPD, EDT or PDS table  
   - if user notification of some issue is need then redirect user to the [notifications page](https://github.com/wpqs/GDPR-Samples/wiki/Specification%3A-Notifications-Page). 
     - RPD.UpdateFlag is set for all users when [Data Controller sets a notification](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages)   
 - Menus and page access restricted by login user's role 
