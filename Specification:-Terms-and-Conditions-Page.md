@@ -57,8 +57,9 @@ Terms and Conditions are presented as a document template with ection headed **G
 The following subsections are dynamically inserted:
 
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
-- display a dynamically created list of user roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
-- display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_ 
+- display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+- display a dynamically created list of feature processing details associated with the user's selected role [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) and for each feature
+  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; _display name, data type, data category, consent store, consent display, storage duration, access roles, access external_ 
 
 ### Accept Terms and Conditions
 
