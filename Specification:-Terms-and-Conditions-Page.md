@@ -57,7 +57,8 @@ Terms and Conditions are presented as a document template with ection headed **G
 
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
-- display a dynamically created list of feature processing details associated with the user's selected role [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) and for each feature display fields; name, processing basis, processing purpose, consent type, consent refusal, procType.
+- display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
+  - display FPD fields; name, processing basis, processing purpose, consent type, consent refusal, procType.
   - display a dynamically created list of external data transfer records for the feature [EDT Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) and for each record display fields; transfer flag, name, address, country code, details.
   - display a dynamically created list of roles with access to the feature [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; display name, purpose, description
   - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with fields; display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
