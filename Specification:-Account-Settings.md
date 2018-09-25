@@ -3,7 +3,20 @@
 - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
 - Periodic Data Update Processing from [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) - needed so only required data is retained.
 - Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
-
+- Accept changes to Processing of Personal Data
+- Deleting or updating personal data
+- Restricting the processing of personal data
+- Restricting communications from the website
+- Revoking consents
+- Settings to control visibility of personal data to others (default private)
+- Importing and exporting your personal data
+- Sending requests to the Data Controller 
+- Reporting defects
+- Asking for human review of an automated decision
+- Report Generation
+  - Data Subject Report
+  - Automated Decision Making Report
+  - Account deletion 
  
 # How the requirements can be met
 
@@ -65,7 +78,7 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
 
 **Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.
 
-### Accept changes to PDS
+### Accept changes to Processing of Personal Data
 
 The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
 
