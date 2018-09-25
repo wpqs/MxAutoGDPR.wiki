@@ -43,7 +43,7 @@ The content of the website's terms and conditions page depends upon the selected
 # How the requirements can be met
  
 ### Display Terms and Conditions
-Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions.  
+Terms and Conditions are displayed for informational purposes and also as part of allowing the user to select another role that has more acceptable terms and conditions. The [WST Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table) defines the collection of terms & conditions for the website.   
 
 ```
 - Find roles for user to select where  URD.Code == RPD.UrdID.Code
@@ -52,9 +52,7 @@ Terms and Conditions are displayed for informational purposes and also as part o
 - Set Selected WST as the dropdown item where WST.UrdID == RPD.UrdID
 
 ``` 
-Terms and Conditions are presented as a document template with ection headed **General Data Protection Regulations (GDPR)** as well as subsections that can be dynamically inserted as part of its rendering in a HTML page. The document template is stored in a BLOB referenced by [WST.Link](selection of T&C displays content in page as defined by [WST](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#website-terms-wst-table)
-
-The following subsections are dynamically inserted:
+Terms and Conditions are presented as a document template with ection headed **General Data Protection Regulations (GDPR)** as well as subsections that can be dynamically inserted as part of its rendering in a HTML page. The document template is stored in a BLOB referenced by WST.Link. The following subsections are dynamically inserted:
 
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
