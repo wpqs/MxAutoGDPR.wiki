@@ -60,9 +60,9 @@ Terms and Conditions are presented as a document template with ection headed **G
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
   - display FPD fields; name, processing basis, processing purpose, consent type, consent refusal, procType.
   - display a dynamically created list of external data transfer records [EDT Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record display fields; transfer flag, name, address, country code, details.
-  - display a dynamically created list of roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with access to the feature and for each record display fields; 
+  - display a dynamically created list of roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with access to the feature and for each record display URD fields; 
     - display name, purpose, description
-  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)for the feature and for each record display fields;
+  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)for the feature and for each record display PDS fields;
     - display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
 
 ### Accept Terms and Conditions
