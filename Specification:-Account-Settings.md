@@ -19,6 +19,7 @@
   - Restricting communications from the website - needed to comply with article xxx
   - (anything else)
 - Report Generation
+  - Acceptance of Terms and Conditions
   - Data Subject Report
   - Automated Decision Making Report
   - Account deletion 
@@ -150,6 +151,18 @@ JSON
 Email
 - Reporting defects
 - Asking for human review of an automated decision
+
+### Report Generation - Acceptance of Terms and Conditions
+
+Create a HTML page containing the following information related to the user's Registration Personal Data (RPD) record:
+
+```
+- Title = Data Subject Report for RDP.Name generated at [current date and time]
+- for each record in UTA table where UTA.RpdID == RPD.Id SORT by  WST.Accepted 
+   - find WST record where WST.ID == UTA.WstID
+   - display:  WST.Name (with link to display terms and conditions), WST.Accepted, WST.Revoked
+   
+```
 
 ### Report Generation - Data Subject Report
 
