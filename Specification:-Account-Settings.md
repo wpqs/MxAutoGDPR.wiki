@@ -162,17 +162,20 @@ Create a HTML page containing the following information related to the user's Re
     - display: DisplayName, Details
 - Personal Data Processing Section
   - for each record in RXP Table where RXP.UrdID == RPD.UrdID
-    - 
-
-- display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
-  - display FPD fields
-    - name, processing basis, processing purpose, consent type, consent refusal, procType.
-  - display a dynamically created list of external data transfer records [EDT Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record display EDT fields
-    - transfer flag, name, address, country code, details.
-  - display a dynamically created list of roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with access to the feature and for each record display URD fields; 
-    - display name, purpose, description
-  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record where PDS.Status is published display  data from the referenced PDS.TableName, PDS.FieldName PDS.TableName.Created, PDS.TableName.LastUpdate, PDS.TableName.NextUpdate, PDS.TableName.Source as well as the PDS fields:
-    - display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
+    - find FDP record where FDP.Id == RXP.FdpID
+    - display: FDP.Name, FDP.ProcessingBasis, FDP.ProcessingPurpose, FDP.ConsentType, FDP.ConsentRefusal, FDP.ProcType
+    - for each record EDT Table where EDT.FdpID == FDP.Id
+      - display: EDT.TransferFlag, EDT.name, EDT.address, EDT.country code, EDT.details
+    - for each record in RXP Table where RXP.FdpID == FDP.Id
+      - find URD record where URD.Id == RXP.UrdID and URD.Status is published
+      - display: URD.Name, URD.Purpose, URD.Description
+    - for each record in DXP Table where DXP.FdpID == FDP.Id
+      - find PDS record where PDS.Id == DXP.PdsID and PDS.Status is published
+      - lookup record from PDS.TableName, PDS.FieldName
+      - display: PDS.DisplayName, record.Value, record.Created, record.LastUpdate, record.NextUpdate, record.Source
+      - display: PDS.DataType, PDS.DataCategory, PDS.UserUpdate, PDS.Sources, PDS.StorageProtection, PDS.StorageArchiving, PDS.StorageDuration, PDS.StorageJustification
+    - for each record in CXP Table where CXP.FpdID == FDP.Id AND CXP.RpdID == RPD.Id SORT BY CXP.GrantDate
+      - display CXP.ConsentType, CXP.GrantDate, CXP.RevokeDate
 ``` 
 Note: The descriptions of flags and codes given in [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) and [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) tables are given in the report rather than the integer values. 
 
