@@ -29,6 +29,8 @@
 
 - RPD record (and other associated record) does not need to be deleted. It is enough to remove or randomise any data that might uniquely identify the user - i.e. full name, email address, nick-name. Special consideration needs to be given to any postings by the user that contain similar identifying information. Account deletion need to remove login rights (i.e. change role associated with the record to 'ghost')
 
+Note: The user's RPD.Id must not be disclosed during the production of any reports or otherwise displayed.
+
 ### Periodic Data Update Processing
 This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when the RDP.NextUpdate < RDP.LastLogin (current date) or when RDP.UpdateFlag is set.
 
