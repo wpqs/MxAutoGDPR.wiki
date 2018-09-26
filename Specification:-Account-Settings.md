@@ -157,7 +157,7 @@ Create a HTML page containing information in the following sections:
 - Terms and Conditions Section
   - display WST.Title and provide link to user's [T&C](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) where WST.UrdID == RPD.UrdID
 - Data Descriptions Section
-  - for each record in [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+  - for each record in [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table)
     - display 
 
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
