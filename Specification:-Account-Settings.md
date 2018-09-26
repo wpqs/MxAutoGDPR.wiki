@@ -176,6 +176,9 @@ Create a HTML page containing the following information related to the user's Re
   - for each record in DCD Table
     - display: DisplayName, Details
 - Personal Data Processing Section
+  - display: RPD.EmailAddress, RPD.EmailConfirmed, RPD.Name, RPD.UserName, RPD.ChildFlag, RPD.StopComms, RPD.RestrictProc, RPD.LastLogin, RPD.LoginCount. RDP.Created, RDP.LastUpdate, RDP.NextUpdate, RDP.Source
+  - find URD record where URD.ID == RPD.UrdId
+    - display URD.Name, URD.Purpose, URD.Description
   - for each record in RXP Table where RXP.UrdID == RPD.UrdID
     - find FDP record where FDP.Id == RXP.FdpID
     - display: FDP.Name, FDP.ProcessingBasis, FDP.ProcessingPurpose, FDP.ConsentType, FDP.ConsentRefusal, FDP.ProcType
