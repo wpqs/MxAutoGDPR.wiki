@@ -148,10 +148,12 @@ Email
 - Reporting defects
 - Asking for human review of an automated decision
 
-### Report Generation 
-- Data Subject Report
-- Automated Decision Making Report
-- Account deletion
+### Report Generation - Data Subject Report
+
+
+### Report Generation - Automated Decision Making Report
+
+### Report Generation - Account deletion
 
 
 # Reference Implementations
