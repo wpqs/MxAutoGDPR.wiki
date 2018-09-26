@@ -62,7 +62,8 @@ The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding to their roles.
   * **Id**: primary key (GUID)
   * **Created**: date T&C created (date)
-  * **Description**: purpose and summary of services
+  * **Title**: Title of terms and conditions - e.g. Terms and Conditions for a Standard User (string)
+  * **Description**: purpose and summary of services (long string)
   * **UrdID**: reference to the role associated with these terms and conditions (foreign key to URD table)
   * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
   * **Published**: date T&C published (date)
