@@ -64,7 +64,7 @@ Terms and Conditions are presented as a document template with ection headed **G
     - transfer flag, name, address, country code, details.
   - display a dynamically created list of roles [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) with access to the feature and for each record display URD fields; 
     - display name, purpose, description
-  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)for the feature and for each record display PDS fields;
+  - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record display PDS fields;
     - display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
 
 ### Accept Terms and Conditions
