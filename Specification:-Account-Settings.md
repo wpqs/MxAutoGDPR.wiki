@@ -151,15 +151,18 @@ Email
 
 ### Report Generation - Data Subject Report
 
-Create a HTML page containing information in the following sections:
+Create a HTML page containing the following information related to the user's Registration Personal Data (RPD) record:
 
 ```
 - Title = Data Subject Report for RDP.Name generated at [current date and time]
 - Terms and Conditions Section
-  - display WST.Title and provide link to user's [T&C](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) where WST.UrdID == RPD.UrdID
+  - display WST.Title and provide link to user's Terms and Conditions where WST.UrdID == RPD.UrdID
 - Data Descriptions Section
-  - for each record in [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table)
-    - display 
+  - for each record in DCD Table
+    - display: DisplayName, Details
+- Personal Data Processing Section
+  - for each record in RXP Table where RXP.UrdID == RPD.UrdID
+    - 
 
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
   - display FPD fields
