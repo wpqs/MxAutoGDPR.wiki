@@ -55,7 +55,7 @@ Terms and Conditions are displayed for informational purposes and also as part o
 ``` 
 Terms and Conditions are presented as a document template with ection headed **General Data Protection Regulations (GDPR)** as well as subsections that can be dynamically inserted as part of its rendering in a HTML page. The document template is stored in a BLOB referenced by WST.Link. The following subsections are dynamically inserted:
 
-- display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+- display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-category-details-dcd-table)
 - display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
   - display FPD fields
