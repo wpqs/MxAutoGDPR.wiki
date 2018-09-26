@@ -149,9 +149,17 @@ Email
 - Asking for human review of an automated decision
 
 ### Report Generation - Data Subject Report
-- display WST.Title and provide link to user's T&C where WST.UrdID == RPD.UrdID
-- display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
-- display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+
+Create a HTML page containing information in the following sections:
+
+```
+- Title = Data Subject Report for RDP.Name generated at [current date and time]
+- Terms and Conditions Section
+  - display WST.Title and provide link to user's [T&C](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) where WST.UrdID == RPD.UrdID
+- Data Descriptions Section
+  - for each record in [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
+    - display 
+
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
   - display FPD fields
     - name, processing basis, processing purpose, consent type, consent refusal, procType.
@@ -161,7 +169,7 @@ Email
     - display name, purpose, description
   - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record where PDS.Status is published display  data from the referenced PDS.TableName, PDS.FieldName PDS.TableName.Created, PDS.TableName.LastUpdate, PDS.TableName.NextUpdate, PDS.TableName.Source as well as the PDS fields:
     - display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
-
+``` 
 
 
 ### Report Generation - Automated Decision Making Report
