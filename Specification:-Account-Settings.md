@@ -170,7 +170,7 @@ Create a HTML page containing information in the following sections:
   - display a dynamically created list of personal data items [PDS Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables) for the feature and for each record where PDS.Status is published display  data from the referenced PDS.TableName, PDS.FieldName PDS.TableName.Created, PDS.TableName.LastUpdate, PDS.TableName.NextUpdate, PDS.TableName.Source as well as the PDS fields:
     - display name, data type, data category, sources, storage protection, storage archiving, storage duration, storage justification.
 ``` 
-Note: The descriptions of flags and codes given in [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) and PDF tables are given in the report rather than the integer values. 
+Note: The descriptions of flags and codes given in [DTD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) and [PDF](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-flags-pdf-table) tables are given in the report rather than the integer values. 
 
 ### Report Generation - Automated Decision Making Report
 
