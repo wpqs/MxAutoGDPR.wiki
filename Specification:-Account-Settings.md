@@ -120,11 +120,12 @@ The user's Registration Personal Data record has the field RPD.RestrictProc whic
   
 ### Restricting communications from the website
 
-The user's Registration Personal Data record has the field RPD.StopComms which can be set to stop the user being sent  all but essential  communication like notification of a data breach.  
+The user's Registration Personal Data record has the field RPD.StopComms which can be set to stop the user being sent  all but essential  communication like notification of a data breach.  The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsStopComms()** is passed the RPD.StopComms flag and returns false is communications are permitted
 
 ``` 
-- Check RPD.StopComms at the start of any communication sending code
-- Continue if false 
+- Call IsStopComms() at the start of any communication sending code
+- Continue if false, else display error 
+ 
 ``` 
 ### Revoking consents
 
