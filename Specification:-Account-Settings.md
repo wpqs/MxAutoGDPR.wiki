@@ -173,7 +173,7 @@ Create a HTML page containing the following information related to the user's Re
       - display: URD.Name, URD.Purpose, URD.Description
     - for each record in DXP Table where DXP.FdpID == FDP.Id
       - find PDS record where PDS.Id == DXP.PdsID and PDS.Status is published
-      - lookup record from PDS.TableName, PDS.FieldName
+      - lookup record from PDS.TableName, PDS.FieldName record.RpdID = RPD.Id
       - display: PDS.DisplayName, record.Value, record.Created, record.LastUpdate, record.NextUpdate, record.Source
       - display: PDS.DataType, PDS.DataCategory, PDS.UserUpdate, PDS.Sources, PDS.StorageProtection, PDS.StorageArchiving, PDS.StorageDuration, PDS.StorageJustification
     - for each record in CXP Table where CXP.FpdID == FDP.Id AND CXP.RpdID == RPD.Id SORT BY CXP.GrantDate
@@ -183,8 +183,39 @@ Note: The descriptions of flags and codes given in [DTD](https://github.com/wpqs
 
 ### Report Generation - Automated Decision Making Report
 
+Create a HTML page containing the same information related to the user's Registration Personal Data (RPD) record as the Data Subject Report except:
+
+```
+- Title = Automated Decision Processing Report for RDP.Name generated at [current date and time] 
+ Personal Data Processing Section
+  - for each record in RXP Table where RXP.UrdID == RPD.UrdID AND FDP.ProcType == Auto-decision processing
+    - find FDP record where FDP.Id == RXP.FdpID 
+``` 
+
 ### Report Generation - Account deletion
 
+Create a HTML page containing the following information related to the user's Registration Personal Data (RPD) record, then suggest user prints a copy of the report for their records
+```
+- Title = Account Deletion Report for RDP.Name generated at [current date and time]
+- Data Descriptions Section
+  - for each record in DCD Table
+    - display: DisplayName, Details
+- Personal Data Processing Section
+  - for each record in RXP Table where RXP.UrdID == RPD.UrdID 
+    - find FDP record where FDP.Id == RXP.FdpID
+    - display: FDP.Name, FDP.ProcessingBasis, FDP.ProcessingPurpose, FDP.ConsentType, FDP.ConsentRefusal, FDP.ProcType
+    - for each record in DXP Table where DXP.FdpID == FDP.Id
+      - find PDS record where PDS.Id == DXP.PdsID and PDS.Status is published
+      - lookup record from PDS.TableName, PDS.FieldName, record.RpdID = RPD.Id
+      - set 
+        - record.Value = random value;
+        - record.Created = 1/1/1970
+        - record.LastUpdate = 1/1/1970
+        - record.NextUpdate = 1/1/1970
+        - record.Source = Ghost
+      - display: PDS.DisplayName, record.Value = XXX
+      - display: PDS.DataType, PDS.DataCategory 
+``` 
 
 # Reference Implementations
 
