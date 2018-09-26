@@ -149,7 +149,7 @@ Email
 - Asking for human review of an automated decision
 
 ### Report Generation - Data Subject Report
-- display WST.Name
+- display WST.Title and provide link to user's T&C where WST.UrdID == RPD.UrdID
 - display a dynamically created list of categories of personal data from [DCD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of user roles relevant to the user's selected role [URD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables)
 - display a dynamically created list of feature processing details from [FPD Table](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) which are associated with the user's selected role and for each feature
