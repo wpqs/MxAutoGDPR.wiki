@@ -142,16 +142,17 @@ The user's Registration Personal Data record has the field RPD.StopComms which c
 - Continue if false, else display error 
  
 ``` 
-### Revoking consents
+### Granting and Revoking consents
 
-The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is held in a RDP, GPD or SPD table and referenced by its table name and field name. All RDP, GPD and SPD tables have a ConsentType field which records the type of consent obtained for all field in the record. The user should be allowed to change the value of this ConsentType in certain instances as defined by the corresponding PDS.ConsentStorage or RXP.ConsentAccess or DXP.ConsentProc records. 
+The Feature Processing Details (FPD) table describes all processing of personal data performed by the website including the process of storing the data in the first instance. The DXP table cross-references particular processing as defined by a FPD record with collection of the Personal Data Schema (PDS) items needed for such processing. In addition the CXP table cross-references particular processing with the user's RPD record. Therefore creating a CXP record is how a user grants explicit consent for specific feature processing of a collection of PDS records and deleting such a CXP record is how consent is revoked. In addition CXP records are created automatically by the website in cases where consent is implied in some way as defined by the FPD.ConsentType field. The granting and revoking of consents is implemented as follows:
 
-The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsConsentGiven()** is passed the PDS.Id as well as the appropriate Feature Processing Details (FPD) record so it can return true or false depending on the Consent values found in matching DXP records. 
+``` 
 
+``` 
 
+**Note 1:** The same PDS record may be used by many processes so may have multiple CXP records; one consent for each FPD record. 
 
-Note: Due to the ConsentType field applying to all fields in the record, it is necessary to design the table so that the fields are processed as a unit in terms of obtaining and revoking consent.
- 
+**Note 2:** The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsConsentGiven()** is passed the Feature Processing Details (FPD) record and User's RPD.Id so it can return true or false depending on the Consent values found in matching CXP records. 
 
 ### Importing and exporting your personal data
 
