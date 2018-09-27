@@ -8,9 +8,9 @@
 - Importing and exporting your personal data
 
 ### Consent for personal data
+- Settings to control storage and processing of personal data
 - Granting and Revoking consents
 - Acceptance of changes in type of personal data or its processing
-- Settings to control storage and processing of personal data
 
 ### Keeping Data only for as long as its needed
 - Periodic Data Update Processing
@@ -76,6 +76,27 @@ Personal data used by the website is defined by the [PDS](https://github.com/wpq
 
 Note: The user's Data Subject Report gives further details about the nature of the data being transferred.  
 
+### Settings to control storage and processing of personal data  
+
+The storage and processing personal data is primarily determined by user role as selected by the user at acceptance of  [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) or as set by [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). Therefore by changing role a user can alter the amount of personal data stored and the way it is processed. A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
+
+```
+- Get a list of URD records with URD.Code that match the user's current URD.Code
+- Allow the user to select a different role from this list - URD.Id
+- Find the WST record for the selected role and display WST.Link so the user can view T&C
+- Upon acceptance of these T&C
+    - Set the user's UTA.RevokedDate as current date (revokes UTA) 
+    - Set the user's RPD.UrdId record to the selected role's URD.Id
+    - Set the user's RPD.UpdateFlag  0010=accept new T&C.
+    - Force the user to Login again
+```
+
+**Note 1**: The website [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
+
+**Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.This supports GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions.
+
+**Note 3**: GDPR-Samples does not currently support the requirement to allow users having the same role to form groups so that certain personal data can be accessed by users in the same group, but not by users who are not members of the group. However, it is envisaged that such a requirement could be addressed by implementing a table like [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table), but cross-linking Group.ID to FDP.ID - see [Admin Notes](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages#notes) for further details.
+
 ### Granting and Revoking consents
 
 The Feature Processing Details (FPD) table describes all processing of personal data performed by the website including the process of storing the data in the first instance. The DXP table cross-references particular processing as defined by a FPD record with collection of the Personal Data Schema (PDS) items needed for such processing. In addition the CXP table cross-references particular processing with the user's RPD record. Therefore creating a CXP record is how a user grants explicit consent for specific feature processing of a collection of PDS records and deleting such a CXP record is how consent is revoked. In addition CXP records are created automatically by the website in cases where consent is implied in some way as defined by the FPD.ConsentType field. 
@@ -139,28 +160,6 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
 
 **Note:** Users who do not accept the new terms and conditions reflecting the change, or who do not select a different role (with different terms and conditions) cannot login
  
-### Settings to control storage and processing of personal data  
-
-The storage and processing personal data is primarily determined by user role as selected by the user at acceptance of  [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) or as set by [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). Therefore by changing role a user can alter the amount of personal data stored and the way it is processed. A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
-
-```
-- Get a list of URD records with URD.Code that match the user's current URD.Code
-- Allow the user to select a different role from this list - URD.Id
-- Find the WST record for the selected role and display WST.Link so the user can view T&C
-- Upon acceptance of these T&C
-    - Set the user's UTA.RevokedDate as current date (revokes UTA) 
-    - Set the user's RPD.UrdId record to the selected role's URD.Id
-    - Set the user's RPD.UpdateFlag  0010=accept new T&C.
-    - Force the user to Login again
-```
-
-**Note 1**: The website [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
-
-**Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.This supports GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions.
-
-**Note 3**: GDPR-Samples does not currently support the requirement to allow users having the same role to form groups so that certain personal data can be accessed by users in the same group, but not by users who are not members of the group. However, it is envisaged that such a requirement could be addressed by implementing a table like [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table), but cross-linking Group.ID to FDP.ID - see [Admin Notes](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages#notes) for further details.
-
-
 ### Periodic Data Update Processing
 
 This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when the RDP.NextUpdate < RDP.LastLogin (current date) or when RDP.UpdateFlag is set.
