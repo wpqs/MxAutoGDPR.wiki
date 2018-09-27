@@ -153,11 +153,16 @@ Personal data used by the website is defined by the [PDS](https://github.com/wpq
 
 Note: The user's Data Subject Report gives further details about the nature of the data being transferred.  
 
-### Sending requests to the Data Controller 
+### Communication with the Data Controller
 
-Email
+Users may need to communicate with the Data Controller for a variety of reasons. This can be implemented by providing an email link with appropriate subject line and sections of information within the email body text. The following types of such email links are envisaged:  
+
 - Reporting defects
+- Making a complaint
 - Asking for human review of an automated decision
+- Any other issue
+
+The Data Controller will need to implement a system for recording receipt of such emails as well as actions taken in response. 
 
 ### Report Generation - Acceptance of Terms and Conditions
 
