@@ -144,12 +144,43 @@ The user's Registration Personal Data record has the field RPD.StopComms which c
 ``` 
 ### Granting and Revoking consents
 
-The Feature Processing Details (FPD) table describes all processing of personal data performed by the website including the process of storing the data in the first instance. The DXP table cross-references particular processing as defined by a FPD record with collection of the Personal Data Schema (PDS) items needed for such processing. In addition the CXP table cross-references particular processing with the user's RPD record. Therefore creating a CXP record is how a user grants explicit consent for specific feature processing of a collection of PDS records and deleting such a CXP record is how consent is revoked. In addition CXP records are created automatically by the website in cases where consent is implied in some way as defined by the FPD.ConsentType field. The granting and revoking of consents is implemented as follows:
+The Feature Processing Details (FPD) table describes all processing of personal data performed by the website including the process of storing the data in the first instance. The DXP table cross-references particular processing as defined by a FPD record with collection of the Personal Data Schema (PDS) items needed for such processing. In addition the CXP table cross-references particular processing with the user's RPD record. Therefore creating a CXP record is how a user grants explicit consent for specific feature processing of a collection of PDS records and deleting such a CXP record is how consent is revoked. In addition CXP records are created automatically by the website in cases where consent is implied in some way as defined by the FPD.ConsentType field. 
 
+The revoking of consents is implemented as follows:
+``` 
+- list CXP record SORT by CXP.GrantDate
+    - where CXP.RpdID == RPD.Id AND CXP.FpdID == FPD.Id
+    - where CXP.ConsentType == explicit
+    - where CXP.GrantDate later than CXP.RevokeDate
+- if CXP record found 
+    - if prompt: revoke consent
+    -   delete CXP record
 ``` 
 
+The granting of consents is implemented as follows:
 ``` 
-
+- list RXP records
+   - where RXP.UrdID == RPD.UrdId AND RXP.FdpID not found in CXP
+      - where CXP.FdpID == RXP.FdpID AND CXP.RpdID == RPD.Id
+- for each RXP record
+   - find FDP record where RXP.FdpID == FDP.Id AND FDP.ConsentType == Explicit
+   - display FDP.Name, FDP.ProcessingPurpose, FDP.ConsentRefusal, FDP.ProcType
+   - list EDT records where EDT.FpdID == FDP.Id
+   - for each EDT record
+     - display EDT.Name, EDT.Address, EDT.CountryCode, EDT.Details, EDT.TransferFlag
+   - list DXP records where DXP.FpdID == FDP.Id
+   - for each DXP record
+     - find PDS record where PDS.Id == DXP.PdsId
+     - display PDS.DisplayName, PDS.Description, PDS.DataCategory, Link to PDS full details
+   - prompt: grant consent for FPD
+   - if consent granted
+     - create CXP record
+       - CXP.FpdID = FDP.Id
+       - CXP.RpdID = RPD.Id
+       - CXP.ConsentType = explicit
+       - CXP.GrantDate = current date
+       - CXP.RevokeDate = 1/1/1970 or last CXP.RevokeDate for previous CXP
+``` 
 **Note 1:** The same PDS record may be used by many processes so may have multiple CXP records; one consent for each FPD record. 
 
 **Note 2:** The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Helper-Functions) **IsConsentGiven()** is passed the Feature Processing Details (FPD) record and User's RPD.Id so it can return true or false depending on the Consent values found in matching CXP records. 
