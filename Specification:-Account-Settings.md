@@ -69,10 +69,13 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
         - update RDP:NextUpdate so it is the earliest of all records in the list
 ```
 ### Acceptance of changes in type of personal data or its processing
-This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when  RDP.UpdateFlag is set as a consequence of the Data Controller changing [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table), [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) or [EDT](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#external-data-transfer-edt-table) records. The user will also receive Notification about the change which will contain details of specific changes to these records, justification for the changes and implications for the user.
+This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when  RDP.UpdateFlag is set as a consequence of the Data Controller changing [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table), [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) or [EDT](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#external-data-transfer-edt-table) records. The user will also receive [Notification](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page) about the change which will contain details of specific changes to these records, justification for the changes and implications for the user.
 
 ```
-
+- prompt user to review the change notification 
+- prompt user to create a Data Subject Report so they can better understand the nature of the change
+- prompt user to accept updated Terms & Conditions
+```
 
 ### Settings to control storage and processing of personal data  
 The storage and processing personal data is primarily determined by user role as selected by the user at acceptance of  [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) or as set by [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). Therefore by changing role a user can alter the amount of personal data stored and the way it is processed. A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
