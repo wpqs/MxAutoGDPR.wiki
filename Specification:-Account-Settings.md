@@ -1,29 +1,32 @@
 # What is required
 
-- Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
-- Periodic Update - needed so only required data is retained.
-- Acceptance of changes:
-  - Accept changes to way personal data is processed - needed for legal processing
-  - Accept changes to terms and conditions - needed for legal processing
-- Settings to control storage and processing of personal data 
-- Control of Personal Data
-  - Deleting or updating personal data - needed to ensure personal data is correct
-  - Revoking consents - needed to comply with article xxx
-  - Settings to control visibility of personal data to others (default private)
-  - Importing and exporting your personal data
-- Requests to Data Controller
+### Giving users control of their own data
+- Deleting account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
+- Deleting or updating personal data
+- Restricting the processing of personal data
+- Restricting communications from the website
+- Importing and exporting your personal data
+
+### Consent for personal data
+- Granting and Revoking consents
+- Acceptance of changes in type of personal data or its processing
+- Settings to control storage and processing of personal data
+
+### Keeping Data only for as long as its needed
+- Periodic Data Update Processing
+
+### Providing users with information about their personal data
+  - Acceptance of Terms and Conditions Report
+  - Data Subject Report
+  - Automated Decision Making Report
+  - Account Deletion Report 
+
+### Communication with the Data Controller
   - Reporting defects
   - Asking for human review of an automated decision
   - Making a complaint
-  - Restricting the processing of personal data - needed for processing complaints
-  - Restricting communications from the website - needed to comply with article xxx
   - (anything else)
-- Report Generation
-  - Acceptance of Terms and Conditions
-  - Data Subject Report
-  - Automated Decision Making Report
-  - Account deletion 
- 
+
 # How the requirements can be met
 
 ### Deleting account
