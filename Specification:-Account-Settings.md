@@ -69,15 +69,27 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
         - update RDP:NextUpdate so it is the earliest of all records in the list
 ```
 ### Acceptance of changes in type of personal data or its processing
+
 This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) when  RDP.UpdateFlag is set as a consequence of the Data Controller changing [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table), [FPD](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#feature-processing-details-fpd-table) or [EDT](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#external-data-transfer-edt-table) records. The user will also receive [Notification](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Notifications-Page) about the change which will contain details of specific changes to these records, justification for the changes and implications for the user.
 
 ```
 - prompt user to review the change notification 
 - prompt user to create a Data Subject Report so they can better understand the nature of the change
-- prompt user to accept updated Terms & Conditions
-```
+- display updated Terms & Conditions (with options to select alternatives)
+- display checkbox for acceptance
+    - if change NOT accepted
+      -  logoff user
+    - else
+      - Set the user's UTA.RevokedDate as current date (revokes UTA) 
+      - Set the user's RPD.UrdId record to the selected role's URD.Id
+      - Set the user's RPD.UpdateFlag  0010=accept new T&C.
+      - Force the user to Login again
+
+**Note:** Users who do not accept the new terms and conditions reflecting the change, or who do not select a different role (with different terms and conditions) cannot login
+ 
 
 ### Settings to control storage and processing of personal data  
+
 The storage and processing personal data is primarily determined by user role as selected by the user at acceptance of  [Terms and Conditions](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Terms-and-Conditions-Page#display-terms-and-conditions-1) or as set by [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). Therefore by changing role a user can alter the amount of personal data stored and the way it is processed. A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
 
 ```
@@ -97,30 +109,17 @@ The storage and processing personal data is primarily determined by user role as
 
 **Note 3**: GDPR-Samples does not currently support the requirement to allow users having the same role to form groups so that certain personal data can be accessed by users in the same group, but not by users who are not members of the group. However, it is envisaged that such a requirement could be addressed by implementing a table like [RXP](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#role-x-processing--rxp-table), but cross-linking Group.ID to FDP.ID - see [Admin Notes](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages#notes) for further details.
 
-### Accept changes to Processing of Personal Data
-
-The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. The contents of this table are displayed in the Data Subject Report so allowing the user to give informed consent. However, a summary of the changes should be given by the Notification message at login or sent by email.
-
-```
-  - Display Data Subject Report
-  - Display checkbox for acceptance
-    - if change accepted then user's RDP:UpdateFlag=x0xxx
-```  
-
 ### Deleting or updating personal data
 
-The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is held in a RDP, GPD or SPD table and referenced by its table name and field name. This information is used list the user's personal data with an option to edit or delete it, depending upon the corresponding PDS.UserUpdate value.
+The Personal Data Schema (PDS) table holds a record for each field in the database schema that holds personal data. Each such field is held in a RDP, GPD or SPD table and referenced by its table name and field name. This information is used to create a Data Subject Report. The user can delete or update their personal data by generating a Data Subject Report and then selecting the data items they want to change as referenced by their PDS.DisplayName.
 
 ``` 
-- create a PDS list of all PDS records
-- foreach item in the PDS list
-   - use PDS.TableName and PDS.FieldName to search RPD, GPD or SPD tables  
-       -  where RpdId field matches the user's RPD.Id
-   - add value and PDS item to a data item list 
-- Display list of data items - value as well as selected PDS details 
-- Allow user update of data item list according to PDS.UserUpdate value (delete, edit)
-- Save changes to data item list in corresponding RPD, GPD or SPD tables  
-
+- prompt user to generate a Data Subject Report
+- prompt user to enter the PDS.DisplayName
+- find PDS record for display name 
+- find corresponding record from RDP, GPD or SPD table (PDS.TableName, PDS.FieldName)
+- prompt user to perform actions according to PDS.UserUpdate value (delete, edit)
+- update the record from RDP, GPD or SPD table 
 ``` 
 
 ### Restricting the processing of personal data
@@ -150,7 +149,6 @@ The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Hel
 
 
 Note: Due to the ConsentType field applying to all fields in the record, it is necessary to design the table so that the fields are processed as a unit in terms of obtaining and revoking consent.
-
  
 
 ### Importing and exporting your personal data
