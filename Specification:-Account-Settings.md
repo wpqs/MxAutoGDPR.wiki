@@ -146,6 +146,7 @@ Note: Due to the ConsentType field applying to all fields in the record, it is n
 
 ### Importing and exporting your personal data
 
+Personal data used by the website is defined by the [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) records.
 JSON
 
 ### Sending requests to the Data Controller 
