@@ -62,10 +62,9 @@ Upon completion the Admin will inform the Data Controller that 'Go Live' process
 ### Notes
 
 1. A registered user of the website may have only one role, though certain roles might be a combination of other roles. The standard role is automatically assigned to a user upon registration.
-2. The requirement for a Standard user to allow a defined group of other Standard users to view their personal data could be met by creating a role for this group - i.e. UCL-IfWH group. However, given that many such groups are likely to be created, it may be better to create a GRP table and corresponding tables:
+2. The requirement for a Standard user to allow a defined group of other Standard users to view their personal data is discussed in [Account Settings](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings#settings-to-control-storage-and-processing-of-personal-data). This need could be met by creating a role for such a group - i.e. UCL-IfWH group. However, given that many such groups are likely to be created, it may be better to create a GRP table and corresponding tables:
   - GXR table allowing a single user (RPD.Id) to belong to many groups and a single group to have many users.
   - GXP table allowing a single group (GRP.Id) to have multiple features (FPD) and a single feature to be shared by multiple groups.
-
  
 # Reference Implementations
 
