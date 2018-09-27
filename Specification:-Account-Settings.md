@@ -5,7 +5,7 @@
 - Acceptance of changes:
   - Accept changes to way personal data is processed - needed for legal processing
   - Accept changes to terms and conditions - needed for legal processing
-- Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
+- Settings to control storage and processing of personal data 
 - Control of Personal Data
   - Deleting or updating personal data - needed to ensure personal data is correct
   - Revoking consents - needed to comply with article xxx
@@ -67,9 +67,9 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
       - foreach record in the list
         - update RDP:NextUpdate so it is the earliest of all records in the list
 ```
-### Changing Roles
 
-A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
+### Settings to control storage and processing of personal data  
+The storage and processing personal data is primarily determined by user role. Therefore by changing role a user can alter the amount of personal data stored and the way it is processed. A User Role Definition (URD) record contains the Code field. User can elect to change roles so long as the code remains the same. For example, there might be role named 'standard user' with code 5 and another role named 'limited user' with the same code 5. In such an instance a user might elect to switch between these two roles, though they would also need to accept different Website terms by creating a new record in the UTA table. Website terms (WST) apply to one or more roles and specify the features available to the role(s). 
 
 ```
 - Get a list of URD records with URD.Code that match the user's current URD.Code
@@ -82,9 +82,11 @@ A User Role Definition (URD) record contains the Code field. User can elect to c
     - Force the user to Login again
 ```
 
-**Note 1**: The website Admin can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
+**Note 1**: The website [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) can change a user's role without the restriction of the URD.Code being the same. A website might also implement other mechanisms that allow users to change roles with different URD.Codes, like upgrading their account for a fee. Users may only have one role, though certain roles might be a combination of other roles. 
 
-**Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.
+**Note 2**: Changing roles involves a user accepting different terms and conditions as defined by the WST.UrdID. Typically this means accepting a different set of Features as defined by the collection of records in the RXP table sharing the same RXP.UrdID. Therefore a user might change roles to avoid the processing of certain personal data as defined by the collection of records with the same DXP.FdpID value, but different DXP.PdsID values.This supports GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions.
+
+**Note 3**: GDPR-Samples does not currently support the requirement to allow users having the same role to form groups so that personal data can be accessed by users in the same group. However, it is envisaged that such a requirement could be addressed by implementing a table like RXP, but cross-linking Group.ID to FDP.ID 
 
 ### Accept changes to Processing of Personal Data
 
@@ -140,7 +142,7 @@ The [Help Function](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Hel
 
 Note: Due to the ConsentType field applying to all fields in the record, it is necessary to design the table so that the fields are processed as a unit in terms of obtaining and revoking consent.
 
-### Settings to control visibility of personal data to others (default private)
+ 
 
 ### Importing and exporting your personal data
 
