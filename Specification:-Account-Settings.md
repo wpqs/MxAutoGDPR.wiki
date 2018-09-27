@@ -76,7 +76,7 @@ This processing is invoked automatically at [Login](https://github.com/wpqs/GDPR
 
 ```
 - prompt user to review the change notification 
-- prompt user to create a Data Subject Report so they can better understand the nature of the change
+- prompt user to create a Data Subject Report 
 - display updated Terms & Conditions (with options to select alternatives)
 - display checkbox for acceptance
     - if change NOT accepted
