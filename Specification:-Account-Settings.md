@@ -1,8 +1,8 @@
 # What is required
 
 - Allow the user to 'delete' their account - needed to implement right to erasure [art 17](https://gdpr-info.eu/art-17-gdpr/). 
-- Update consents as part of [Login](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Login) processing:
-  - Periodic Update - needed so only required data is retained.
+- Periodic Update - needed so only required data is retained.
+- Acceptance of changes:
   - Accept changes to way personal data is processed - needed for legal processing
   - Accept changes to terms and conditions - needed for legal processing
 - Allow users to change [roles](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) so that they can elect to get fewer service by undertaking fewer terms - needed to support GDPR suggestion that website should not adopt an all or nothing approach to accepting terms and conditions. 
@@ -157,7 +157,7 @@ Email
 Create a HTML page containing the following information related to the user's Registration Personal Data (RPD) record:
 
 ```
-- Title = Data Subject Report for RDP.Name generated at [current date and time]
+- Title = Terms and Conditions Acceptance Report for RDP.Name generated at [current date and time]
 - for each record in UTA table where UTA.RpdID == RPD.Id SORT by  WST.Accepted 
    - find WST record where WST.ID == UTA.WstID
    - display:  WST.Name (with link to display terms and conditions), WST.Accepted, WST.Revoked
