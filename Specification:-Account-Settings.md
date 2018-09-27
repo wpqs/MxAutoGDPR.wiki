@@ -146,8 +146,12 @@ Note: Due to the ConsentType field applying to all fields in the record, it is n
 
 ### Importing and exporting your personal data
 
-Personal data used by the website is defined by the [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#data-type-details-dtd-table) records.
-JSON
+Personal data used by the website is defined by the [PDS](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#personal-data-schema-pds-table) records. These records are used to create JSON data structures which allow a user to import or export their personal data. These JSON data structures can be downloaded as files from the Account Settings page. 
+
+- JSON export file allows transfer of personal data to another website. It contains a collection of fields corresponding to PDS records. They are named according to the PDS.DisplayName, have their data type defined by PDS.DataType and are automatically populated with data values referenced by PDS.TableName, PDS.FieldName and user's RPD.Id. 
+- JSON import file allows transfer of personal data from another website. It contains a collection of fields corresponding to PDS records. They are named according to the PDS.DisplayName and have their data type defined by PDS.DataType, but the data values are empty. It is the user's responsibility to populate the data values with appropriate data from another website. However, a utility could be provided which allows the JSON fields to be mapped to fields in the source website's database so the data values could be inserted automatically. 
+
+Note: The user's Data Subject Report gives further details about the nature of the data being transferred.  
 
 ### Sending requests to the Data Controller 
 
