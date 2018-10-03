@@ -12,7 +12,7 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **Id**: primary key 
   * **Created**: date record was created - records cannot be edited or deleted
-  * **CreatorID:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
+  * **CreatorId:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
   * **TableName**: name of the table containing the field (string)
   * **FieldName**: name of the field  (string)
   * **Status:** 0=field or table not implemented, 10=published to production (int in PDF)
