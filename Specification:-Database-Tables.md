@@ -80,10 +80,10 @@ For records with matching UrdID values there can only be one record where Publis
 The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions. One user can grant consent to multiple T&C and one T&C can have multiple user consents, but a user can only have one T&C where Accepted is later than revoked.
  
   * **Id**: primary key
-  * **RpdId**: reference to user (Foreign key to RPD record)
-  * **WstId**: reference to terms and conditions (Foreign key to WST)
   * **Accepted**: date accepted by user (date)
   * **Revoked**: date revoked - 1/1/1970 means not revoked, other dates relate to revocation of a previous UTA (date)
+  * **RpdId**: reference to user (Foreign key to RPD record)
+  * **WstId**: reference to terms and conditions (Foreign key to WST)
 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
@@ -91,20 +91,20 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
   * **Name**: name of the feature (string)
   * **ProcessingBasis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
   * **ProcessingPurpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
-  * **ConsentCode**: (aka ConsentType) 0=not required, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
+  * **ConsentCode**: (aka ConsentType) 0=not required, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
   * **Status:** 0=process not implemented, 10=published to production (int in PDF)  
   * **ProcFlag**: (aka ProcType) 0001=auto-decision processing, 0010=external transfer (int in PDF)
 
 ### External Data Transfer (EDT) Table
 
   * **Id** : primary key 
-  * **FpdId**: reference to feature processing details (Foreign key to FPD record)
-  * **TransferFlag:** xxx0=import, xxx1=export, xx0x=in EU, xx1x=outside EU (int in PDF)  
   * **Name**: Name of party receiving data, if external transfer set (string)
   * **Address**: Address of party receiving data, if external transfer set (string)
   * **Country**: Country code of party receiving data, if external transfer set (string)
   * **Details**: Details including justification and safeguards if export outside EU  (long string)
+  * **TransferFlag:** xxx0=import, xxx1=export, xx0x=in EU, xx1x=outside EU (int in PDF) 
+  * **FpdId**: reference to feature processing details (Foreign key to FPD record)
 
 ### Consent X Processing  (CXP) Table 
 * see [Note 7, 8](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -112,45 +112,45 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
 The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings), though records are created at [User Registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) or when a user's role is changed either by the [User](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Account-Settings) or [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages). A CXP record relates to consent to use all items of personal data required by a particular feature process as defined by a FPD record. A list of personal data items required for the given feaure is obtained from DXP where DXP.FdpID == CXP.FdpID. A list of user roles able to access the given feaure is obtained from RXP where RXP.FdpID == CXP.FdpID. The implications of refusing consent are described in FPD.ConsentRefusal. One user can grant consent to multiple features and one feature can have multiple user consents.
 
   * **Id** : primary key
-  * **FpdId**: reference to feature processing details (Foreign key to FPD record)
-  * **RpdId**: reference to user who has granted access (Foreign key to RPD record)
   * **ConsentCode**: (aka ConsentType) 0=not given, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
   * **Granted**: date consent granted (date)
   * **Revoked**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
+  * **FpdId**: reference to feature processing details (Foreign key to FPD record)
+  * **RpdId**: reference to user who has granted access (Foreign key to RPD record)
 
 ### Role X Processing  (RXP) Table 
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 The RPX Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail records (FPD) and user role definition records (URD). One process can have multiple roles and one role can have multiple processes.
   * **Id** : primary key 
+  * **ProcFlags**: processing for role 0000=optional, 0001=mandatory (int in PDF)
   * **FdpId**: reference to feature processing details (Foreign key to FPD record)
   * **UrdId**: reference to role (Foreign key to URD record)
-  * **ProcFlags**: processing for role 0000=optional, 0001=mandatory (int in PDF)
 
 ### Data X Processing  (DXP) Table
 * see [Note 5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
  
 The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and builds links between feature processing detail (FDP) records and Personal Data Schema (PDS) records (PDS). One process can have multiple data records and one data record can have multiple process records.
   * **Id** : primary key 
+  * **ProcFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
   * **FdpId**: reference to feature processing details (Foreign key to FPD record)  
   * **PdsId**: reference to personal data schema (Foreign key to PDS record)
-  * **ProcFlags**: 0000=no restrictions, 0001=user may restrict processing (int in PDF)
 
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
-  * **ID**: (GUID)
+  * **Id**: primary key
+  * **FullName**: Users name (string)  
+  * **ChildFlag**: 0001=user < 16 years old, else 0 (int in PDF)
+  * **StopComms**: 1=stop sending all communications to user (int in PDF)
+  * **RestrictProc**: 1=restricting processing for this user - see note 4 (int in PDF)
+  * **LoginCount**: number of logins since last update - see Standard GDPR fields
+  * **LastLogin**: date of the user's last login
+  * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
   * **UpdateFlag:** 00000=no update needed, xxxx1=update data retention, xxx1x=accept new T&C, xx1xx=accept PDS change, 
 x1xxx=accept FPD or EDT change, 1xxxx=other notification (int in PDF)
   * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
-  * **FirstName**: Users first name (string)
-  * **LastName**: Users first name (string)
-  * **ChildFlag**: 1=user < 16 years old, else 0 (int in PDF)
-  * **StopComms**: 1=stop sending all communications to user (int in PDF)
-  * **RestrictProc**: 1=restricting processing for this user - see note 4 (int in PDF)
-  * **LastLogin**: date of the user's last login
-  * **LoginCount**: number of logins since last update - see Standard GDPR fields
-  * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
   * **UrdId**: reference to user's role(s) (foreign key to URD record)
+  * **UserId**: reference to user record (foreign key to AspNetUsers record or similar)
   * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
  
 ### General Personal Data (GPD) Tables
