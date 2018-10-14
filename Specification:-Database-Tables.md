@@ -62,15 +62,15 @@ The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 ### Website Terms (WST) Table
 The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding to their roles.
   * **Id**: primary key 
-  * **Created**: date T&C created (date)
   * **Title**: Title of terms and conditions - e.g. Terms and Conditions for a Standard User (string)
   * **Description**: purpose and summary of services (long string)
-  * **UrdId**: reference to the role associated with these terms and conditions (foreign key to URD table)
-  * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
+  * **Created**: date T&C created (date)
   * **Published**: date T&C published (date)
   * **Updated**: date these T&C were updated - 1/1/1970 if first T&C, or date previous record was updated (date)
+  * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
   * **Link**: link to HTML containing the terms and conditions (URL)
   * **Hash**: hash value of HTML (int)
+  * **UrdId**: reference to the role associated with these terms and conditions (foreign key to URD table)
 
 For records with matching UrdID values there can only be one record where Published is later than Updated 
 
