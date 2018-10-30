@@ -11,43 +11,43 @@ GDPR Compliance is facilitated by designing the database with the following tabl
 
 The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and records the fields in the database schema which contain personal data.
   * **Id**: primary key 
-  * **TableName**: name of the table containing the field (string)
-  * **FieldName**: name of the field  (string)
+  * **TableName**: name of the table containing the field (128 char string)
+  * **FieldName**: name of the field  (128 char string)
   * **Status:** 0=field or table not implemented, 10=published to production (int in PDF)
   * **UserUpdateFlag:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
-  * ****DisplayName**: name of the schema field as described to the user (unique string)**
-  * **Description**: description of the schema field (string)
+  * **DisplayName**: name of the schema field as described to the user (unique short string)
+  * **Description**: description of the schema field (long string)
   * **Sources**: possible sources of the data (string, semi-colon delimited)
-  * **StorageProtection**: details about encryption, pseudonymisation, security, backups, restore, etc (string, URL)
-  * **StorageArchiving**: details about archiving of the data (string, URL)
+  * **StorageProtection**: URL for details about encryption, pseudonymisation, security, backups, etc (long string)
+  * **StorageArchiving**: URL for details about archiving of the data (long string)
   * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
-  * **StorageJustification**: justification for Storage Duration (string)
-  * **Created**: date record was created - records cannot be edited or deleted (UTC)
-  * **DataTypeId**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
-  * **DataCategoryId**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
+  * **StorageJustification**: justification for Storage Duration (long string)
+  * **Created**: date record was created - records cannot be edited or deleted (UTC date)
+  * **DtdId**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
+  * **DcdId**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
   
 ### User Role Definition (URD) Table
 * see [Note 2](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
 
 The URD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and describes the various roles for users. 
   * **Id**: primary key
-  * **Name**: name as displayed to user (string)
+  * **Name**: name as displayed to user (unique short string)
   * **RoleCode**: users can elect to change roles with the same code (int in PDF)
   * **Status:** 0=role not implemented, 10=published to production (int in PDF)
-  * **Purpose**: objective of the role (string)
+  * **Purpose**: objective of the role (long string)
   * **Description**: capabilities and responsibilities of the role (long string)
 
 ### Data Type Details (DTD) Table
 The DTD table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about data types used to store personal data (integers, strings, etc)
   * **Id**: (aka Code) specific value as used in other tables (int, primary key)
-  * **DisplayName**: name of type as displayed to users (string)
-  * **Details**: information about the data type (string)
+  * **DisplayName**: name of type as displayed to users (short string)
+  * **Details**: information about the data type (long string)
 
 ### Data Category Details (DCD) Table
 The DTD table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about types of personal data; basic, confidential, special, etc
   * **Id**: (aka Code) specific value as used in other tables (primary key)
-  * **DisplayName**: name of type as displayed to users (string)
-  * **Details**: information about the data type including use of encryption, Pseudonymisation, (string)
+  * **DisplayName**: name of type as displayed to users (short string)
+  * **Details**: information about the data type including use of encryption, Pseudonymisation, (long string)
 
 ### Personal Data Flags (PDF) Table
 The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and contains information about integer flags used in fields of other tables 
@@ -61,17 +61,14 @@ The PDF table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 ### Website Terms (WST) Table
 The WST table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages) and provides version control for the website terms and conditions. It also supports different users having different terms and conditions with corresponding to their roles.
   * **Id**: primary key 
-  * **Title**: Title of terms and conditions - e.g. Terms and Conditions for a Standard User (string)
+  * **Title**: Title of terms and conditions - e.g. Terms and Conditions for a Standard User (medium string)
   * **Description**: purpose and summary of services (long string)
-  * **Created**: date T&C created (date)
-  * **Published**: date T&C published (date)
-  * **Updated**: date these T&C were updated - 1/1/1970 if first T&C, or date previous record was updated (date)
+  * **Created**: date T&C created (UTC date)
+  * **Published**: date T&C published - null if not published (UTC date)
+  * **Updated**: date these T&C were updated - null if first T&C, or date next record was created (UTC date)
   * **Status:** 0=terms not implemented, 10=published to production (int in PDF)
-  * **Link**: link to HTML containing the terms and conditions (URL)
-  * **Hash**: hash value of HTML (int)
-  * **UrdId**: reference to the role associated with these terms and conditions (foreign key to URD table)
-
-For records with matching UrdID values there can only be one record where Published is later than Updated 
+  * **Link**: URL for the actual terms and conditions (long string)
+  * **Hash**: hash value of document referenced by Link (int)
 
 ### User Terms Acceptance (UTA) Table
 * see [Note 9](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -79,15 +76,15 @@ For records with matching UrdID values there can only be one record where Publis
 The UTA Tables contains records created upon user [registration](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) and acceptance of Terms and Conditions. One user can grant consent to multiple T&C and one T&C can have multiple user consents, but a user can only have one T&C where Accepted is later than revoked.
  
   * **Id**: primary key
-  * **Accepted**: date accepted by user (date)
-  * **Revoked**: date revoked - 1/1/1970 means not revoked, other dates relate to revocation of a previous UTA (date)
+  * **Accepted**: date accepted by user (UTC date)
+  * **Revoked**: date revoked - null means not revoked, other dates relate to revocation of a previous UTA (UTC date)
   * **RpdId**: reference to user (Foreign key to RPD record)
   * **WstId**: reference to terms and conditions (Foreign key to WST)
 
 ### Feature Processing Details (FPD) Table
 The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Admin-Pages) and contains information about features concerned with the processing of personal data.
   * **Id** : primary key 
-  * **Name**: name of the feature (string)
+  * **Name**: name of the feature (short string)
   * **ProcessingBasis**: Legal basis of processing the associated records in the DXP table with foreign keys to this record. (long string)
   * **ProcessingPurpose**: information about the processing performed by the feature. How are associated PDS records processed? Why are they needed? (long string)
   * **ConsentRefusal**: Implications of refusing to give consent (long string)
@@ -98,12 +95,18 @@ The FPD Table is managed by the [Admin](https://github.com/wpqs/GDPR-Samples/wik
 ### External Data Transfer (EDT) Table
 
   * **Id** : primary key 
-  * **Name**: Name of party receiving data, if external transfer set (string)
-  * **Address**: Address of party receiving data, if external transfer set (string)
-  * **Country**: Country code of party receiving data, if external transfer set (string)
+  * **Name**: Name of party receiving data, if external transfer set (medium string)
+  * **Address**: Address of party receiving data, if external transfer set (long string)
+  * **Country**: Country code of party receiving data, if external transfer set (short string)
   * **Details**: Details including justification and safeguards if export outside EU  (long string)
   * **TransferFlag:** xxx0=import, xxx1=export, xx0x=in EU, xx1x=outside EU (int in PDF) 
   * **FpdId**: reference to feature processing details (Foreign key to FPD record)
+
+### Website Terms X Role  (WXR) Table 
+The WXR Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Data-Controller-Pages). It allows one website terms record to apply to multiple roles and one role can have multiple website terms. However, one role can only have one website terms where Published is later than Updated. 
+  * **Id** : primary key 
+  * **UrdId**: reference to role (Foreign key to URD record)
+  * **WstId**: reference to website terms (Foreign key to WST record)
 
 ### Consent X Processing  (CXP) Table 
 * see [Note 7, 8](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
@@ -112,8 +115,8 @@ The CXD Table is managed by [Account Setting](https://github.com/wpqs/GDPR-Sampl
 
   * **Id** : primary key
   * **ConsentCode**: (aka ConsentType) 0=not given, 1=explicit, 2=implied by contract, 3=implied by statute, 4=implied by obligation, 5=implied by use, (int in PDF)
-  * **Granted**: date consent granted (date)
-  * **Revoked**: date consent revoked; 1/1/1970 if never revoked, or date consent previously revoked if being regranted (date)
+  * **Granted**: date consent granted (UTC date)
+  * **Revoked**: date consent revoked; null if never revoked, or date consent revoked  (UTC date)
   * **FpdId**: reference to feature processing details (Foreign key to FPD record)
   * **RpdId**: reference to user who has granted access (Foreign key to RPD record)
 
@@ -138,16 +141,17 @@ The DXP Table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
 ### Registration Personal Data (RPD) Table 
 The RPD table contains the record automatically created when a user [registers](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Registration) with the website.
   * **Id**: primary key
-  * **FullName**: Users name (string)  
+  * **FullName**: Users name (long string)  
+  * **Email**: Users email address (unique 256 char string)  
   * **ChildFlag**: 0001=user < 16 years old, else 0 (int in PDF)
   * **StopComms**: 1=stop sending all communications to user (int in PDF)
   * **RestrictProc**: 1=restricting processing for this user - see note 4 (int in PDF)
-  * **LoginCount**: number of logins since last update - see Standard GDPR fields
-  * **LastLogin**: date of the user's last login
-  * **AccountDeleted**: date the user deleted his/her account - account is active if > 01/01/1970
+  * **LoginCount**: number of logins since last update (int) - see Standard GDPR fields
+  * **LastLogin**: date of the user's last login (UTC date)
+  * **AccountDeleted**: date the user deleted his/her account - account is active if not null
   * **UpdateFlag:** 00000=no update needed, xxxx1=update data retention, xxx1x=accept new T&C, xx1xx=accept PDS change, 
 x1xxx=accept FPD or EDT change, 1xxxx=other notification (int in PDF)
-  * **NotificationURL:** content of notification to be displayed in Notification Page (URL)
+  * **NotificationURL:** URL for content of notification to be displayed in Notification Page (long string)
   * **UrdId**: reference to user's role(s) (foreign key to URD record)
   * **UserId**: reference to user record (foreign key to AspNetUsers record or similar)
   * **[Standard GDPR Fields](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#standard-gdpr-fields)**: - see below
@@ -190,7 +194,7 @@ The following fields need to be included in any table holding personal data. Sch
 6. A table is defined as either GDP or SPD depending upon the type of personal data it contains. The addition of personal data to a table may require the addition of the Standard GDPR fields defined above if it wasn't previously GDP or SPD.
 7. Personal data is initially stored using a certain feature process, so a CXP record is created for the User (CXP.RpdId) and process (CXP.FpdID) with CXP.ConsentType = FPD.ConsentType.  A user who subsequently elects to allow a feature process that shares a collection of personal data publicly (or with some sort of group) would create a further CXP record, so the collection of data is defined by a set of DXP records linking FdpID to PdsID with the roles allowed access defined by a set of RXP records linking FdpID to UrdID.
 8. The consent granted and revoked for a particular feature is recorded in a list of CXP records with the same CXP.RpdId and CXP.FpdId such that a new CXP record is created whenever consent is granted. The current CXP record is the one with the most recent grant date which is later than the revoked date. 
-9. User acceptance or revocation of particular Terms & Conditions is recorded in a list of UTA records with the same UTA.RpdID such that a new UTA record is created whenever T&C are accepted with UTA.Revoked being either 1/1/1970 or date the previous UTA was revoked. The current UTA record is the one with the most acceptance grant date which is later than the revoked date. 
+9. User acceptance or revocation of particular Terms & Conditions is recorded in a list of UTA records with the same UTA.RpdID such that a new UTA record is created whenever T&C are accepted. The UTA table can only have one record for a given user (RpdId) with Revoked set as NULL; this is the terms & conditions that currently apply to the user. 
 
 # Reference Implementations
 
