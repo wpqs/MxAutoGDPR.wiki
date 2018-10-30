@@ -89,13 +89,13 @@ The Data Controller may or may not [notify](https://github.com/wpqs/GDPR-Samples
 
 # Reference Implementations
 
-- WISA Core 2.0 MVC
-  - [Integration of Data Controller Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Website-Control-Page-for-WISA-Core-2.0)
-  - [Integration of Data Controller Email Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Email-Notification-Page-for-WISA-Core-2.0)
-  - [Integration of Data Controller PDS Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDS-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller DTD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DTD-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller DCD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DCD-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller PDF Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDF-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller WST Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-WST-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller RXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-RXP-Pages-for-WISA-Core-2.0)
-  - [Integration of Data Controller DXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DXP-Pages-for-WISA-Core-2.0)
+- WISA Core 2.1 MVC
+  - [Integration of Data Controller Website Control Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Website-Control-Page-for-WISA-Core-2.1)
+  - [Integration of Data Controller Email Notification Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-Email-Notification-Page-for-WISA-Core-2.1)
+  - [Integration of Data Controller PDS Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDS-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller DTD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DTD-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller DCD Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DCD-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller PDF Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-PDF-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller WST Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-WST-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller RXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-RXP-Pages-for-WISA-Core-2.1)
+  - [Integration of Data Controller DXP Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Data-Controller-DXP-Pages-for-WISA-Core-2.1)
