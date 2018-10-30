@@ -15,15 +15,14 @@ The PDS table is managed by the [Data Controller](https://github.com/wpqs/GDPR-S
   * **FieldName**: name of the field  (string)
   * **Status:** 0=field or table not implemented, 10=published to production (int in PDF)
   * **UserUpdateFlag:** 0000=user cannot alter, 0001=user can edit, 0010=user can delete record (int in PDF) 
-  * **DisplayName**: name of the schema field as described to the user (unique string)
+  * ****DisplayName**: name of the schema field as described to the user (unique string)**
   * **Description**: description of the schema field (string)
   * **Sources**: possible sources of the data (string, semi-colon delimited)
-  * **StorageProtection**: details about encryption, pseudonymisation, security, backups, restore, etc (URL)
-  * **StorageArchiving**: details about archiving of the data (URL)
+  * **StorageProtection**: details about encryption, pseudonymisation, security, backups, restore, etc (string, URL)
+  * **StorageArchiving**: details about archiving of the data (string, URL)
   * **StorageDuration**: how long the information will be stored, frequency of Update/Delete in months (int)
   * **StorageJustification**: justification for Storage Duration (string)
-  * **Created**: date record was created - records cannot be edited or deleted
-  * **CreatorId:** person who created the record - i.e. Data Controller (Foreign key to RPD record)
+  * **Created**: date record was created - records cannot be edited or deleted (UTC)
   * **DataTypeId**: reference to data type of the schema field; integer, string, date, etc (Foreign key to DTD record)
   * **DataCategoryId**: reference to type of personal data; basic, confidential, special, etc (Foreign key to DCD record)
   
