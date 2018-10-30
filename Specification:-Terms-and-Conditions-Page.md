@@ -107,8 +107,8 @@ else
 # Reference Implementations
 
 - Template Terms and Conditions
-- WISA Core 2.0 MVC
-  - [Integration of Categories of Personal Data - DCD](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Categories-of-Personal-Data-for-WISA-Core-2.0)
-  - [Integration of List of User Roles - URD](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-List-of-User-Roles-for-WISA-Core-2.0)
-  - [Integration of List of Personal Data Items - PDS](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-List-of-Personal-Data-Item-for-WISA-Core-2.0)
+- WISA Core 2.1 MVC
+  - [Integration of Categories of Personal Data - DCD](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Categories-of-Personal-Data-for-WISA-Core-2.1)
+  - [Integration of List of User Roles - URD](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-List-of-User-Roles-for-WISA-Core-2.1)
+  - [Integration of List of Personal Data Items - PDS](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-List-of-Personal-Data-Item-for-WISA-Core-2.1)
 
