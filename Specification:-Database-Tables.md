@@ -199,7 +199,7 @@ The following fields need to be included in any table holding personal data. Sch
 
 # Reference Implementations
 
-* [WISA Core 2.0 MVC - Integration of Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Database-Tables-for-WISA-Core-2.0)
+* [WISA Core 2.1 MVC - Integration of Database Tables](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Database-Tables-for-WISA-Core-2.1)
 
 
 
