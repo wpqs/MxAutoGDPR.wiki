@@ -68,4 +68,4 @@ Upon completion the Admin will inform the Data Controller that 'Go Live' process
  
 # Reference Implementations
 
-- [ WISA Core 2.0 MVC Integration of Admin Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Admin-Pages-for-WISA-Core-2.0)
+- [ WISA Core 2.1 MVC Integration of Admin Pages](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Admin-Pages-for-WISA-Core-2.1)
