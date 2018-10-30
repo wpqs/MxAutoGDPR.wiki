@@ -7,7 +7,7 @@ Create database tables so your website can implement features to automate its GD
 
 GDPR Compliance is facilitated by designing the database with the following tables (v1.0):
 
-![Sample GDPR Database Diagram](https://github.com/wpqs/GDPR-Samples/blob/master/Docs/GdprTables.pdf)
+[Sample GDPR Database Diagram](https://github.com/wpqs/GDPR-Samples/blob/master/Docs/GdprTables.pdf)
 
 ### Personal Data Schema (PDS) Table
 * see [Notes 1,2,3,5](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Database-Tables#notes)
