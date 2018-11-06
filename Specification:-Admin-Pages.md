@@ -25,6 +25,7 @@ A number of predefined roles are automatically created for the website:
 - **standard:** a user who is not concerned with website management
 - **system:** This role is just a placeholder for internal system processing - i.e. processing that is not initiated by a user.
 - **guest:** someone who visits the website, but has not logged-in. This role is just a placeholder as users who are not logged-in do not have a role.
+- **ghost:** someone who has deleted their account. This role is just a placeholder as users whose account is deleted do not have access to the webiste.
 
 ### Creating new roles
 
