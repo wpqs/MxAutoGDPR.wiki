@@ -1,4 +1,4 @@
-# Welcome to GDPR-Samples
+# Welcome to AutoGDPR
 
 The European Union (EU) [General Data Protection Regulations](https://gdpr-info.eu) (GDPR) apply to almost everyone developing or operating a website used by people in the EU. If you are selling good or services from such a website then these regulations apply even if you're not located in the EU. The fines for flouting the regulations can be 
 substantial; 10 Million EUR, or 2% of total worldwide turnover.
