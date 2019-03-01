@@ -1,4 +1,6 @@
-## [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+## EU Directive on privacy and electronic communications
+
+- [2002/58/EC 12 July 2002 EU Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 
 _Note: In addition to concerns about Cookies this directive also covers communication services such as Voice over IP (VoIP) and addresses matters such as storage of communication data (emails, SMS, etc), security, confidentiality, billing, location data, traffic data, broadcasting (video-on-demand), direct marketing, caller identification, call forwarding, nuisance calls and interception of communications. These elements of the directive are not considered here._
 
@@ -22,7 +24,9 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 * (2) Where consent of the users or subscribers has been obtained for the processing of location data other than traffic data, the user or subscriber must continue to have the possibility, using a simple means and free of charge, of temporarily refusing the processing of such data for each connection to the network or for each transmission of a communication.
 
-## [2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
+## [2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC 
+
+- [2009/136/EC Directive 25 Nov 2009 Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
 
 ### Article 5(3) shall be replaced by the following:
 
