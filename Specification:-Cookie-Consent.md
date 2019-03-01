@@ -1,7 +1,7 @@
 # What is required
 - Source: [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 
-In addition to concerns about Cookies this directive also covers communication services such as Voice over IP (VoIP) and addresses matters such as storage of communication data (emails, SMS, etc), security, confidentiality, billing, location data, traffic data, broadcasting (video-on-demand), direct marketing, caller identification, call forwarding, nuisance calls and interception of communications. These elements of the directive are not considered here.
+_Note: In addition to concerns about Cookies this directive also covers communication services such as Voice over IP (VoIP) and addresses matters such as storage of communication data (emails, SMS, etc), security, confidentiality, billing, location data, traffic data, broadcasting (video-on-demand), direct marketing, caller identification, call forwarding, nuisance calls and interception of communications. These elements of the directive are not considered here._
 
 ### Preamble
 
