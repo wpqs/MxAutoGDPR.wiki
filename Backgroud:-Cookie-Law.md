@@ -78,4 +78,20 @@ The gist of ICO Guidance is stated as:
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals."
 
+Other points made by the guidance include:
+
+*  Wherever possible the setting of cookies should be delayed until users have had the opportunity to understand what cookies are being used and make their choice. 
+
+* Implied consent is certainly a valid form of consent...For implied consent to work there has to be some action taken by the consenting individual from which their consent can be inferred. This might for example be visiting a website, moving from one page to another or clicking on a particular button. The key point, however, is that when taking this action the individual has to have a reasonable understanding that by doing so they are agreeing to cookies being set. 
+
+* Implied consent cannot just be information provided to the user but only as part of a privacy notice that is hard to find, difficult to understand or rarely read. The user is not informed so in the context of the Regulations, this is not valid consent. You cannot assume that all users will have sufficient knowledge to justify setting cookies on the basis of inferred consent simply because they requested the content or searched for the website.
+
+* You must ensure that clear and relevant information is readily available to users explaining what is likely to happen while the user is accessing the site and what choices the user has in terms of controlling what happens.  An example might be that the user is given a clear and unavoidable notice that cookies will be used and on that basis decides to click through and continue to use the site.
+
+* The more it becomes second nature for users to appreciate that on most sites they visit certain things are more likely than not going to happen then the more it will become acceptable for their actions – setting their browser up in a particular way, using the site in a particular way – to be interpreted as an indication that they understand what is happening and, by extension, that they consent to cookies.
+
+
+
+
+
 
