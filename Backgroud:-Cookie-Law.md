@@ -64,7 +64,7 @@ _Note: Implements the more general requirement of EU Directive 2009/136/EC for a
 
 ## UK Information Commissioner's Office Guidance about Cookies
 
-- [UK ICO Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) states:
+- The UK ICO provides guidance in terms of [Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) which states:
 
 "The rules on cookies are in PECR regulation 6. The basic rule is that you must:
 
