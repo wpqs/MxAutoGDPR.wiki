@@ -1,3 +1,5 @@
+## EU Directive
+
 - Source: [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 
 _Note: In addition to concerns about Cookies this directive also covers communication services such as Voice over IP (VoIP) and addresses matters such as storage of communication data (emails, SMS, etc), security, confidentiality, billing, location data, traffic data, broadcasting (video-on-demand), direct marketing, caller identification, call forwarding, nuisance calls and interception of communications. These elements of the directive are not considered here._
@@ -21,3 +23,18 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 ### Article 9 - Location data other than traffic data
 
 * (2) Where consent of the users or subscribers has been obtained for the processing of location data other than traffic data, the user or subscriber must continue to have the possibility, using a simple means and free of charge, of temporarily refusing the processing of such data for each connection to the network or for each transmission of a communication.
+
+## Implementation of Directive 2002/58/EC into English law
+
+- [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made)
+
+### (6) Confidentiality of Communications
+
+* (1) Subject to paragraph (4), a person shall not use an electronic communications network to store information, or to gain access to information stored, in the terminal equipment of a subscriber or user unless the requirements of paragraph (2) are met. 
+* (2) The requirements are that the subscriber or user of that terminal equipment— (a) is provided with clear and comprehensive information about the purposes of the storage of, or access to, that information; and (b) is given the opportunity to refuse the storage of or access to that information. 
+* (3) Where an electronic communications network is used by the same person to store or access information in the terminal equipment of a subscriber or user on more than one occasion, it is sufficient for the purposes of this regulation that the requirements of paragraph (2) are met in respect of the initial use.  (4) Paragraph (1) shall not apply to the technical storage of, or access to, information— (a) for the sole purpose of carrying out or facilitating the transmission of a communication over an electronic communications network; or (b) where such storage or access is strictly necessary for the provision of an information society service requested by the subscriber or user. 
+
+### EXPLANATORY NOTE 
+
+Regulation 6 provides that an electronic communications network may not be used to store or gain access to information in the terminal equipment of a subscriber or user (“user” is defined as “any individual using a public electronic communications service”) unless the subscriber or user is provided with certain information and is given the opportunity to refuse the storage of or access to the information in his terminal equipment.  
+
