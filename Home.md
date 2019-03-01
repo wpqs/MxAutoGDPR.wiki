@@ -114,6 +114,14 @@ Website features that help demonstrate compliance with GDPR and other regulation
        - Proposed change in purposes for which the personal data was collected or way it is processed
        - Notification of a Data Breach
 
+## Key Cookie Requirements
+
+- [Background: Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law)
+
+## Implementation of GDPR Requirements
+
+
+
 ## Sources of information 
 
 ### About GDPR
@@ -125,7 +133,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
 - [Slave to the Algorithm? Why a 'Right to an Explanation' Is Probably Not the Remedy You Are Looking For](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2972855)
 
 ### Regulations related to GDPR
-#### Cookies
+#### Cookies 
 - [EU Directive on privaty and electronic communications (EU Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 - [EU Internet Handbook - Cookies](http://ec.europa.eu/ipg/basics/legal/cookies/index_en.htm) information about Cookies and advice about implementation including sample Javascript to display an appropriate banner.
 - [UK The Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) implementation of EU Directive on privaty and electronic communications into English law. 
