@@ -28,11 +28,11 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 - [2009/136/EC Directive 25 Nov 2009 Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
 
+_NOTE: Originally article 5(3) referred to the 'use of electronic communication networks to store information or to gain access to information stores in the terminal equipment of a subscriber'. It was concerned with providing users with information about the purposes of any processing of this information and gave the right to refuse such processing. The amended article 5(3) removes reference to the 'use of electronic communication networks' and the 'processing of information' together with the associated 'right of refusal' replacing it with a more general requirement for a user to give her or her consent about storing or accessing information on the terminal equipment of a subscriber._
+
 ### Article 5(3) shall be replaced by the following:
 
 Member States shall ensure that the storing of information, or the gaining of access to information already stored, in the terminal equipment of a subscriber or user is only allowed on condition that the subscriber or user concerned has given his or her consent, having been provided with clear and comprehensive information, in accordance with Directive 95/46/EC, inter alia, about the purposes of the processing. This shall not prevent any technical storage or access for the sole purpose of carrying out the transmission of a communication over an electronic communications network, or as strictly necessary in order for the provider of an information society service explicitly requested by the subscriber or user to provide the service.
-
-_NOTE: Originally article 5(3) referred to the 'use of electronic communication networks to store information or to gain access to information stores in the terminal equipment of a subscriber'. It was concerned with providing users with information about the purposes of any processing of this information and gave the right to refuse such processing. The amended article 5(3) removes reference to the 'use of electronic communication networks' and the 'processing of information' together with the associated 'right of refusal' replacing it with a more general requirement for a user to give her or her consent about storing or accessing information on the terminal equipment of a subscriber._
 
 ## Implementation of Directive 2002/58/EC into English law
 
