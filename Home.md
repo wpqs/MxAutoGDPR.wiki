@@ -116,11 +116,11 @@ Website features that help demonstrate compliance with GDPR and other regulation
 
 ## Key Cookie Requirements
 
-- [Background: Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law)
-- [Specification: Cookie Consent](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Consent)
+- [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law)
 
 ## Implementation of Cookie Requirements
 
+- [Cookie Consent](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Consent)
 
 
 ## Sources of information 
