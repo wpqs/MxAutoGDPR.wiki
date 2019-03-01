@@ -66,7 +66,7 @@ _Note: Implements the more general requirement of EU Directive 2009/136/EC for a
 
 - The UK ICO provides guidance in terms of [Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) 
 
-_Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf)  However, PECR applies to all data stored on a user's computer not just personal data. Therefore it could be argued that rules about Cookies containing non-personal data are different than those containing personal data. Certainly GDPR is much more specific about the need to obtain 'informed' consent which justifies the need to explain what cookies are doing and why. In other areas too the ICO guidance seems to go much further than the law as stated in PECR legislation. _ 
+_ Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf)  However, PECR applies to all data stored on a user's computer not just personal data. Therefore it could be argued that rules about Cookies containing non-personal data are different than those containing personal data. Certainly GDPR is much more specific about the need to obtain 'informed' consent which justifies the need to explain what cookies are doing and why. In other areas too the ICO guidance seems to go much further than the law as stated in PECR legislation. _ 
 
 The gist of ICO Guidance is stated as:
 
