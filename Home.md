@@ -1,4 +1,4 @@
-# Welcome to AutoGDPR
+# Welcome to MxAutoGDPR
 
 The European Union (EU) [General Data Protection Regulations](https://gdpr-info.eu) (GDPR) apply to almost everyone developing or operating a website used by people in the EU. If you are selling good or services from such a website then these regulations apply even if you're not located in the EU. The fines for flouting the regulations can be 
 substantial; 10 Million EUR, or 2% of total worldwide turnover.
@@ -118,7 +118,7 @@ Website features that help demonstrate compliance with GDPR and other regulation
 
 - [Background: Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law)
 
-## Implementation of GDPR Requirements
+## Implementation of Cookie Requirements
 
 
 
