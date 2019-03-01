@@ -64,9 +64,11 @@ _Note: Implements the more general requirement of EU Directive 2009/136/EC for a
 
 ## UK Information Commissioner's Office Guidance about Cookies
 
-- The UK ICO provides guidance in terms of [Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) which states:
+- The UK ICO provides guidance in terms of [Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) 
 
-Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by the UK 
+_Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf)  However, PECR applies to all data stored on a user's computer not just personal data. Therefore it could be argued that rules about Cookies containing non-personal data are different than those containing personal data. Certainly GDPR is much more specific about the need to obtain 'informed' consent which justifies the need to explain what cookies are doing and why. In other areas too the ICO guidance seems to go much further than the law as stated in PECR legislation. _ 
+
+The gist of ICO Guidance is stated as:
 
 "The rules on cookies are in PECR regulation 6. The basic rule is that you must:
 
@@ -76,4 +78,4 @@ Note: ICO guidance is simply the regulator's interpretation of the PECR law as a
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals."
 
-"Although this guide focuses on cookies, regulation 6 actually applies to anyone who stores information on a user’s device or gains access to information on a user’s device, in either case by any method. This means the same rules apply to any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) – and can also cover other types of technology, including apps on smartphones, tablets, smart TVs or other devices. These rules also outlaw spyware or any similar covert surveillance software that downloads to a user’s device and tracks their activities without their knowledge."
+
