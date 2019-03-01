@@ -90,7 +90,7 @@ Other points made by the guidance include:
 
 * The more it becomes second nature for users to appreciate that on most sites they visit certain things are more likely than not going to happen then the more it will become acceptable for their actions – setting their browser up in a particular way, using the site in a particular way – to be interpreted as an indication that they understand what is happening and, by extension, that they consent to cookies.
 
-
+The guidance contains a number exceptions:
 
 
 
