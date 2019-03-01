@@ -28,6 +28,8 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 - [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made)
 
+Note: The Privacy and Electronic Communications Regulations (PECR) does not specifically mention cookies, but cover the above parts of EU Directive 2002/58/EC in terms of confidentiality of communications and an explanatory note.
+
 ### (6) Confidentiality of Communications
 
 * (1) Subject to paragraph (4), a person shall not use an electronic communications network to store information, or to gain access to information stored, in the terminal equipment of a subscriber or user unless the requirements of paragraph (2) are met. 
@@ -38,3 +40,16 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 Regulation 6 provides that an electronic communications network may not be used to store or gain access to information in the terminal equipment of a subscriber or user (“user” is defined as “any individual using a public electronic communications service”) unless the subscriber or user is provided with certain information and is given the opportunity to refuse the storage of or access to the information in his terminal equipment.  
 
+## UK Information Commissioner's Office Guidance about Cookies
+
+- [UK ICO Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) states:
+
+"The rules on cookies are in PECR regulation 6. The basic rule is that you must:
+
+* tell people the cookies are there;
+* explain what the cookies are doing and why; and
+* get the person’s consent to store a cookie on their device.
+
+As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals.
+
+"Although this guide focuses on cookies, regulation 6 actually applies to anyone who stores information on a user’s device or gains access to information on a user’s device, in either case by any method. This means the same rules apply to any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) – and can also cover other types of technology, including apps on smartphones, tablets, smart TVs or other devices. These rules also outlaw spyware or any similar covert surveillance software that downloads to a user’s device and tracks their activities without their knowledge."
