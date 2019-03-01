@@ -1,6 +1,4 @@
-## EU Directive
-
-- Source: [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+## EU Directive [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
 
 _Note: In addition to concerns about Cookies this directive also covers communication services such as Voice over IP (VoIP) and addresses matters such as storage of communication data (emails, SMS, etc), security, confidentiality, billing, location data, traffic data, broadcasting (video-on-demand), direct marketing, caller identification, call forwarding, nuisance calls and interception of communications. These elements of the directive are not considered here._
 
@@ -12,7 +10,7 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 * (47) Where the rights of the users and subscribers are not respected, national legislation should provide for judicial remedies. Penalties should be imposed on any person, whether governed by private or public law, who fails to comply with the national measures taken under this Directive.
 
-### Article 5 - Confidentiality of the communications
+### Article 5 - Confidentiality of the communications (updated by 2009/136/EC 25 Nov 2009 - see below) 
 
 * (3) Member States shall ensure that the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user is only allowed on condition that the subscriber or user concerned is provided with clear and comprehensive information in accordance with Directive 95/46/EC, inter alia about the purposes of the processing, and is offered the right to refuse such processing by the data controller. This shall not prevent any technical storage or access for the sole purpose of carrying out or facilitating the transmission of a communication over an electronic communications network, or as strictly necessary in order to provide an information society service explicitly requested by the subscriber or user.
 
@@ -23,6 +21,14 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 ### Article 9 - Location data other than traffic data
 
 * (2) Where consent of the users or subscribers has been obtained for the processing of location data other than traffic data, the user or subscriber must continue to have the possibility, using a simple means and free of charge, of temporarily refusing the processing of such data for each connection to the network or for each transmission of a communication.
+
+## EU Directive [2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
+
+* (5) Article 5(3) shall be replaced by the following:
+
+Member States shall ensure that the storing of information, or the gaining of access to information already stored, in the terminal equipment of a subscriber or user is only allowed on condition that the subscriber or user concerned has given his or her consent, having been provided with clear and comprehensive information, in accordance with Directive 95/46/EC, inter alia, about the purposes of the processing. This shall not prevent any technical storage or access for the sole purpose of carrying out the transmission of a communication over an electronic communications network, or as strictly necessary in order for the provider of an information society service explicitly requested by the subscriber or user to provide the service.
+
+_NOTE: Originally article 5(3) referred to the 'use of electronic communication networks to store information or to gain access to information stores in the terminal equipment of a subscriber'. It was concerned with providing users with information about the purposes of any processing of this information and gave the right to refuse such processing. The amended article 5(3) removes reference to the 'use of electronic communication networks' and the 'processing of information' together with the associated 'right of refusal' replacing it with a more general requirement for a user to give her or her consent about storing or accessing information on the terminal equipment of a subscriber._
 
 ## Implementation of Directive 2002/58/EC into English law
 
@@ -39,6 +45,11 @@ Note: The Privacy and Electronic Communications Regulations (PECR) does not spec
 ### EXPLANATORY NOTE 
 
 Regulation 6 provides that an electronic communications network may not be used to store or gain access to information in the terminal equipment of a subscriber or user (“user” is defined as “any individual using a public electronic communications service”) unless the subscriber or user is provided with certain information and is given the opportunity to refuse the storage of or access to the information in his terminal equipment.  
+
+## Implementation of Directive 2009/136/EC into English law
+
+- [Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) 
+
 
 ## UK Information Commissioner's Office Guidance about Cookies
 
