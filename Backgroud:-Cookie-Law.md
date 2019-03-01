@@ -38,7 +38,7 @@ Member States shall ensure that the storing of information, or the gaining of ac
 
 - [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made)
 
-Note: The Privacy and Electronic Communications Regulations (PECR) does not specifically mention cookies, but cover the above parts of EU Directive 2002/58/EC in terms of confidentiality of communications and an explanatory note.
+_Note: The Privacy and Electronic Communications Regulations (PECR) does not specifically mention cookies, but cover the above parts of EU Directive 2002/58/EC in terms of confidentiality of communications and an explanatory note._
 
 ### (6) Confidentiality of Communications
 
@@ -54,6 +54,13 @@ Regulation 6 provides that an electronic communications network may not be used 
 
 - [Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) 
 
+_Note: Implements the more general requirement of EU Directive 2009/136/EC for a user to give her or her consent about storing or accessing information on the terminal equipment of a subscriber_
+
+### (6) Confidentiality of Communications
+
+* In paragraph (1) for “use an electronic communications network to store information, or to”, substitute “store or”. (3) For paragraph (2)(b) substitute “(b) has given his or her consent”. 
+
+*After paragraph (3) insert— “(3A) For the purposes of paragraph (2), consent may be signified by a subscriber who amends or sets controls on the internet browser which the subscriber uses or by using another application or programme to signify consent.
 
 ## UK Information Commissioner's Office Guidance about Cookies
 
