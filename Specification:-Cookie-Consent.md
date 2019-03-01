@@ -1,4 +1,6 @@
 # What is required
+- Source: [2002/58/EC 12 July 2002 Directive on privacy and electronic communications](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+
 
 
 # How the requirements can be met
