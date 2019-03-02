@@ -8,7 +8,7 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 
 When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. 
 
-### Cookies containing personal information
+### Cookies containing non-personal information
 
 When Cookies are used to store non-personal information then the law regarding the nature of the consent is open to interpretation. Indeed, as the [ICO Guidance](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) acknowledges, the case for obtaining explicit consent diminishes as people become more accustomed and knowledgeable about the use of Cookies on most of the websites they visit. This is because users can be expected to know that visiting almost any website will result in information being stored on their computer as Cookies. 
 
