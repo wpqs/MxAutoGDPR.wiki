@@ -134,11 +134,12 @@ Website features that help demonstrate compliance with GDPR
 
 ### Regulations related to GDPR
 #### Cookies 
-- [EU Directive on privaty and electronic communications (EU Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
-- [EU Internet Handbook - Cookies](http://ec.europa.eu/ipg/basics/legal/cookies/index_en.htm) information about Cookies and advice about implementation including sample Javascript to display an appropriate banner.
+- [EU Directive 2002/58/EC on privaty and electronic communications (EU Cookie Law)](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0058:EN:HTML)
+- [EU Directive 2009/136/EC Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
 - [UK The Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) implementation of EU Directive on privaty and electronic communications (PECR) into English law. 
 - [UK The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) amendment to 2003 PECR
 - [Optanon Cookie Website](https://www.cookielaw.org/the-cookie-law/) provides a commercial service for the implementation of the EU Cookie Law on websites, but also gives much helpful information 
+- [EU Internet Handbook - Cookies](http://ec.europa.eu/ipg/basics/legal/cookies/index_en.htm) information about Cookies and advice about implementation including sample Javascript to display an appropriate banner.
 
 
 
