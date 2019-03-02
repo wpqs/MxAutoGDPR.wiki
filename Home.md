@@ -115,7 +115,7 @@ Website features that help demonstrate compliance with GDPR
 
 ## Key Cookie Requirements
 
-Essentially in the UK the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
+According to the UK Regulator (ICO) the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
 
 * tell people the cookies are there;
 * explain what the cookies are doing and why; and
@@ -123,7 +123,9 @@ Essentially in the UK the requirements for compliance with the - [Cookie Law](ht
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals.
 
-_Note: Article 5(3) of the [EU Directive 2009/136/EC Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136) as enacted into English Law by Article 6 of [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user. Therefore this regulation applies not just to cookies stored on computers, but also any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) and other types of devices including smartphones, tablets and smart TVs. It also provides protection for users against spyware or any other covert surveillance software being downloaded onto their device(s)  without their consent._
+_Note 1: Article 5(3) of the [EU Directive 2009/136/EC Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136) as enacted into English Law by Article 6 of [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user. Therefore this regulation applies not just to cookies stored on computers, but also any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) and other types of devices including smartphones, tablets and smart TVs. It also provides protection for users against spyware or any other covert surveillance software being downloaded onto their device(s)  without their consent._
+
+_Note 2: Other EU member states have similar legislation to the UK in respect of Article 5(3) of EU Directive 2009/136/EC._
 
 ## Implementation of Cookie Requirements
 
