@@ -66,9 +66,9 @@ _Note: Implements the more general requirement of EU Directive 2009/136/EC for a
 
 - The UK ICO publishes [Guide to PECR for Cookies and Similar Technologies](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) 
 
-_Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf)  However, PECR applies to all data stored on a user's computer not just personal data. Therefore it could be argued that rules about Cookies containing non-personal data are different than those containing personal data. Certainly GDPR is much more specific about the need to obtain 'informed' consent which justifies the need to explain what cookies are doing and why. In other areas too the ICO guidance seems to go much further than the law as stated in PECR legislation._
+_Note: ICO guidance is simply the regulator's interpretation of the PECR law as amended in 2011. It also takes account of GDPR as enacted by [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf)  However, PECR applies to all data stored on a user's computer not just personal data. Therefore it could be argued that rules about Cookies containing non-personal data are different than those containing personal data. Certainly GDPR is much more specific about the need to obtain 'informed' consent which justifies the need to explain what cookies are doing and why. In other areas too the ICO guidance seems to go further than the law as stated in PECR legislation._
 
-The gist of ICO Guidance is stated as:
+### Summary of ICO Guidance
 
 "The rules on cookies are in PECR regulation 6. The basic rule is that you must:
 
@@ -78,9 +78,9 @@ The gist of ICO Guidance is stated as:
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals."
 
-Other points made by the guidance include:
+### Implied Consent
 
-*  Wherever possible the setting of cookies should be delayed until users have had the opportunity to understand what cookies are being used and make their choice. 
+The guidance includes the follow statements about implied consent:
 
 * Implied consent is certainly a valid form of consent...For implied consent to work there has to be some action taken by the consenting individual from which their consent can be inferred. This might for example be visiting a website, moving from one page to another or clicking on a particular button. The key point, however, is that when taking this action the individual has to have a reasonable understanding that by doing so they are agreeing to cookies being set. 
 
@@ -90,8 +90,12 @@ Other points made by the guidance include:
 
 * The more it becomes second nature for users to appreciate that on most sites they visit certain things are more likely than not going to happen then the more it will become acceptable for their actions – setting their browser up in a particular way, using the site in a particular way – to be interpreted as an indication that they understand what is happening and, by extension, that they consent to cookies.
 
-The guidance contains a number exceptions:
+*  Wherever possible the setting of cookies should be delayed until users have had the opportunity to understand what cookies are being used and make their choice. 
 
+The guidance also contains a number exceptions about the need to provide information and obtain consent for cookies:
 
+* whose sole purpose of carrying out the transmission of a communication over an electronic communications network
 
+* that are strictly necessary for the provision of an 'information society service' requested by the subscriber or user. 
+ [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) define 'information society service'
 
