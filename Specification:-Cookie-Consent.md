@@ -1,7 +1,6 @@
 # What is required
 
-The law requires that  
-a person shall not store or gain access to information stored, in the terminal equipment of a subscriber or user unless the requirements of paragraph (2) are met.  
+Article 5(3) of the [EU Directive 2009/136/EC Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136) as enacted into English Law by Article 6 of [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user. It requires that a person shall not store or gain access to information stored, in the terminal equipment of a subscriber or user unless the requirements of paragraph (2) are met.  
 (2) The requirements are that the subscriber or user of that terminal equipment- 
 (a) is provided with clear and comprehensive information about the purposes of the storage of, or access to, that information; and  
 (b) has given his or her consent.  
