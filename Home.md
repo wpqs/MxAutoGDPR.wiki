@@ -139,7 +139,7 @@ Website features that help demonstrate compliance with Cookie requirements:
 
 ### About GDPR
 
-- [GDPR website](https://gdpr-info.eu) presenting the official Regulation (EU) 2016/679 (General Data Protection Regulation) in the current version of the OJ L 119, 04.05.2016; cor. OJ L 127, 23.5.2018. 
+-  The EU General Data Protection Regulations 2016/679 (currently version of the OJ L 119, 04.05.2016; cor. OJ L 127, 23.5.2018) are available from the [GDPR website](https://gdpr-info.eu). 
 - [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf) providing the implementation of GDPR in English law.
 - [Information Commissioner's Office(ICO) guide to GDPR](https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/). The ICO is the UK Supervisory Authority; the independent public authority established by a Member State pursuant to [GDPR Article 51](https://gdpr-info.eu/art-51-gdpr/)
 - [Guidelines on Automated Individual decision-making and Profiling](https://ec.europa.eu/newsroom/article29/item-detail.cfm?item_id=612053). The GDPR introduces new provisions to address the risks arising from profiling and automated decision-making, notably, but not limited to, privacy. The purpose of these guidelines is to clarify those provisions.
