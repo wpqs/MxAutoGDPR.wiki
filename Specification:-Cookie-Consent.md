@@ -8,7 +8,7 @@ When the information stored or accessed contains personal details then [General 
 
 Therefore unless the stored information contains personal details it could argued that consent is implicitly obtained from a user simply by him or her visiting the website. Furthermore the ICO guidance contains a number of exceptions to the requirement for a user to provide consent either explicitly or [implicitly](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#implied-consent). For example, it could be argued that a website that just stored a cookie in order allow the establishment of a session for a series of transactions with a given user was such an exception as its sole purpose is carrying out the transmission of a communication over an electronic communications network.
 
-_Note: Even if implicit consent is considered sufficient a website would still need to provide a readily accessible [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page).   _
+_ Note: Even if implicit consent is considered sufficient a website would still need to provide a readily accessible [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). _
 
 
 # How the requirements can be met
