@@ -115,12 +115,21 @@ Website features that help demonstrate compliance with GDPR
 
 ## Key Cookie Requirements
 
-- [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law)
+Essentially in the UK the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
+
+* tell people the cookies are there;
+* explain what the cookies are doing and why; and
+* get the person’s consent to store a cookie on their device.
+
+As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals
 
 ## Implementation of Cookie Requirements
 
-- [Cookie Consent](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Consent)
+Website features that help demonstrate compliance with Cookie requirements:
 
+- Notice and obtaining [Cookie Consent](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Consent)
+- Implementing [Cookie Information Page](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Information-Page)
+- Revoking Consent and [Cookie Management](https://github.com/wpqs/AutoGDPR/wiki/Specification:-Cookie-Management)
 
 ## Sources of information 
 
