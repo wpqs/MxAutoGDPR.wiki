@@ -4,10 +4,6 @@ EU Regulations ([Cookie law](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-
 
 _Note: In the UK the EU regulations in respect of Cookies has been enacted into law by Article 6 of the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6/made) as amended by [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made)_
 
-### Explicit Consent
-
-Cookie Consent Banner
-
 ### Cookies containing personal information
 
 When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. 
@@ -15,6 +11,10 @@ When the information stored or accessed contains personal details then [General 
 ### Cookies containing personal information
 
 When Cookies are used to store non-personal information then the law regarding the nature of the consent is open to interpretation. Indeed, as the [ICO Guidance](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) acknowledges, the case for obtaining explicit consent diminishes as people become more accustomed and knowledgeable about the use of Cookies on most of the websites they visit. This is because users can be expected to know that visiting almost any website will result in information being stored on their computer as Cookies. 
+
+### Explicit Consent
+
+Cookie Consent Banner
 
 ### Implicit Consent
 
