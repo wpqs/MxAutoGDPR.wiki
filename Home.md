@@ -115,6 +115,7 @@ Website features that help demonstrate compliance with GDPR
 
 ## Key Cookie Requirements
 
+Regulation 6 applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user
 Regulation 6 applies communication to information stored on a user’s device. Although typically thThis means the same rules apply to any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) – and can also cover other types of technology, including apps on smartphones, tablets, smart TVs or other devices. These rules also outlaw spyware or any similar covert surveillance software that downloads to a user’s device and tracks their activities without their knowledge."
 
 Essentially in the UK the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
