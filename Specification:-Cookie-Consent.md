@@ -20,7 +20,7 @@ Cookie Consent Banner
 
 Unless the stored information contains personal details it could argued that consent is implicitly obtained from a user simply by him or her visiting the website. Furthermore the ICO guidance contains a number of exceptions to the requirement for a user to provide consent either explicitly or [implicitly](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#implied-consent). For example, it could be argued that a website that just stored a cookie in order allow the establishment of a session for a series of transactions with a given user was such an exception as its sole purpose is carrying out the transmission of a communication over an electronic communications network.
 
-_Note: Even if implicit consent is considered sufficient a website would still need to provide a readily accessible [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page)._
+_Note: Even if implicit consent is considered sufficient a website would still need to provide a readily accessible [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). The prominence given to the existence of such a page also helps to build a case that people using website were aware that Cookies were being used and by continuing to use the website they have given implicit consent._
 
 # How the requirements can be met
 
