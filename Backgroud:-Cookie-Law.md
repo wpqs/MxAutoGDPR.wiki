@@ -72,9 +72,9 @@ _Note: ICO guidance is simply the regulator's interpretation of the PECR law as 
 
 "The rules on cookies are in PECR regulation 6. The basic rule is that you must:
 
-*** tell people the cookies are there;**
-*** explain what the cookies are doing and why; and**
-*** get the person’s consent to store a cookie on their device.**
+* **tell people the cookies are there;**
+* **explain what the cookies are doing and why; and**
+* **get the person’s consent to store a cookie on their device.**
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals."
 
