@@ -111,3 +111,14 @@ The guidance also contains a number exceptions about the need to provide informa
 
 The person setting the cookie is primarily responsible for compliance with the requirements of the law. Where third party cookies are set through a website both parties will have a responsibility for ensuring users are clearly informed about cookies and for obtaining consent. The key point is not who obtains the consent but that valid, well informed consent is obtained.
 
+### Enforcement and penalties
+
+In cases where organisations refuse or fail to comply voluntarily the Information Commissioner has a range of options to available to him to take formal action where this is necessary. The main options are: 
+
+* Information notice: this requires organisations to provide the Information Commissioner with specified information within a certain time period. 
+* Undertaking: this commits an organisation to a particular course of action in order to improve its compliance. 
+* Enforcement notice: this compels an organisation to take the action specified in the notice to bring about compliance with the Regulations. Failure to comply with an enforcement notice can be a criminal offence. 
+* Monetary penalty notice: a monetary penalty notice requires an organisation to pay a monetary penalty of an amount determined by the ICO, up to a maximum of £500,000.  
+
+
+
