@@ -115,7 +115,7 @@ Website features that help demonstrate compliance with GDPR
 
 ## Key Cookie Requirements
 
-_Note: Regulation 6 of the [Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made) applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user. Therefore this regulation applies not just to cookies stored on computers, but also any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) and other types of devices including smartphones, tablets and smart TVs. It also provides protection against spyware or any other covert surveillance software that downloads to a user’s device and tracks their activities without their consent._
+_Note: [EU Directive 2009/136/EC Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136) applies to the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user. Therefore this regulation applies not just to cookies stored on computers, but also any similar technologies – such as Local Shared Objects (sometimes called Flash cookies) and other types of devices including smartphones, tablets and smart TVs. It also provides protection for users against spyware or any other covert surveillance software downloaded onto their device(s)  without their consent._
 
 Essentially in the UK the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
 
