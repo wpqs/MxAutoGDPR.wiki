@@ -115,7 +115,7 @@ Website features that help demonstrate compliance with GDPR
 
 ## Key Cookie Requirements
 
-According to the UK Regulator (ICO) the requirements for compliance with the - [Cookie Law](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
+According to the UK Regulator ([ICO](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/)) the requirements for compliance with the [law relating to Cookies](https://github.com/wpqs/AutoGDPR/wiki/Backgroud:-Cookie-Law) are:
 
 * tell people the cookies are there;
 * explain what the cookies are doing and why; and
