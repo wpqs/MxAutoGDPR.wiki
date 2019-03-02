@@ -130,6 +130,7 @@ Website features that help demonstrate compliance with GDPR
 - [UK Data Protection Act 2018](http://www.legislation.gov.uk/ukpga/2018/12/pdfs/ukpga_20180012_en.pdf) providing the implementation of GDPR in English law.
 - [Information Commissioner's Office(ICO) guide to GDPR](https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/). The ICO is the UK Supervisory Authority; the independent public authority established by a Member State pursuant to [GDPR Article 51](https://gdpr-info.eu/art-51-gdpr/)
 - [Guidelines on Automated Individual decision-making and Profiling](https://ec.europa.eu/newsroom/article29/item-detail.cfm?item_id=612053). The GDPR introduces new provisions to address the risks arising from profiling and automated decision-making, notably, but not limited to, privacy. The purpose of these guidelines is to clarify those provisions.
+- [Privacy by design](https://en.wikipedia.org/wiki/Privacy_by_design) an approach whereby privacy and data protection compliance is designed into systems right from the start, rather than being bolted on afterwards or ignored
 - [Slave to the Algorithm? Why a 'Right to an Explanation' Is Probably Not the Remedy You Are Looking For](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2972855)
 
 ### Regulations related to GDPR - Cookies
