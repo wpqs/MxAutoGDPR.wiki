@@ -72,9 +72,9 @@ _Note: ICO guidance is simply the regulator's interpretation of the PECR law as 
 
 "The rules on cookies are in PECR regulation 6. The basic rule is that you must:
 
-* tell people the cookies are there;
-* explain what the cookies are doing and why; and
-* get the person’s consent to store a cookie on their device.
+*** tell people the cookies are there;**
+*** explain what the cookies are doing and why; and**
+*** get the person’s consent to store a cookie on their device.**
 
 As long as you do this the first time you set cookies, you do not have to repeat it every time the same person visits your website. However, bear in mind that devices may be used by different people. If there is likely to be more than one user, you may want to consider repeating this process at suitable intervals."
 
@@ -96,6 +96,9 @@ The guidance also contains a number exceptions about the need to provide informa
 
 * whose sole purpose of carrying out the transmission of a communication over an electronic communications network
 
-* that are strictly necessary for the provision of an 'information society service' requested by the subscriber or user. 
- [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) define 'information society service'
+* that are 'strictly necessary' for the provision of an 'information society service' requested by the subscriber or user. The term 'strictly necessary' relates to what is essential to provide the service to the user. [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made) refers to [The Electronic Commerce (EC Directive) Regulations 2002](http://www.legislation.gov.uk/uksi/2002/2013/pdfs/uksi_20022013_en.pdf) for its definition of 'information society service' as "“any service normally provided for remuneration, at a distance, by means of electronic equipment for the processing (including digital compression) and storage of data, and at the individual request of a recipient of a service”. An example is given of a cookie used to store a collection of goods selected from an ecommerce website which is strictly necessary for providing the service of ordering the goods from the checkout page. Examples of cookies that are unlikely to fall within the exception include 1) a cookie use for analytical purposes to count the number of visits to the website 2) cookies used for first and third party advertising 3) cookies use to recognise a user when they return to a website to tailor the content they receive (personalised greeting, etc).
+
+### Responsibility for compliance
+
+The person setting the cookie is primarily responsible for compliance with the requirements of the law. Where third party cookies are set through a website both parties will have a responsibility for ensuring users are clearly informed about cookies and for obtaining consent. The key point is not who obtains the consent but that valid, well informed consent is obtained.
 
