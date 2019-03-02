@@ -102,7 +102,7 @@ The guidance also contains a number exceptions about the need to provide informa
   * cookie used to store a collection of goods selected from an ecommerce website which is strictly necessary for providing the service of ordering the goods from the checkout page.
   * cookie providing security that is essential to comply with the security requirements of the activity the user has requested 
   * cookie to help ensure that the content of your page loads quickly and effectively by distributing the workload across numerous computers
-* Examples of cookies that are **unlikely **to fall within the exception are given as:
+* Examples of cookies that are **unlikely** to fall within the exception are given as:
   * cookie use for analytical purposes to count the number of visits to the website
   * cookie used for first and third party advertising
   * cookie use to recognise a user when they return to a website to tailor the content they receive (personalised greeting, etc).
