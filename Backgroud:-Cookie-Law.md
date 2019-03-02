@@ -98,7 +98,7 @@ The guidance also contains a number exceptions about the need to provide informa
 
 * that are 'strictly necessary' for the provision of an 'information society service' requested by the subscriber or user. The term 'strictly necessary' relates to what is essential to provide the service to the user. The term 'information society service' is contained in the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/contents/made), but refers to [The Electronic Commerce (EC Directive) Regulations 2002](http://www.legislation.gov.uk/uksi/2002/2013/pdfs/uksi_20022013_en.pdf) for its definition as "“any service normally provided for remuneration, at a distance, by means of electronic equipment for the processing (including digital compression) and storage of data, and at the individual request of a recipient of a service”. 
 
-* Examples of cookies like to fall within the exception are give as:
+* Examples of cookies like to fall within the exception are given as:
   * cookie used to store a collection of goods selected from an ecommerce website which is strictly necessary for providing the service of ordering the goods from the checkout page.
   * cookie providing security that is essential to comply with the security requirements of the activity the user has requested 
   * cookie to help ensure that the content of your page loads quickly and effectively by distributing the workload across numerous computers
