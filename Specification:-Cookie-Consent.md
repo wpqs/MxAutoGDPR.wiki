@@ -32,7 +32,7 @@ _Note: Even if implicit consent is considered sufficient a website would still n
 
 ### Exemptions to the requirement for consent
 
-EU Regulations contain a number of exceptions to the requirement for a user to provide consent either explicitly or implicitly. For example, it could be argued that a website that just stored a cookie in order allow the establishment of a session for a series of transactions with a given user was such an exception as its sole purpose is carrying out the transmission of a communication over an electronic communications network - see [art 5](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#article-53-shall-be-replaced-by-the-following)
+EU Regulations contain a number of exceptions to the requirement for a user to provide consent either explicitly or implicitly. For example, it could be argued that a website that just stored a cookie in order allow the establishment of a session for a series of transactions with a given user was such an exception as its sole purpose is carrying out the transmission of a communication over an electronic communications network - see [2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC, Article 5(3)](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#article-53-shall-be-replaced-by-the-following)
 
 # How the requirements can be met
 
