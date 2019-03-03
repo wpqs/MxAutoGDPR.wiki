@@ -13,14 +13,14 @@ When the information stored or accessed contains personal details then [General 
 The requirement to obtain consent from a user for the storage or access of Cookies on their device is most clearly satisfied by presenting a banner or similar mechanism when the user first visits your website. This banner should:
 
 1. inform the user about the use of Cookies on your website
-2. allow the user to discover details about exactly what information was being stored or accessed and why ([Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page))
-3. seek consent by requiring the user to take some explicit action like clicking an 'accept' button. The banner also needs to allow a user to refuse your website permission to store or access Cookies on their machine which implies that such use of cookies should not happen before the banner is presented. 
+2. allow the user to discover details about exactly what information was being stored or accessed and why (see [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page))
+3. seek consent by requiring the user to take some explicit action like clicking an 'accept' button. The banner also needs to allow a user to refuse your website permission to store or access Cookies on their machine by providing a 'refuse' button. 
 
 Obtaining explicit consent to use Cookies in this way comes with a number of challenges:
 
 * The banner may present a barrier which discourages people from exploring your website
 * It may be difficult to determine whether someone is visiting your website for the first time or revisiting after previously granting consent, particularly if the device is used by more than one person. Therefore the banner might display unnecessarily adding to the impediment it presents.
-* Parts of your website may need to be accessible without the need to use Cookies, for example the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). However, some Cookies are exempt from the regulations (see below) 
+* The right to refuse implies that cookies should not be used before the banner is presented. This means that parts of your website may need to be accessible without the need to use Cookies, for example the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). However, you should be aware that some Cookies are exempt from the regulations (see below) 
 
 ### Implicit Consent
 
