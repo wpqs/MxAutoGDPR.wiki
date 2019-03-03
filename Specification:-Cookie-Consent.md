@@ -20,7 +20,7 @@ Obtaining explicit consent to use Cookies in this way comes with a number of cha
 
 * The banner may present a barrier which discourages people from exploring your website
 * It may be difficult to determine whether someone is visiting your website for the first time or revisiting after previously granting consent, particularly if the device is used by more than one person. Therefore the banner might display unnecessarily adding to the impediment it presents.
-* The right to refuse implies that cookies should not be used before the banner is presented. This means that parts of your website may need to be accessible without the need to use Cookies, for example the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). However, you should be aware that some Cookies are exempt from the regulations (see below) 
+* The right to refuse implies that cookies should not be used before the banner is presented. This means that parts of your website may need to be accessible without the need to use Cookies (for example the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page)) whilst other parts should not be accessible without consent being obtained.
 
 ### Implicit Consent
 
