@@ -24,7 +24,7 @@ _Note: In addition to concerns about Cookies this directive also covers communic
 
 * (2) Where consent of the users or subscribers has been obtained for the processing of location data other than traffic data, the user or subscriber must continue to have the possibility, using a simple means and free of charge, of temporarily refusing the processing of such data for each connection to the network or for each transmission of a communication.
 
-## [2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC 
+## 2009/136/EC 25 Nov 2009 Amending Directive 2002/58/EC 
 
 - [2009/136/EC Directive 25 Nov 2009 Amending Directive 2002/58/EC on privacy and electronic communications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0136)
 
