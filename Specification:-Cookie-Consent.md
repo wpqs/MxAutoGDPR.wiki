@@ -10,7 +10,11 @@ When the information stored or accessed contains personal details then [General 
 
 ### Explicit Consent
 
-Cookie Consent Banner
+The requirement to obtain consent from a user for the storage or access of Cookies on their device is most clearly satisfied by presenting a banner or similar mechanism when the user first visits your website. This banner should inform the user about the use of Cookies on your website, allow the user to discover details about exactly what information was being stored or accessed and why ([Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page)), and then seek consent by requiring the user to take some explicit action like clicking an 'accept' button. The banner also needs to allow a user to refuse your website permission to store or access Cookies on their machine which implies that such use of cookies should not happen before the banner is presented. However obtaining explicit consent to use Cookies in this way comes with a number of challenges:
+
+* The banner may present a barrier which discourages people from exploring your website
+* It may be difficult to determine whether someone is visiting your website for the first time or revisiting after previously granting consent, particularly if the device is used by more than one person. Therefore the banner might display unnecessarily adding to the impediment it presents.
+* Parts of your website may need to be accessible without the need to use Cookies, for example the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). However, some Cookies are exempt from the regulations (see below) 
 
 ### Implicit Consent
 
@@ -23,8 +27,6 @@ _Note: Even if implicit consent is considered sufficient a website would still n
 ### Exemptions to the requirement for consent
 
 Guidance by the UK Regulator (ICO) contains a number of exceptions to the requirement for a user to provide consent either explicitly or [implicitly](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#implied-consent). For example, it could be argued that a website that just stored a cookie in order allow the establishment of a session for a series of transactions with a given user was such an exception as its sole purpose is carrying out the transmission of a communication over an electronic communications network.
-
-
 
 # How the requirements can be met
 
