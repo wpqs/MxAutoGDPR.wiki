@@ -1,6 +1,6 @@
 # What is required
 
-EU Regulations ([Cookie law](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law)) require that someone should not use an electronic communications networks to store or access information on someone else's device unless that person  is given a) clear and comprehensive information about the purposes of the storage of, or access to, that information b) an opportunity to give consent or refuse such storage or access.
+A reasonable interpretation of EU Regulations ([Cookie law](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law)) is that someone should not use an electronic communications networks to store or access information on someone else's device unless that person  is given a) clear and comprehensive information about the purposes of the storage of, or access to, that information b) an opportunity to give consent or refuse such storage or access. Consent once given does not need to be obtained 
 
 _Note: In the UK the EU regulations in respect of Cookies has been enacted into law by Article 6 of the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6/made) as amended by [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made)_
 
