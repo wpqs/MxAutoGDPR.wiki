@@ -1,3 +1,5 @@
+see also [Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent) and [Revoking Consent and Cookie Management](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Management)
+
 # What is required
 
 A reasonable interpretation of EU Regulations ([Cookie law](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law)) is that someone should not use an electronic communications networks to store or access information on someone else's device unless that person  is given a) clear and comprehensive details about the purposes of the storage of, or access to, that information b) an opportunity to give consent or refuse such storage or access. However, consent once given does not need to be obtained again for subsequent occasions when the information is stored or accessed. Furthermore the regulations do not specifically provide for later withdrawal of such consent.
