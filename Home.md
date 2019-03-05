@@ -145,6 +145,7 @@ Website features that help demonstrate compliance with Cookie requirements:
 - [Guidelines on Automated Individual decision-making and Profiling](https://ec.europa.eu/newsroom/article29/item-detail.cfm?item_id=612053). The GDPR introduces new provisions to address the risks arising from profiling and automated decision-making, notably, but not limited to, privacy. The purpose of these guidelines is to clarify those provisions.
 - [Privacy by design](https://en.wikipedia.org/wiki/Privacy_by_design) an approach whereby privacy and data protection compliance is designed into systems right from the start, rather than being bolted on afterwards or ignored
 - [Slave to the Algorithm? Why a 'Right to an Explanation' Is Probably Not the Remedy You Are Looking For](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2972855)
+- [Privacy Shield Framework](https://www.privacyshield.gov) - Privacy Shield Frameworks were designed to provide companies on both sides of the Atlantic with a mechanism to comply with data protection requirements when transferring personal data from the European Union and Switzerland to the United States in support of transatlantic commerce.
 
 ### Regulations related to GDPR - Cookies
 
