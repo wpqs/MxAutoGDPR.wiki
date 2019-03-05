@@ -12,7 +12,7 @@ The legislation just refers to the storage of information on a user's device wit
 
 ### Cookies containing sensitive personal information
 
-When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. However, Cookies inherently lack the security required by GDPR for the storage of sensitive personal information. Therefore in a well-designed system the consent required for Cookies can be met explicitly or implicitly.  
+When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. However, Cookies inherently lack the security required by GDPR for the storage of sensitive personal information. Therefore in a well-designed system the consent required for Cookies can be met explicitly or implicitly as described below.  
 
 ### Explicit Consent
 
