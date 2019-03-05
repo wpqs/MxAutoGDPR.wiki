@@ -44,6 +44,17 @@ EU Regulations contain a number of exceptions to the requirement for a user to p
 
 # How the requirements can be met
 
+The requirement can be satisfied in three ways:
+
+### Exemption
+
+
+### Implicit Consent
+
+
+### Explicit Consent
+
+
 
 # Reference Implementations
 
