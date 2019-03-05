@@ -10,9 +10,9 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 
 The legislation just refers to the storage of information on a user's device without qualifying whether such storage is temporary or permanent. Although it might be argued that the regulations cover information stored by a browser in volatile  Random Access Memory (RAM) as well as in more durable forms of memory such as a magnetic hard disk, it seems clear that the intent is to provide consumer protection for information stored which persists after the completion of a communication session over the digital network. Therefore it would seem that consent is only required for Permanent Cookies as defined by the [Firefox Browser documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies) 
 
-### Cookies containing personal information
+### Cookies containing sensitive personal information
 
-When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. 
+When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. However, Cookies inherently lack the security required by GDPR for the storage of sensitive personal information. Therefore in a well-designed system the consent required for Cookies can be met explicitly or implicitly.  
 
 ### Explicit Consent
 
@@ -30,7 +30,7 @@ Obtaining explicit consent to use Cookies in this way comes with a number of cha
 
 ### Implicit Consent
 
-The law regarding the nature of the consent is open to interpretation. Indeed, as the [ICO Guidance](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) acknowledges, the case for obtaining explicit consent diminishes as people become more accustomed and knowledgeable about the use of Cookies on most of the websites they visit. This is because users can be expected to know that visiting almost any website will result in information being stored on their computer as Cookies which are subsequently accessible during visits to the same or other websites. 
+The law regarding the nature of the consent is open to interpretation. Indeed, as the [ICO Guidance](https://ico.org.uk/for-organisations/guide-to-pecr/cookies-and-similar-technologies/) acknowledges, the case for obtaining explicit consent diminishes as people become more accustomed and knowledgeable about the use of Cookies on most of the websites they visit. This is because users can be expected to know that visiting almost any website will result in information being stored on their computer as Cookies which are subsequently accessible during visits to the same or other websites. It seems reasonable to make such an assumption in the case of websites providing highly technical content, such as a Blog about building websites.  
 
 It could argued that consent is implicitly obtained from a user simply by him or her visiting the website. Furthermore the opportunity to refuse to the storage or access to such Cookies exists in terms of the choice not to visit the website. The weakness of such an argument lies in its effectively barring from the internet anyone who refuses to allow the storage or access of Cookies on their device. This conflicts with the more fundamental rights of EU citizens to obtain services which play an essential part of modern-day life, though the existence of browser controls which prevent the permanent storage of all cookies except those exempt from the requirement for consent does mitigate such concerns.  
 
