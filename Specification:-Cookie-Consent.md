@@ -1,4 +1,5 @@
-see also Implementing Cookie Information Page and Revoking Consent and Cookie Management
+see also [Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification%3A-Cookie-Consent)
+[Implementing Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) and Revoking Consent and Cookie Management
 
 # What is required
 
