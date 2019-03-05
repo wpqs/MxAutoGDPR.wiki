@@ -6,6 +6,10 @@ A reasonable interpretation of EU Regulations ([Cookie law](https://github.com/w
 
 _Note: In the UK the EU regulations in respect of Cookies has been enacted into law by Article 6 of the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6/made) as amended by [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made)_
 
+### Storage of Cookies
+
+The legislation just refers to the storage of information on a user's device without qualifying whether such storage is temporary or permanent. Although it might be argued that the regulations cover information stored by a browser in volatile  Random Access Memory (RAM) as well as in more durable forms of memory such as a magnetic hard disk, it seems clear that the intent of the regulations is to provide consumer protection for information stored which persists after the completion of its communication session over the digital network. Therefore it would seem that consent is only required for Permanent Cookies as defined by the [Firefox Browser documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies) 
+
 ### Cookies containing personal information
 
 When the information stored or accessed contains personal details then [General Data Protection Regulations 2016/679](https://gdpr-info.eu) also apply. This means that there is a much higher bar for compliance particularly in areas such as obtaining informed consent and allowing users to delete their information. 
