@@ -10,7 +10,7 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 
 The legislation just refers to the storage of information on a user's device without qualifying whether such storage is temporary or permanent. Although it might be argued that the regulations cover information stored by a browser in volatile  Random Access Memory (RAM) as well as in more durable forms of memory such as a magnetic hard disk, it seems clear that the intent is to provide consumer protection for information stored which persists after the completion of a communication session over some form of digital network. Therefore it would seem that consent is only required for Permanent Cookies as defined by the [Firefox Browser documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
-_Note: When users are engaging in multiple communication sessions with different websites at the same time it should not be possible for one website to access information in cookies stored by another website unless there is an explicit agreement between them._  
+_Note: When users are engaging in multiple communication sessions with different websites at the same time it should not be possible for one website to access information in cookies stored by another website unless there is an explicit agreement between them._
 
 ### Cookies containing sensitive personal information
 
