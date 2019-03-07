@@ -22,7 +22,9 @@ The requirement to obtain consent from a user for the storage or access of Cooki
 
 1. inform the user about the use of Cookies on your website
 2. allow the user to discover details about exactly what information was being stored or accessed and why (see [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page))
-3. seek consent by requiring the user to take some explicit action like clicking an 'accept' button. The banner also needs to allow a user to refuse your website permission to store or access Cookies on their machine by providing a 'refuse' button. 
+3. seek consent by requiring the user to take some explicit action like clicking an 'accept' button. 
+
+_Note: The requirement for a user to refuse your website permission to store or access Cookies on their machine can be satisfied without the need for a 'Refuse' button on the banner by giving instructions in the [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) for closing the browser without storing any Cookies on their device. _
 
 Obtaining explicit consent to use Cookies in this way comes with a number of challenges:
 
