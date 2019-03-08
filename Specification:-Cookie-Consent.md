@@ -10,7 +10,7 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 
 The legislation just refers to the storage of information on a user's device without qualifying whether such storage is temporary or permanent. Although it might be argued that the regulations cover information stored by a browser in volatile  Random Access Memory (RAM) as well as in more durable forms of memory such as a magnetic hard disk, it seems clear that the intent is to provide consumer protection for information stored which persists after the completion of a communication session over some form of digital network. Therefore it would seem that consent is only required for Permanent Cookies as defined by the [Firefox Browser documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
-_Note: When users are engaging in multiple communication sessions with different websites at the same time it should not be possible for one website to access information in cookies stored by another website unless there is an explicit agreement between them._
+_Note: When users are engaging in multiple communication sessions with different websites at the same time it should not be possible for one website to access information in first-party cookies stored by another website unless there is an explicit agreement between them._
 
 ### Cookies containing sensitive personal information
 
@@ -56,7 +56,7 @@ The requirement can be satisfied in three ways:
 
 * In the case of a website targeting users who can reasonably be expected to know about Cookies it may be sufficient to simply by put a link to your [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) in a place where users would expect to find such a notice, like in the page footer. In this way you are telling people that your website is using Cookies as well providing information about them and relying on consent implied by their continuing use of your website.
 
-
+_Note: In the case of websites under the jurisdiction of the [ICO](https://ico.org.uk) (UK Regulator) it is unlikely that any complaint about your reliance on implicit consent would result in much more than [a notice being issued](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#enforcement-and-penalties) demanding that in future you obtain explicit consent for Cookie use. Indeed the ICO website itself stores permanent Cookies on your device without first obtaining explicit consent._
 
 ### Explicit Consent
 
