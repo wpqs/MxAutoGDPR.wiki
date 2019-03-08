@@ -50,18 +50,22 @@ The requirement can be satisfied in three ways:
 
 ### Exemption
 
-* No action required in the case of Cookies not permanently stored or used only for establishing communication over the internet.
+* In the case of Cookies not permanently stored or used only for establishing communication over the internet then there is no legal requirement to obtain consent for Cookie use, or provide any information about them including notification of their use.
 
 ### Implicit Consent
 
 * In the case of a website targeting users who can reasonably be expected to know about Cookies it may be sufficient to simply by put a link to your [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) in a place where users would expect to find such a notice, like in the page footer. In this way you are telling people that your website is using Cookies as well providing information about them and relying on consent implied by their continuing use of your website.
 
-_Note: In the case of websites under the jurisdiction of the [ICO](https://ico.org.uk) (UK Regulator) it is unlikely that any complaint about your reliance on implicit consent would result in much more than [a notice being issued](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#enforcement-and-penalties) demanding that in future you obtain explicit consent for Cookie use. Indeed the ICO website itself stores permanent Cookies on your device without first obtaining explicit consent._
+_Note: For websites under the jurisdiction of the [ICO](https://ico.org.uk) (UK Regulator) it is unlikely that any complaint about your reliance on implicit consent would result in much more than [a notice being issued](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#enforcement-and-penalties) demanding that in future you obtain explicit consent for Cookie use. Indeed the ICO website itself stores permanent Cookies on your device without first obtaining explicit consent._
 
 ### Explicit Consent
 
+* The typical way of obtaining explicit consent for the use of Cookies is displaying some sort of banner when people visit your website for the first time giving notice that information will be stored on their device and directing them to your [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). In this way people can decide whether to agree to your use of cookies and what to do if they do not want your cookies stored on their device. If someone agrees to your use of cookies then you can create a permanent cookie on their device recording their consent so that the banner isn't displayed when that person visits your website in the future. An example of obtaining explicit cookie is given at the website [www.fitterwork.org](https://fitterworkuiwebapp.azurewebsites.net)
 
+_Note: Obtaining explicit consent from the people visiting your website before storing Cookies on their devices does indicate your wish to be fair and transparent about the actions you are taking._
 
 # Reference Implementations
+
+### Explicit Consent
 
 * [WISA Core 2.0 MVC - Integration of Cookie-Consent](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Cookie-Consent-for-WISA-Core-2.0)
