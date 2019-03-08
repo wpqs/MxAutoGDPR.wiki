@@ -50,8 +50,12 @@ The requirement can be satisfied in three ways:
 
 ### Exemption
 
+* No action required in the case of Cookies not permanently stored or used only for establishing communication over the internet.
 
 ### Implicit Consent
+
+* In the case of a website targeting users who can reasonably be expected to know about Cookies it may be sufficient to simply by put a link to your [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) in a place where users would expect to find such a notice, like in the page footer. In this way you are telling people that your website is using Cookies as well providing information about them and relying on consent implied by their continuing use of your website.
+
 
 
 ### Explicit Consent
