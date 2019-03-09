@@ -54,7 +54,8 @@ public ActionResult RevokeConsentCookie()
 	
    return View("Index");
 }
-```		
+```	
+
 ### Build and Test
 * Check the Cookie message appears when you first land on the index page, but disappears when you 'Allow', 'Decline' or move to another page (implicit consent). The Cookie messsage should not then appear either when you move to a further page or land on the index page again, say the following day.
 
