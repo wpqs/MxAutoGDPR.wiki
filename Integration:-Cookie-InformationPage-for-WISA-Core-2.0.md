@@ -1,6 +1,6 @@
 ### Specifications:
 
-* [Cookie Consent](https://github.com/wpqs/GDPR-Samples/wiki/Specification:-Cookie-Consent)
+* [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page)
 
 ### Source Code:
 
