@@ -11,10 +11,10 @@ _Note: This implementation only allows for the deletion of the Consent Cookie. I
 
 ### Integration with ASP.NET MVC website:
 1. Copy the following files from the [sample WebApp](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp) into the same folders in your project
-* Controllers\HomeController.cs - just needed for implementation of RevokeConsentCookie() action (handler for form in Cookies.cshtml)
-* Views\Home\Cookies.cshtml - provides form for deleting Consent Cookie
-* Filters\CookieConsentAttribute.cs  - just needed for Consent Cookie name 
-* Services\CookieConsent.cs - provides methods to set and delete cookies)
+* **Controllers\HomeController.cs** - just needed for implementation of RevokeConsentCookie() which is the handler for the form in Cookies.cshtml
+* **Views\Home\Cookies.cshtml** - provides form for deleting Consent Cookie
+* **Filters\CookieConsentAttribute.cs**  - just needed for Consent Cookie name 
+* **Services\CookieConsent.cs** - provides methods to set and delete cookies
  
 
 ### Build and Test
