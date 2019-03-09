@@ -6,10 +6,14 @@ A reasonable interpretation of EU Regulations ([Cookie law](https://github.com/w
 
 _Note: In the UK the EU regulations in respect of Cookies has been enacted into law by Article 6 of the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6/made) as amended by [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made)_
 
+### Informed Consent
+The EU regulations do not specifically state that informed consent needs to be obtained from people visiting your website before information can be stored or accessed on their devices. However, it would seem reasonable to obtain such consent particularly  in cases when [explicit consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#explicit-consent) is required. The practice of obtaining informed consent has its roots in healthcare, but is also applied to other situations in which agreement is required based upon a clear appreciation and understanding of the facts, implications, and consequences of an action. 
+
+In the context of obtaining consent for the use of Cookies it would be prudent to provide some general information about Cookies as well as information about the types of Cookies used on your website. In this way people can be said to have an appreciation of the nature of Cookies as well as a clear understanding of the implications and consequences of granting consent. 
+
 ### Details about Cookies
 
-### Informed Consent
-The EU regulations do not specifically state that informed consent needs to be obtained from people visiting your website before you can store or access information on their devices. However, it would seem reasonable to obtain such consent particularly  in cases when [explicit consent]() is required. The practice of obtaining informed consent has its roots in healthcare, but is also applied to other situations in which agreement is required based upon a clear appreciation and understanding of the facts, implications, and consequences of an action. In the context of obtaining consent for the use of Cookies it would 
+
 
 ### Exemptions to the requirement to provide a cookie information page
 
