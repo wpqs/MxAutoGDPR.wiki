@@ -14,7 +14,7 @@
 3. Update Cookies.cshtml so it reflects the Cookies used by your website as listed in step 2.    
 
 ### Build and Test
-* Check the Cookie Information Page appears when you
+* Check the Cookie Information Page appears when you:
   * click the link in the Cookie Consent banner.
   * click the link in page footer.
 * Confirm the Cookie Information Page contains the Cookies used by your website and they are correctly classified. 
