@@ -11,7 +11,7 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 
 Seemingly there is no legal requirement for a website to allow its users to revoke their consent or otherwise manage the information stored in Cookies, unless the information contains sensitive personal details so is covered by GDPR (see [requirements for consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#cookies-containing-sensitive-personal-information)). However, it seems reasonable for a website to provide the following features to a user regardless of any legal imperative:
 
-* List the Cookies sent by the user's browser to the website in the Management section of the [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page). Categorised these Cookies by type in terms of being Essential and Non-Essential with Non-Essential Cookies being displayed in a form so they can be selected. 
+* List the Cookies sent by the user's browser to the website in the [Management section](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page#cookie-management-section) of the Cookie Information Page. Categorised these Cookies by type in terms of being Essential and Non-Essential with Non-Essential Cookies being displayed in a form so they can be selected. 
 * Create a handler for the form that deletes all the selected Non-Essential Cookies and stores a list of the deleted Non-Essential Cookies in a Cookie which is updated each time the handler is invoked.
 * Use the list of deleted Non-Essential Cookies to ensure that the Cookies are not replaced and degrade the functionality provided to the user accordingly.
 
