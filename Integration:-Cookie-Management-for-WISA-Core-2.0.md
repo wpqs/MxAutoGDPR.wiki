@@ -2,7 +2,7 @@
 
 * [Cookie Management](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Management)
 
-_Note: This implementation only allows for the deletion of the Consent Cookie. It doesn't list all the Cookies sent to your website by the user's browser._
+_Note: This implementation only allows for the deletion of the Consent Cookie. It doesn't list all the Cookies sent to your website by the user's browser and allow for the removal of non-essential ones._
 
 ### Source Code:
 
