@@ -14,7 +14,7 @@ In the context of obtaining consent for the use of Cookies it would be prudent t
 ### Details about Cookies
 
 ### Cookie Agreement
-
+The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device. 
 
 ### Exemptions to the requirement to provide a cookie information page
 
