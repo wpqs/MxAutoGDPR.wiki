@@ -13,8 +13,13 @@ In the context of obtaining consent for the use of Cookies it would be prudent t
 
 ### Details about Cookies
 
+Satisfying the EU regulations means providing clear and comprehensive details about the purposes of the storage of, or access to, information on a users device that results from visiting your website. This requirement may be met by:
+
+* Listing all the Cookies that may be stored or accessed on a user's device.
+* For each Cookie provide details of the type of cookie and its purpose in clear non-technical language.
+
 ### Cookie Agreement
-The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device. 
+The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device, but it seems like a good idea to explain what you expect users to agree and what they can do if they choose not to agree. In this way clicking 'agree' on the [Cookie Consent Banner]() gives a clear indication of accepting your terms.
 
 ### Exemptions to the requirement to provide a cookie information page
 
@@ -23,8 +28,10 @@ The same [exemptions for Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki
 # How the requirements can be met
 Create a [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/blob/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp/Views/Home/Cookies.cshtml) and put a link to it in a place where users would expect to find such a notice, like in the page footer. The Cookie Information Page should contain the following minimum information: 
 
+* Background information necessary to satisfy the need for informed consent
+* Cookie Agreement to make clear what users are accepting and what they can do if they don't accept the agreement
+* List of Cookie names used by your website classified by type and with details of each Cookie's purpose. 
  
-
 # Reference Implementations
 
 * [WISA Core 2.0 MVC - Integration of Cookie Information Page](https://github.com/wpqs/GDPR-Samples/wiki/Integration:-Cookie-InformationPage-for-WISA-Core-2.0)
