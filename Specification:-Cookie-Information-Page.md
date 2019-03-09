@@ -19,7 +19,7 @@ Satisfying the EU regulations means providing clear and comprehensive details ab
 * For each Cookie provide details of the type of cookie and its purpose in clear non-technical language.
 
 ### Cookie Agreement
-The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device, but it seems like a good idea to explain what you expect users to agree and what they can do if they choose not to agree. In this way clicking 'agree' on the [Cookie Consent Banner]() gives a clear indication of accepting your terms.
+The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device, but it seems like a good idea to explain what you expect users to agree and what they can do if they choose not to agree. In this way clicking 'agree' on the [Cookie Consent Banner](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#explicit-consent) gives a clear indication of accepting your terms.
 
 ### Exemptions to the requirement to provide a cookie information page
 
