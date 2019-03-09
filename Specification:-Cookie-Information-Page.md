@@ -12,7 +12,7 @@ _Note: In the UK the EU regulations in respect of Cookies has been enacted into 
 The same [exemptions for Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#exemptions-to-the-requirement-for-consent) also apply to the requirement for providing information about the Cookies people might have stored on their device as a consequence of visiting your website.
 
 # How the requirements can be met
-Create a [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/blob/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp/Views/Home/Cookies.cshtml)
+Put a link to a [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/blob/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp/Views/Home/Cookies.cshtml) in  
 
 # Reference Implementations
 
