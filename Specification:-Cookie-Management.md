@@ -1,5 +1,5 @@
-see also [Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent) and 
-[Implementing Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) 
+see also specifications for [Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent) and 
+[Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) 
 
 # What is required
 
