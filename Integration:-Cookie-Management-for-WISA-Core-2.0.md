@@ -1,6 +1,8 @@
 ### Specifications:
 
-* [Cookie Management](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page)
+* [Cookie Management](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Management)
+
+_Note: This implementation only allows for the deletion of the Consent Cookie. It doesn't list all the Cookies sent to your website by the user's browser._
 
 ### Source Code:
 
@@ -9,14 +11,15 @@
 
 ### Integration with ASP.NET MVC website:
 1. Copy the following files from the [sample WebApp](https://github.com/wpqs/GDPR-Samples/tree/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp) into the same folders in your project
-* Views\Home\Cookies.cshtml
-2. Create a list of the Cookies used by your website using your browser's development tools and classify them in terms of being Essential, Functional, Analytical and Advertising.
-3. Update Cookies.cshtml so it reflects the Cookies used by your website as listed in step 2.    
+* Controllers\HomeController.cs - just needed for implementation of RevokeConsentCookie() action (handler for form in Cookies.cshtml)
+* Views\Home\Cookies.cshtml - provides form for deleting Consent Cookie
+* Filters\CookieConsentAttribute.cs  - just needed for Consent Cookie name 
+* Services\CookieConsent.cs - provides methods to set and delete cookies)
+ 
 
 ### Build and Test
-* Check the Cookie Information Page appears when you:
-  * click the link in the Cookie Consent banner.
-  * click the link in page footer.
-* Confirm the Cookie Information Page contains the Cookies used by your website and they are correctly classified. 
-
-
+* Open the Cookie Information Page and scroll to the Management section:
+  * Check that MxConsentCookie appears
+  * Click the Remove button - returns to Home page
+  * Click the home page item in the menu bar to refresh the page
+  * Check that the 'Cookie' Consent Banner appears
