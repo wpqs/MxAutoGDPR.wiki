@@ -21,6 +21,10 @@ Satisfying the EU regulations means providing clear and comprehensive details ab
 ### Cookie Agreement
 The EU regulations do not require you to enter into a formal legal agreement with someone visiting your website in respect of storing or accessing information on their device, but it seems like a good idea to explain what you expect users to agree and what they can do if they choose not to agree. In this way clicking 'agree' on the [Cookie Consent Banner](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#explicit-consent) gives a clear indication of accepting your terms.
 
+### Cookie Management Section
+
+Provide a section for [Cookie Management](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Management) if required.
+
 ### Exemptions to the requirement to provide a cookie information page
 
 The same [exemptions for Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#exemptions-to-the-requirement-for-consent) also apply to the requirement for providing information about the Cookies people might have stored on their device as a consequence of visiting your website.
