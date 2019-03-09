@@ -13,6 +13,7 @@ In the context of obtaining consent for the use of Cookies it would be prudent t
 
 ### Details about Cookies
 
+### Cookie Agreement
 
 
 ### Exemptions to the requirement to provide a cookie information page
