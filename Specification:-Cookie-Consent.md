@@ -56,7 +56,7 @@ The requirement can be satisfied in three ways:
 
 * In the case of a website targeting users who can reasonably be expected to know about Cookies it may be sufficient to simply by put a link to your [Cookie Information page](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Information-Page) in a place where users would expect to find such a notice, like in the page footer. In this way you are telling people that your website is using Cookies as well providing information about them and relying on consent implied by their continuing use of your website.
 
-_Note: For websites under the jurisdiction of the [ICO](https://ico.org.uk) (UK Regulator) it is unlikely that any complaint about your reliance on implicit consent would result in much more than [a notice being issued](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#enforcement-and-penalties) demanding that in future you obtain explicit consent for Cookie use. Indeed the ICO website itself stores permanent Cookies on your device without first obtaining explicit consent._
+_Note: For websites under the jurisdiction of the [ICO](https://ico.org.uk) (UK Regulator) it is unlikely that any complaint about your reliance on implicit consent would result in much more than [a notice being issued](https://github.com/wpqs/MxAutoGDPR/wiki/Backgroud:-Cookie-Law#enforcement-and-penalties) demanding that in future you obtain explicit consent for Cookie use. Indeed the ICO website itself stores permanent Cookies on your device without first obtaining explicit consent (checked 9th April 19)._
 
 ### Explicit Consent
 
