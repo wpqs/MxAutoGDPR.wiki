@@ -6,13 +6,19 @@ A reasonable interpretation of EU Regulations ([Cookie law](https://github.com/w
 
 _Note: In the UK the EU regulations in respect of Cookies has been enacted into law by Article 6 of the [Privacy and Electronic Communications (EC Directive) Regulations 2003](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6/made) as amended by [The Privacy and Electronic Communications (EC Directive) (Amendment) Regulations 2011](http://www.legislation.gov.uk/uksi/2011/1208/contents/made)_
 
+### Details about Cookies
+
+### Informed Consent
+The EU regulations do not specifically state that informed consent needs to be obtained from people visiting your website before you can store or access information on their devices. However, it would seem reasonable to obtain such consent particularly  in cases when [explicit consent]() is required. The practice of obtaining informed consent has its roots in healthcare, but is also applied to other situations in which agreement is required based upon a clear appreciation and understanding of the facts, implications, and consequences of an action. In the context of obtaining consent for the use of Cookies it would 
 
 ### Exemptions to the requirement to provide a cookie information page
 
 The same [exemptions for Cookie Consent](https://github.com/wpqs/MxAutoGDPR/wiki/Specification:-Cookie-Consent#exemptions-to-the-requirement-for-consent) also apply to the requirement for providing information about the Cookies people might have stored on their device as a consequence of visiting your website.
 
 # How the requirements can be met
-Create a [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/blob/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp/Views/Home/Cookies.cshtml) and put a link to it in a place where users would expect to find such a notice, like in the page footer.  
+Create a [Cookie Information Page](https://github.com/wpqs/MxAutoGDPR/blob/master/Src/WISA/GDPR-AspNetCore20/GDPRCore20WebApp/Views/Home/Cookies.cshtml) and put a link to it in a place where users would expect to find such a notice, like in the page footer. The Cookie Information Page should contain the following minimum information: 
+
+ 
 
 # Reference Implementations
 
